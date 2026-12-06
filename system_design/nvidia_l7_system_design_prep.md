@@ -13,6 +13,7 @@ Useful public references:
 - NVIDIA Dynamo architecture flow: https://docs.nvidia.com/dynamo/latest/design-docs/architecture-flow
 - NVIDIA Dynamo v1.6 release notes: https://docs.nvidia.com/dynamo/dev/reference/releases/v1-6-0
 - NVIDIA Dynamo v1.6.1 release notes: https://github.com/ai-dynamo/dynamo/releases/tag/v1.6.1
+- NVIDIA Dynamo v1.7 release notes: https://docs.nvidia.com/dynamo/latest/reference/releases/v1-7-0
 - NVIDIA Dynamo encode-prefill-decode disaggregation: https://developer.nvidia.com/blog/when-to-use-encode-prefill-decode-disaggregation-to-accelerate-multimodal-model-serving
 - NVIDIA GPU Operator: https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html
 - NVIDIA GPU Operator DRA Driver for GPUs: https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/dra-intro-install.html
@@ -1122,6 +1123,7 @@ For L7, the interviewer is testing whether you can turn an ambiguous infrastruct
     * Allocate gangs of GPUs atomically.
     * Minimize communication cost.
     * Support priority, preemption, and backfill.
+    * Route eligible inference work across pools, enforce per-pool GPU budgets, and apply safe live updates to scheduling thresholds and SLA targets.
     * Enforce queue guarantees, over-quota borrowing, reclaim, and consolidation to reduce fragmentation.
     * Support DRA-style `DeviceClass`, `ResourceClaim`, and `ResourceClaimTemplate` allocation for full GPU, MIG, and shared-device policies where the cluster runtime supports it.
     * Explain scheduling decisions.
@@ -1142,6 +1144,9 @@ For L7, the interviewer is testing whether you can turn an ambiguous infrastruct
     Constraint Normalizer
       |
       v
+    Pool Selector / Budget Admission
+      |
+      v
     Topology Graph Store
       |
       v
@@ -1156,6 +1161,7 @@ For L7, the interviewer is testing whether you can turn an ambiguous infrastruct
 
     * **Explain the blocks**
       * Constraint Normalizer converts job needs into scheduler predicates.
+      * Pool Selector / Budget Admission chooses an eligible pool using policy, current load, locality, and a versioned GPU-budget lease before consuming a pool-local topology snapshot.
       * Topology Graph Store models GPU, host, NVLink, PCIe, rack, fabric relationships, and DCGM-derived health state.
       * Placement Solver finds feasible allocations from a stable cluster snapshot.
       * Fairness/Preemption Policy computes per-queue fair share from quota, limit, over-quota weight, and priority.
@@ -1166,11 +1172,12 @@ For L7, the interviewer is testing whether you can turn an ambiguous infrastruct
       * Node discovery updates topology.
       * Operators define placement, queue, reclaim, consolidation, and preemption policies.
       * Scheduler snapshots nodes, jobs, queues, podgroups, topology, and health before each scheduling cycle.
+      * The pool selector assigns an admission epoch and budget version; a pool-local solver may bind only if both remain current at commit time.
       * Solver scores candidate placements, records decisions, and emits explainability events for allocation, consolidation, reclaim, and preemption.
 
     * **Explain the data flow**
       * Job enters queue.
-      * Scheduler reads topology and resources.
+      * Scheduler selects a pool, reads its topology and resources, and reserves a budget lease.
       * Placement is written to cluster manager.
       * Job runs and reports performance metrics back to improve scoring.
 
@@ -1191,6 +1198,12 @@ For L7, the interviewer is testing whether you can turn an ambiguous infrastruct
         * Consumes passive DCGM health watches for PCIe, memory, thermal/power, NVLink, NVSwitch, ConnectX, and driver signals.
         * Filters hard-failed GPUs from new allocations, de-prioritizes warning GPUs for high-priority gangs, and requests active diagnostics only during safe prologue, epilogue, or maintenance windows.
         * Avoids treating a passive healthy result as proof that every subsystem passed an active stress test.
+      * **Cross-pool admission and binding fence**
+        * Keeps a compact, eventually refreshed pool directory with allocatable capacity, policy class, topology capabilities, health summary, and a monotonically increasing budget version; it is advisory for selection, never the authority for a final bind.
+        * Issues a short-lived `(job_attempt, pool_id, budget_version, placement_epoch)` reservation. The selected pool atomically validates the epoch, charges the queue budget, and creates the gang reservation; any replay returns the original outcome rather than charging twice.
+        * Treats deadline as an admission contract: jobs that cannot start before their declared deadline are rejected or downgraded before consuming a scarce gang reservation, rather than lingering indefinitely in a queue.
+        * On live policy changes, lets in-flight attempts finish against their acknowledged version while new admission uses the new version. Revocation is an explicit preemption workflow, not an implicit side effect of changing a threshold.
+        * Invariant: exactly one pool can own a live attempt generation, and losing a race or lease expiry releases both the pool budget and every provisional device hold.
       * **DRA allocation and quota bridge**
         * Converts high-level accelerator requests into runtime-visible `DeviceClass` and `ResourceClaimTemplate` shapes when using Kubernetes Dynamic Resource Allocation.
         * For NVIDIA GPU Operator deployments, treats the `GPUCluster` DRA path as separate from the legacy `ClusterPolicy` device-plugin path, with managed classes such as `gpu.nvidia.com`, `mig.nvidia.com`, and `vfio.gpu.nvidia.com`.
@@ -1241,6 +1254,12 @@ For L7, the interviewer is testing whether you can turn an ambiguous infrastruct
       * The main tradeoff is sharper device semantics versus more places for admission and binding to diverge. If a claim cannot be prepared, the platform needs timeout-driven eviction, quota release, and idempotent retry.
       * Preemption remains a caveat for DRA resources in upstream Kubernetes documentation: a higher-priority DRA workload may wait until a conflicting running workload releases the device. Treat preemption support as runtime-specific until verified.
       * Recommendation: use DRA for heterogeneous GPU fleets, MIG, secure multi-node NVLink domains, device-level quarantine, and gradual extended-resource migration, but keep scheduler explainability around both quota admission and final claim binding.
+
+    * **Static pool quotas vs live budget trading and deadline admission**
+      * Static pool quotas make capacity ownership and incident isolation easy to explain, but strand GPUs when an inference pool is idle and an adjacent pool has an urgent batch or interactive backlog.
+      * Live pool-budget trading improves fleet utilization when it changes only explicitly safe controls (replica targets, budget, SLA threshold, or routing policy) and preserves a versioned audit trail. It adds a distributed commit problem: the global selector can be stale while a local planner has already consumed capacity.
+      * Deadline-ordered queues can reduce tail misses for bounded-latency inference, but only if expiry occurs before admission and is visible to callers. Otherwise a deadline field merely changes queue order while still wasting GPU work on requests that are already too late.
+      * Recommendation: reserve a minimum per critical pool, borrow only revocable surplus through short leases, and fence the final gang bind with the pool's acknowledged budget version. Use earliest-deadline-first only within a policy class, retain fairness aging and per-tenant caps, and export deadline rejection, stale-budget retry, and lease-expiry metrics.
 
 ---
 

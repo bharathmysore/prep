@@ -15,6 +15,7 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
 * OpenAI Codex harness platform note: https://developers.openai.com/blog/codex-as-a-platform
 * OpenAI repetitive workflow automation note: https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex
 * OpenAI Agents API public beta: https://openai.com/index/introducing-the-agents-api/
+* OpenAI API changelog: https://developers.openai.com/api/docs/changelog
 * OpenAI WebMCP Challenge: https://openai.com/webmcp-challenge/
 * OpenAI Workspace Agents help: https://help.openai.com/en/articles/20001143/
 
@@ -1484,6 +1485,7 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
   **Functional Requirements**
   * Define reusable workflows with instructions, allowed tools, required inputs, expected outputs, and approval points.
   * Start runs from CLI jobs, SDK/API callers, schedules, chat, or an agent-ready web page, with task, model, tools, environment, identity, and artifact destination specified at session creation.
+  * Support a bounded synchronous run as well as an explicitly selected long-running background window; expose a durable run handle, progress stream, cancellation, deadline, and terminal artifact manifest for either mode.
   * Let agents discover and use MCP, custom functions, built-in tools, and browser-side app tools through structured schemas instead of screen-only UI guessing.
   * Fan out independent investigation, implementation, validation, or review work to bounded subagents and merge their evidence into one run result.
   * Persist commands, decisions, artifacts, status, approvals, failures, and final summaries for future runs.
@@ -1496,6 +1498,7 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
   * Elastic execution for bursty agent fleets without keeping idle customer infrastructure warm.
   * Low-friction authoring so operators capture context while doing the work.
   * Clear blast-radius limits for automated background execution.
+  * A documented cost and latency contract for asynchronous compaction and long-running background work: background maintenance must never make a completed or cancelled run look active again.
   * Portability across local apps, static web apps, CI jobs, and internal operational dashboards.
 
   **High Level Design And Diagram**
@@ -1525,7 +1528,7 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
 
   **Explain The Blocks**
   * Workflow Entry Point chooses the integration layer: noninteractive CLI execution for bounded jobs, SDK/API sessions for managed cloud agents, app-server sessions for streamed events and approvals, or WebMCP for live browser-side app tools.
-  * Session Spec is the durable contract for a run: task text, model choice, tool list, sandbox type, secret vaults, skill/capability directories, cost policy, and output location.
+  * Session Spec is the durable contract for a run: task text, model choice, tool-list revision, sandbox type, secret vaults, skill/capability directories, cost policy, selected execution window, deadline, and output location.
   * Agent Harness owns the loop: gather context, plan, call tools, delegate subagents, request approval, checkpoint, and produce structured output.
   * Context Loader reads prior notebooks, Markdown indexes, run history, tickets, runbooks, and repository files to avoid relearning the workflow each time; automatic compaction preserves decision state across context windows.
   * Tool Search and Tool Registry expose only the tools a workflow needs, with schemas, risk class, resource scope, approval mode, and lazy loading so rarely used tool definitions do not crowd out working context.
@@ -1535,11 +1538,11 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
 
   **Explain The Control Flow**
   * Platform owners define global permission classes, sandbox profiles, network policies, retention rules, and approval requirements.
-  * Workflow authors capture a repeatable procedure as instructions plus tool grants, test it in review mode, then publish a version.
-  * Schedules, CI jobs, or API callers start pinned workflow versions by creating a session with explicit task, model, tools, environment, vaults, and maximum subagent concurrency.
+  * Workflow authors capture a repeatable procedure as instructions plus tool grants, test it in review mode, then publish a version. A tool-list update is a new policy revision, not an implicit additive grant: validation must reject an accidental removal of required tools and audit the old and new complete lists.
+  * Schedules, CI jobs, or API callers start pinned workflow versions by creating a session with explicit task, model, tools, environment, vaults, maximum subagent concurrency, and a synchronous or bounded background execution window.
   * The harness loads compact context, searches for relevant tools, runs programmatic tool calls in parallel where safe, and delegates independent branches to subagents with bounded assignments.
   * Policy decides which steps run automatically, which require approval, and which are blocked.
-  * Each run writes a durable summary and artifact index before completion so the next run starts with current operational context.
+  * Each run writes a durable summary and artifact index before completion so the next run starts with current operational context. Asynchronous compaction is separately tracked work: it records the source checkpoint and output version, is cancellable with its parent session, and cannot overwrite a newer summary.
 
   **Explain The Data Flow**
   * A trigger creates a task with workflow version, inputs, identity, and target resources.
@@ -1567,7 +1570,11 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
   * **Question: How do you keep recurring runs from losing context?**
     * Chat history alone is hard to search, easy to fork, and poor as an operational record.
     * Durable notebooks plus Markdown indexes make commands, outcomes, and decisions discoverable by humans and agents; automatic compaction keeps long sessions alive without treating the full transcript as hot context.
-    * Recommendation: write compact run summaries, link durable artifacts, preserve approval and side-effect records, and promote stable procedures into versioned workflow definitions.
+    * Recommendation: write compact run summaries, link durable artifacts, preserve approval and side-effect records, and promote stable procedures into versioned workflow definitions. Treat background compaction as an optimistic, versioned job: publish only if its source checkpoint is still current, otherwise discard and retry from the newer checkpoint.
+  * **Question: How should a platform model long-running background work?**
+    * A synchronous request has simple client semantics but cannot tolerate intermittent workloads that legitimately run for hours. An open-ended asynchronous job supports those workloads but makes quota, cancellation, stale policy, and forgotten-run costs hard to bound.
+    * Use an explicitly chosen, finite execution window with a deadline, budget, heartbeat, and durable run handle. Allow a renewal only through policy evaluation at a checkpoint; do not silently extend a scheduled run after its original authorization or tool grants have expired.
+    * Recommendation: persist `policy_revision`, `tool_list_revision`, `deadline`, and `budget` with every task and child task. At each checkpoint, fence completion and side effects against that immutable run contract; a newly published workflow starts a new run rather than mutating an in-flight one.
   * **Question: How much autonomy should scheduled workflows have?**
     * Full automation reduces toil but can mutate the wrong target when input discovery or policy is stale.
     * Review-only automation is safe but may not remove enough operational load.
