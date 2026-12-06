@@ -1,0 +1,29 @@
+CO MEANING AND TROY CLAIMS — NOVEMBER 19, 2026
+
+User: What does our agreement about CO indicate? Is it what Troy is claiming to be?
+
+CO is ambiguous in this thread: Certificate of Occupancy versus change order. Latest Troy November 19 09:50 PST email addresses both; review covers both and does not assume the user has clarified which.
+
+CERTIFICATE OF OCCUPANCY / PAYMENT
+- Section 9.1, payment item 4, PDF p13: remaining 10% of total contract price payable upon issuance of Certificate of Occupancy for completed project. This supports Troy's CO milestone statement.
+- Sections 9.1.7/9.1.12, pp14-15: at Substantial Completion payment of unpaid balance less 150% of Carney's estimated cost of completing unfinished items agreed as to extent and time. No express requirement for independent subcontractor quotes or internal vendor invoices. Troy's CURRENT Nov19 email expressly acknowledges this mechanism and payment reconciliation; do not characterize it as an unqualified demand for every dollar despite all unfinished work.
+- Section 9.3, p15: reasonably necessary application adjustments/rejections for specified loss/damage risks to extent Carney responsible, including defective work not corrected or timely correction not commenced following written notice. Not unlimited discretion to withhold all money.
+- Section 9.1.2, pp13-14: written acceptance/rejection and payment of undisputed portions according to contractual process; lack of independent quotes does not itself create a new payment condition.
+- Section 9.4.1, p16: final payment when fully completed, with conditional final lien waiver; reconcile with substantial-completion mechanism rather than ignoring either clause.
+- Section 2.4.23, p3: Substantial Completion date confirmed by certificate signed by BOTH parties; intended-use threshold without unscheduled disruption. City CO and contractor SC certificate are separate. Owner signature absence is a document issue, not proof no payment can be due.
+- Practical conclusion: Troy has textual support for a payment milestone, but exact final balance and outstanding work remain subject to appropriate reconciliation and adjustments. Do not frame disputed partial amounts as established debt or advise paying an unverified number.
+
+CHANGE ORDERS / DOCUMENTATION
+- Section 2.4.3, p2: written order signed by Owner and Design-Builder identifying changes in scope/time. Sections 8.1.1/8.1.2, p12: authorized change orders, separate design-services component, good-faith negotiation.
+- Section 8.5.1, p13: price increase/decrease is a mutually accepted, itemized lump sum. Supports Troy's fixed-price characterization; does not make each approved CO reimbursable at actual supplier costs.
+- Section 8.6, p13: written increase/time claim notice within 10 days of occurrence/recognition (later), normally before work except emergency; supporting claim documentation within 10 days after notice unless extended by agreement; Owner written response within 5 days, silence deemed denial. This is a change-claim procedure and not an express unlimited post-approval audit entitlement. Missing support should be reconciled, not treated as automatically voiding a signed CO.
+- Section 3.10, p9: confidentiality of specified/marked estimating systems and historical/parameter cost data, not an express blanket exemption from all project documentation or Article 8 support.
+- Troy's refusal to provide every internal invoice/independent quote has support in absence of an express open-book audit requirement. A claim that no itemization, claim support, payment allocation or performance verification is required would be too broad. His email does not expressly say he refuses the signed-CO/payment ledger.
+- Strong request: signed COs; approved descriptions/prices/revisions; documentation appropriate to each adjustment; markup/tax calculation bases; payments received and applied; credits and unapplied balances; exact unperformed scope and agreed credit or completion date. Distinguish receipts for OWNER payments from invoices sent by suppliers to Carney.
+- Signed CO scope still has to be delivered, or deletion and corresponding price adjustment agreed. Actual supplier spending less than the approved fixed price alone does not establish overpayment.
+- Section 8.1.3, p12 ordinarily allows no changed work until executed CO; Section 8.5.2, p13 separately provides an estimate + written owner direction + 50% of estimated cost mechanism for disputed ORIGINAL-SCOPE work with reserved rights. Do not apply automatically to every price dispute, all historic work or unilateral payment offset.
+
+Source agreement: /Users/bmysoren/Desktop/2026/iSmash/Construction/Construction_Estimate_Increased_iSmash_Everett.pdf
+Source email archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-11-19_refresh.json
+
+No email sent, payment authorized, proposed credit accepted or source document changed. Earlier request to have Carney provide the payment reconciliation rather than disclosing owner's calculated difference remains unchanged.

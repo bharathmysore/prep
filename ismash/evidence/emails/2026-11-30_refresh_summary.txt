@@ -1,0 +1,55 @@
+EMAIL REFRESH — November 30, 2026, checked through 3:01 PM PST
+
+Previous verified archive boundary: November 28, 2026, 8:40:34 PM PST.
+The broad mailbox search traversed 12 complete result pages (366 results, 253 later than the prior cutoff). Targeted domain searches and a final boundary recheck were also completed. Thirteen relevant full messages were preserved.
+
+IMMEDIATE ACTION — HVAC, SMOKE-GENERATING DEVICES AND FIRE SAFETY
+
+- Motion Property Group reported that JH Kelly tentatively reserved Thursday, December 3 for the ignition-board replacement, conditioned on receipt of the required parts. The appointment is not yet confirmed.
+- Motion says Friday's service restored fan operation, but the technician advised that circulation alone is not adequate ventilation for activities involving smoke bombs because smoke and airborne particulates are recirculated rather than removed.
+- At ownership's direction, Motion instructed the tenant to discontinue smoke bombs and other smoke-generating devices immediately until the safety concerns are evaluated and the landlord gives written approval.
+- Motion requested confirmation of receipt and discontinuance, direct coordination with Bay Alarm, copying property management, and delivery of findings/recommendations for ownership review.
+- Motion states that any additional ventilation/exhaust, engineering, permits, equipment, installation, maintenance and business-operation-related repairs would be the tenant's responsibility, subject to prior written landlord approval and code compliance. This is Motion/ownership's stated position, not an independent legal conclusion.
+- The fire alarm and monitoring are to remain fully operational; no modification is authorized.
+
+QUAINT OAK — CARNEY PAYMENT AND REMAINING FUNDS
+
+- Rose Moran reported $73,179.91 in remaining loan funds and stated $52,184.44 is still shown as owed to Carney.
+- Quaint Oak asked the owner to specify how much should be released to Carney. Rose says any remaining funds will be placed in escrow and released after the final amount is determined.
+- If the amount paid to Carney differs from $52,184.44, Quaint Oak requires an updated Carney invoice.
+- Rose says final lien releases have been received for the $52,184.44 payment figure. A different payment figure may require updated closeout/payment documentation.
+- Outstanding bank compliance items listed by Rose: Business Interruption insurance, Business Personal Property insurance, Workers' Compensation evidence with quarterly employee/payment reporting, and the equipment list. The equipment-list DocuSign was sent and a later DocuSign notice confirms all parties completed it.
+- Principal and interest payments begin January 1, 2027 by automatic debit from the Quaint Oak checking account.
+- Steven Willard calculated the regular monthly principal-and-interest payment as $7,264.57, based on $550,000 at 9.50% amortized over 116 months.
+
+CARNEY / CONSTRUCTION CLOSEOUT
+
+- No new direct Carney message was found after the prior cutoff. No Onesta message, City of Everett message or direct authored iSmash corporate operational response was found.
+- There is no new email confirmation that the Room 3 door or paint-room levers scheduled for the week of November 30 were installed.
+- No new Carney revised invoice, completion-cost estimate, warranty-process response, manual delivery, push-bar resolution, CO reconciliation or payment-credit confirmation was found.
+- The latest direct Carney position therefore remains Troy's November 19 response, followed by the owner's detailed November 19 reply.
+
+RENT / LANDLORD
+
+- Carrie Walker/First Western said the landlord reported that rent had not been received.
+- Divya replied that rent is due December 1 and asked when the landlord contacted Carrie.
+- Carrie replied that he sent the message the prior week and may have been asking Carrie to remind the tenants.
+- The email thread does not establish whether payment has since been made or received.
+
+INSURANCE
+
+- Ashley Michalson acknowledged the detailed insurance-comparison questions and is checking them with the underwriter. She asked for a final opportunity to respond before the owners select coverage.
+- No carrier answers, complete form package, revised quote, binder, policy, financing acceptance or effective-coverage confirmation was supplied in the new message.
+- The earlier Insurance Allies DocuSign reminder and IFS tax-evidence request were inside the overlap window and already preserved in the November 28 archive; no newer post-cutoff response or completion was found.
+
+CAMERA WARRANTY
+
+- UCS requested a photo showing the camera's serial number. Scott Godfrey stated that once the unit is treated as under warranty, UCS will send a replacement.
+- No serial-number photo or shipment confirmation was found in the checked window.
+
+ATTACHMENTS AND INTEGRITY
+
+No material file attachments were reported on the 13 preserved messages. DocuSign links and inline signature graphics were not materialized as attachments. The complete connector bodies, IDs, recipients, timestamps, links and query audit are preserved in 2026-11-30_refresh.json.
+
+No email was sent, drafted, moved, deleted, categorized or marked read/unread. No Carney payment, bank disbursement, insurance binding, rent payment or other external action was authorized or performed.
+

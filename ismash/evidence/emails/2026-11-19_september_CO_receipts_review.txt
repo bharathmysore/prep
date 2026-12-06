@@ -1,0 +1,30 @@
+Earlier disputed change orders: receipts and supporting documents
+Reviewed November 19, 2026
+
+User asks whether drilling, HVAC inspection and other September charges required original receipts.
+
+Conclusion
+Carney needed to substantiate additional price/time claims under Section8.6. The agreement's words are appropriate supporting documentation, not original receipts for every change order. The appropriate support depends on the representation and pricing basis of each item.
+
+Specific evidence
+August10,2026 at10:55PDT owner asked for separate COs and City permit receipts. At10:59PDT Troy replied: Let me dig them up and break that out. This is a stronger historical basis to follow up City receipts than a broad request for all proprietary supplier invoices. It does not establish a promise to produce every internal invoice.
+
+CO7 actually reads HVAC permit review and fees ($4,428.92). CO8 electrical permit review and fees ($2,450); CO9 plumbing permit review and fees ($2,214.44). Municipal fees should be separated from review, administration, service costs, markup and taxes. The PDFs have no attached receipt support and blank Backup Attached fields, but that does not establish no support was ever supplied elsewhere. They do not say at cost, pass-through or actual-cost reimbursement.
+
+For the municipal component, request City fee assessments, permit numbers, receipts/payment confirmations and reconciliation. For a claimed inspection/review service, request who performed it, date, scope, report/deliverable, basis for addition to original scope and relevant invoice if actual reimbursement is claimed. Electronic copies are sufficient for this document request; physical original possession is not an express contractual condition.
+
+For drilling, request the contemporaneous work order/invoice or other appropriate support for the scope and basis of the additional charge, identifying provider, location/quantity, dates and approval. The May29 transcript at19:34-20:10 records Ron saying he would cover drilling and there would be no charge. A supplier invoice might establish expense but not that owner was responsible for the expense. Later CO6 signed September24 states Steel plate drilling $8,700. Do not ignore the later signature or treat the May representation as conclusively overriding it. Scope, representations, approvals and any preserved reservations need reconciliation.
+
+Contract references
+Section8.5.1 PDFp13: mutually accepted itemized lump sum.
+Section8.6 PDFp13: price/time claim notice within10days of event/recognition (later), normally before work except emergency; support within10days after notice unless mutually extended; owner response within5days, silence denial.
+Section3.10 PDFp9: specified/marked estimating/historical/parameter cost confidentiality, not blanket exemption from claim support.
+ExhibitB PDFp24 excludes permit fees but does not itself establish at-cost reimbursement.
+Signed forms have no express original-receipts clause or visible general release/reservation text.
+A signed lump-sum CO is not automatically invalid or refundable because underlying receipts are missing.
+
+Suggested request
+Troy, this request concerns the supporting documents for the earlier disputed change orders, including the City permit receipts requested on August10, when you replied that you would dig them up and break them out. Please provide the City-issued fee assessments and receipts for the municipal charges, separately identify review, inspection, administration and markup components, and explain how they reconcile to each approved CO. For drilling, please provide the contemporaneous supporting records and reconcile the charge with Ron's May29 statement that it would be covered without a charge to us. Please identify any requested support already delivered and when it was sent.
+
+No email sent or original evidence altered. User preference remains to have Carney provide the payment reconciliation rather than state the owner's calculated payment difference.
+

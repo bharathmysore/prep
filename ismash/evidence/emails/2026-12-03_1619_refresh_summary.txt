@@ -1,0 +1,103 @@
+iSMASH EMAIL REFRESH — DECEMBER 3, 2026, 4:19 PM PST
+
+Coverage
+- Baseline: December 2, 2026 at 1:01:49 PM PST.
+- Checked through: December 3, 2026 at 4:19:32 PM PST.
+- Outlook scan: 290 unique messages across ten pages; 159 were after the baseline and 19 were project-relevant.
+- Four material PDF attachments were downloaded and preserved locally. Five inline signature/logo images were recorded as metadata only.
+- One unrelated American Express marketing message arrived at 4:06:27 PM PST. A later recheck found no newer message through the handoff boundary.
+- This reconciled checkpoint supersedes the 4:04 PM and 4:10 PM checkpoints for handoff purposes while preserving both earlier records unchanged.
+
+KEY DEVELOPMENTS
+
+1. Carney corrected the final invoice and payment documents
+- Jeff Howe stated that Carney applied the $1,000 change-order overpayment.
+- Jeff's email states total paid of $469,842.25 and an updated balance of $51,184.44.
+- The revised packet includes:
+  - Invoice #5 Revised for $51,184.44, including CO #10 for $3,356.40.
+  - AIA G702 showing original contract sum $459,870.00; net approved change orders $61,156.69; contract sum to date $521,026.69; prior payments $469,842.25; and current payment due $51,184.44.
+  - A notarized CONDITIONAL waiver and release upon final payment for $51,184.44. It becomes effective only after Carney receives and the bank clears the payment.
+- This does not establish that the remaining punch-list, HVAC, warranty/manual or subcontractor-release issues are complete. It is not an unconditional final release.
+- Bharath told the lender that open Carney items are expected to be addressed by the end of the week and that he is waiting before releasing payment. No later payment authorization or disbursement confirmation was found.
+
+2. Quaint Oak supplied its insurance-clause requirements
+- Real estate/hazard insurance mortgagee clause:
+  Quaint Oak Bank ISAOA/ATIMA
+  PO Box 2050
+  Carmel, IN 46082
+- Liability, BPP, Business Interruption, Workers Compensation, Builders Risk and other insurance:
+  Quaint Oak Bank ISAOA/ATIMA
+  501 Knowles Avenue
+  Southampton, PA 18966
+- Required listing:
+  - Liability: Certificate Holder and Additional Insured
+  - Business Contents: Certificate Holder and Lenders Loss Payee
+  - Business Interruption: Certificate Holder and Lenders Loss Payee
+  - Workers Compensation: Certificate Holder
+  - Builders Risk: Lender Loss Payee
+- Rose did not answer Bharath's separate question about whether the bank needs any additional revised Carney document.
+- Account alerts show two underlying debits: $5.00 and $445.00. The three $445 alerts are three notices about one Zelle transaction, not three separate withdrawals.
+
+3. Leavitt issued a revised formal proposal, but coverage is not bound
+- Ashley called it the best quote available based on the requested changes.
+- Cost:
+  - $14,440.67 paid in full including terrorism.
+  - $14,302.67 paid in full excluding terrorism.
+  - $3,688.17 down if financing.
+- The financing agreement shows $10,614.50 financed, an $838.20 finance charge, ten monthly payments of $1,145.27, and 16.875% APR.
+- The formal property schedule shows:
+  - Contents/BPP: $50,000
+  - Tenant Improvements: $500,000
+  - Business Income/Extra Expense: $177,500, Agreed Value, 1/6 Monthly Indemnity
+  - Building/Plate Glass: $50,000
+  - Outdoor Signs: only $2,500
+- The proposal shows a $2,500 GL deductible and identifies Equipment Breakdown, Assault and Battery, and Sexual Abuse/Molestation as not included.
+- The $2,500 outdoor-sign limit conflicts with Ashley's December 2 statement that signs would remain at $25,000. Ashley now says $25,000 can be requested at binding for an additional carrier-confirmed premium.
+- The package is a quote and signature request, not a binder or issued policy. Signed documents and payment are still required before Leavitt requests issuance and a binder.
+- A separate DocuSign reminder remains outstanding for the earlier Insurance Allies documents-to-bind package. The reminder is not proof that the older package was signed or bound.
+- No lender acceptance, certificate of insurance or binder was found.
+
+4. December 3 HVAC/fire-alarm meeting occurred
+Katie/Motion's written recap reports:
+- No immediate fire hazard was identified.
+- The existing fire-alarm system is functioning properly and the building does not have a fire-sprinkler system.
+- Smoke particles accumulating in detectors are causing unwanted alarms and may shorten detector life.
+- Bay Alarm will evaluate replacing designated-room smoke detectors with heat detectors, subject to code and approvals.
+- JH Kelly observed smoke particles in filters for two HVAC units and pink film beginning to accumulate in ductwork.
+- Filters replaced October 30 were reported saturated and needing replacement.
+- Continued accumulation may reach coils and affect equipment performance and life.
+- Options discussed were dedicated exhaust with HVAC duct relocation, or filtration at room duct openings.
+- Katie requested direct written service reports, photos, recommendations, Bay Alarm and JH Kelly proposals, filter replacement, duct cleaning and assessment of all three HVAC units.
+- Katie stated that the tenant acknowledged smoke particles entering HVAC and discontinued smoke bombs. She also stated the landlord's position that smoke-bomb-related work would be tenant-paid and that no work was then authorized.
+
+Important limitation:
+- Katie's email is a landlord/property-management recap. The direct JH Kelly and Bay Alarm service reports, photographs, causation analysis, cost proposals and code approvals were not in the mailbox at the boundary.
+- Therefore, the recap confirms observations and next steps but does not yet provide the requested contractor-level technical evidence or establish final cost responsibility.
+
+5. Bay Alarm monitoring
+- Bay Alarm asked for confirmation that monitoring should be active.
+- Katie confirmed monitoring invoices should go directly to the tenant.
+- Bharath asked for the procedure to update monitoring contacts.
+- No later Bay Alarm confirmation that contact/billing changes were completed was found.
+
+6. Operating bills
+- Snohomish County PUD confirmed a $115.84 payment on December 3.
+- PC Recycle invoice #000335 is $170.00 and overdue since November 30. The stated charges are $90 for two refrigerator/freezer or A/C recycling items and $80 for eight pounds of batteries.
+
+EXPLICIT NON-FINDINGS
+- No new Troy Fink or Ron Tobiasz response.
+- No itemized Carney response resolving the open punch list, HVAC balancing, warranty/manual, final releases or completion timing.
+- No direct JH Kelly or Bay Alarm service report or proposal.
+- No authorized remediation, heat-detector approval or HVAC baseline report.
+- No unconditional final lien release or recorded mechanics-lien filing.
+- No insurance binder, issued policy, COI or lender acceptance.
+- No proof that the older Insurance Allies DocuSign package was completed or bound.
+- No new authored message from Onesta, iSmash corporate, the City of Everett or Alex Jo/NW Prime.
+- No mailbox state was changed and no prior evidence was deleted.
+
+Preserved attachments
+- Carney revised final invoice/G702/conditional lien release packet.
+- Quaint Oak insurance clauses.
+- Leavitt revised formal insurance proposal.
+- Leavitt premium-finance option.
+

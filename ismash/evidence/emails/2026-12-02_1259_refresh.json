@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "archive_type": "incremental_outlook_no_change_check",
+  "generated_at_utc": "2026-12-02T20:59:37Z",
+  "generated_at_local": "2026-12-02T12:59:37-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-02_1248_refresh.json",
+    "checked_through_utc": "2026-12-02T20:48:08Z",
+    "sha256": "1a1fddccef0788b0a82a776dab3b2003f7b91ae1c504597e6460ad7aa2a94097"
+  },
+  "discovery": {
+    "broad_query": "received>=2026-12-02",
+    "broad_page_returned": 28,
+    "broad_has_more": true,
+    "broad_next_from_index": 28,
+    "broad_newest_message": {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sIQAAAA==",
+      "receivedDateTime": "2026-12-02T20:34:47Z",
+      "subject": "iSMASH - Onsite Meeting and Follow-Up",
+      "sender": "katie@motionpg.com"
+    },
+    "pagination_stop_reason": "The first result in the descending broad scan was older than the verified baseline boundary, so no mailbox message existed after the boundary.",
+    "final_boundary_recheck": {
+      "performed_at_utc": "2026-12-02T21:01:49Z",
+      "performed_at_local": "2026-12-02T13:01:49-08:00",
+      "newer_mailbox_message_count": 1,
+      "newer_relevant_message_count": 0,
+      "newest_message": {
+        "receivedDateTime": "2026-12-02T21:01:16Z",
+        "subject": "NVIDIA Senior Software Engineer, World Model - Autonomous Vehicles",
+        "sender": "jobalerts-noreply@linkedin.com"
+      },
+      "note": "The only message newer than the initial checkpoint was an unrelated LinkedIn job alert."
+    },
+    "tracked_domain_count": 16,
+    "targeted_queries": [
+      {
+        "domain": "carneycontracting.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "onestallc.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "ismashfranchise.com",
+        "isError": false,
+        "total_returned": 1,
+        "after_cutoff": [],
+        "newest": {
+          "receivedDateTime": "2026-12-02T14:26:24Z",
+          "subject": "Re: Territory clarification",
+          "from": "sshortino@ismashfranchise.com"
+        },
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "nwprime.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "motionpg.com",
+        "isError": false,
+        "total_returned": 1,
+        "after_cutoff": [],
+        "newest": {
+          "receivedDateTime": "2026-12-02T20:34:47Z",
+          "subject": "iSMASH - Onsite Meeting and Follow-Up",
+          "from": "katie@motionpg.com"
+        },
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "everettwa.gov",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "quaintoak.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "innovfs.net",
+        "isError": false,
+        "total_returned": 1,
+        "after_cutoff": [],
+        "newest": {
+          "receivedDateTime": "2026-12-02T13:41:25Z",
+          "subject": "Document Received: ShareFile Activity Notification",
+          "from": "servicing@innovfs.net"
+        },
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "leavitt.com",
+        "isError": false,
+        "total_returned": 3,
+        "after_cutoff": [],
+        "newest": {
+          "receivedDateTime": "2026-12-02T18:50:18Z",
+          "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+          "from": "ashley-michalson@leavitt.com"
+        },
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "insuranceallies.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "firstinsurancefunding.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "bayalarm.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "jhkelly.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "ucs-corp.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "firstwesternproperties.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      },
+      {
+        "domain": "managebuilding.com",
+        "isError": false,
+        "total_returned": 0,
+        "after_cutoff": [],
+        "newest": null,
+        "has_more": false,
+        "next_from_index": null
+      }
+    ]
+  },
+  "selection": {
+    "received_after_utc": "2026-12-02T20:48:08Z",
+    "selected_message_count": 0,
+    "attachment_count": 0,
+    "scope": "iSmash construction/Carney, Onesta, franchisor, landlord/property, City, SBA/lender/servicer, insurance, HVAC/fire-alarm vendors, shipment, bank and rent-management threads."
+  },
+  "findings": [
+    "At the 12:59:37 PM PST check, no mailbox message of any kind was newer than the verified 2026-12-02T20:48:08Z boundary.",
+    "All 16 tracked-domain searches returned zero messages after the boundary.",
+    "The 1:01:49 PM PST final recheck found one unrelated LinkedIn job alert and zero newer project-relevant messages."
+  ],
+  "explicit_non_findings": [
+    "No new Carney, Onesta, iSmash corporate, landlord/property, City of Everett, Quaint Oak/IFS, insurance, Bay Alarm, JH Kelly, UCS, First Western or ManageBuilding message.",
+    "No new Carney invoice, ledger, signed change order, closeout/warranty/final-release package, HVAC-balancing completion, lien filing or payment-resolution message.",
+    "No revised insurance quote, carrier approval, binder or bound-coverage confirmation.",
+    "No contractor findings or results from the planned December 3 landlord/HVAC/fire-alarm meeting."
+  ],
+  "messages": [],
+  "attachments": [],
+  "mailbox_mutations": []
+}

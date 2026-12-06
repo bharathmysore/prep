@@ -1,0 +1,265 @@
+LEAVITT/CSU SPECIMENS VS INSURANCE ALLIES/SPG QUOTE PACKAGE
+Review date: December 2, 2026
+
+Comparison assumption
+---------------------
+The owner's request ended after "Compare the insurances between". Based on the
+immediately preceding insurance review, this report treats the comparison as:
+
+1. Ashley Michalson/Leavitt's Cincinnati Specialty Underwriters (CSU)
+   customized specimen package; and
+2. The November 2026 Insurance Allies/AxeThrowingInsurance.com and SPG
+   Wholesale package using MUSIC and Kinsale.
+
+If a different second package was intended, this report should not be treated
+as that comparison.
+
+Evidence status
+---------------
+The three Leavitt PDFs on the Desktop are exact SHA-256 and byte-size matches
+to the December 2 evidence copies. No duplicate was created. The Leavitt PDFs
+are customized specimens with blank policy numbers and specimen markings; they
+are not a binder or issued policies. The prior documents are also quote
+documents, not evidence of bound or issued coverage.
+
+Executive result
+----------------
+Leavitt is $1,412.91 (9.23%) less expensive on the quoted cash total and offers
+$80,000 more Tenant Improvements coverage. However, the prior package is
+materially stronger as currently documented for BPP, BI/Extra Expense, signs,
+plate glass, equipment breakdown, assault-and-battery, and the scheduled GL
+contractual endorsements. The Leavitt specimens also contradict Ashley's
+email on the BI waiting period, sign limit, and Sexual Misconduct coverage.
+
+On the present record, the Leavitt email and specimens are not sufficiently
+reconciled to authorize binding. The option could become preferable after the
+carrier issues a corrected quote/form schedule, uses accurate revenue and
+operations, and adds the required property, contractual-party, lender, and
+liability terms.
+
+Headline comparison
+-------------------
+
+Item                              Leavitt / CSU          Prior IA/SPG
+Annual cash total                 $13,890.29             $15,303.20***
+Price difference                  $1,412.91 lower        --
+Carriers                          CSU                    MUSIC / Kinsale
+Market                            Surplus lines          Surplus lines
+Tenant Improvements               $500,000               $420,000
+BPP / stock                       $50,000                $100,000
+Business Income + Extra Expense   $100,000 stated limit $177,500
+Property deductible               $1,000 BPP/TI          $1,000 AOP/location****
+Property coinsurance              80%                    90%
+Outdoor signs                     $2,500 per sign*       $32,000
+Plate glass                       No separate $50k       $50,000
+Equipment breakdown               Not included           Included
+Theft                             No specific theft      Expressly excluded
+                                  exclusion located
+GL occurrence / aggregate         $1M / $2M              $1M / $2M
+GL products aggregate             $2M                    $2M
+Rented-premises limit             $100,000               $100,000
+Medical payments                  Excluded                Excluded
+GL deductible                     $2,500 per claim       $1,500 per occurrence
+Assault and battery               Excluded                $100k/$100k primary
+Sexual misconduct                 $100k/$100k primary**  Not specifically identified
+Excess occurrence / aggregate     $2M / $2M              $2M / $2M
+Workers compensation / EL         Not included            Not included
+
+* Ashley's email says $25,000, but the attached CP specimen provides only the
+  base extension of $2,500 per sign. No $25,000 sign endorsement is scheduled.
+** The GL specimen schedules a $100,000 each-claim/$100,000 aggregate Sexual
+  Misconduct endorsement, but Ashley's email says the current quote excludes
+  it. Written carrier clarification and a corrected quote are required.
+  The prior retail summary lists Sexual Abuse/Molestation as excluded, but no
+  separate primary Sexual Misconduct grant or full operative endorsement was
+  supplied; its exact primary status depends on the complete forms.
+*** Prior total is before optional terrorism or other added coverages.
+**** Coverage-specific application to signs, glass, equipment breakdown, and
+     every property loss is not established by the supplied prior schedules.
+
+Price and premium structure
+---------------------------
+Leavitt's total is exactly $13,890.29:
+
+- Property: $3,414.77 including stated taxes/fees.
+- Primary GL: $7,283.76 including stated taxes/fees.
+- Excess: $3,191.76 including stated taxes/fees.
+
+The prior cash total is $15,303.20 before optional terrorism or other added
+coverages:
+
+- Property: $5,395.69.
+- Primary GL: $5,104.01.
+- Excess: $4,803.50.
+
+The prior financing agreement would cost $15,917.74 after the $614.54 finance
+charge, with $4,740.64 down and ten payments of $1,117.71. No Leavitt finance
+terms were included, so cash totals are the only clean price comparison.
+
+All three Leavitt specimens show a proposed period of November 30, 2026 to
+November 30, 2027 and a 25% cancellation minimum-earned premium. CP and XS are
+marked not auditable; GL is auditable. The prior retail proposal instead shows
+November 13, 2026 to November 13, 2027, its GL carrier pages show November 11,
+2026 to November 11, 2027, and the excess effective/underlying information is
+incomplete or TBD. The prior package therefore also required date reconciliation
+before binding.
+
+Property findings
+-----------------
+1. Tenant Improvements: Leavitt is stronger at $500,000, versus $420,000.
+2. Contents: Leavitt is weaker at $50,000 BPP/stock, versus $100,000.
+3. BI/EE: Leavitt is weaker at a combined $100,000 stated limit, versus the
+   prior $177,500 with a 1/6 monthly limitation. The Leavitt form confirms that
+   Extra Expense uses the same $100,000 limit rather than adding another limit.
+4. Leavitt's BI form begins coverage 72 hours after direct physical loss;
+   Extra Expense begins immediately. Civil Authority also has a 72-hour wait,
+   a one-mile radius, and a maximum four-week period. This conflicts with the
+   email statement that there is no waiting period.
+5. Leavitt applies 80% BI coinsurance. A $100,000 limit avoids a coinsurance
+   penalty only when the applicable 12-month net-income-plus-operating-expense
+   basis is no more than $125,000. No BI worksheet or Agreed Value option is
+   completed. This is a potentially material underinsurance penalty.
+   The same 80% coinsurance applies to BPP and TI: on the scheduled limits, a
+   penalty can arise if the relevant BPP value exceeds $62,500 or TI value
+   exceeds $625,000, subject to the final valuation basis and policy terms.
+6. Leavitt's CP specimen has only $2,500 per sign, not the email's $25,000 and
+   not the prior package's $32,000. It has no separate $50,000 plate-glass
+   limit and no equipment-breakdown coverage part or endorsement.
+7. Leavitt expressly excludes flood. Off-premises utility failure is excluded
+   unless an applicable endorsement changes it; none was scheduled. Mechanical
+   breakdown is also excluded. These omissions matter for the lease's broad
+   business-interruption language and the building's recent HVAC history.
+8. Leavitt applies replacement cost to BPP and Tenant Improvements. No specific
+   theft exclusion was located, which is favorable compared with the prior
+   package's express theft exclusion, subject to all standard limitations and
+   the final issued policy.
+9. The prior quote describes BPP/TI as replacement cost, but its form schedule
+   also lists an Actual Cash Value endorsement without identifying the affected
+   property. The prior carrier must resolve that internal ambiguity.
+
+Primary GL findings
+-------------------
+1. Headline limits match. Leavitt's $2,500 deductible is $1,000 higher and its
+   form makes defense/claim expenses subject to the deductible.
+2. Leavitt completely excludes Assault and Battery, including negligent
+   security/supervision theories. The prior primary GL supplied a
+   $100,000/$100,000 sublimit with defense within that sublimit.
+3. The Leavitt specimen includes Sexual Misconduct at $100,000 each claim and
+   aggregate, with a $2,500 deductible and defense expenses inside the limit.
+   Because the email says the current quote excludes this coverage, do not
+   rely on it until the carrier resolves the conflict in writing. The forms
+   also contain a broad Assault-and-Battery exclusion that expressly includes
+   sexual assault, alongside a separate endorsement purporting to add limited
+   Sexual Misconduct coverage; the carrier should confirm their precedence and
+   coordination.
+4. Leavitt has automatic Additional Insured wording for qualifying written
+   non-construction contracts and conditional primary/noncontributory status
+   when required in a pre-loss written agreement. No blanket GL waiver-of-
+   subrogation endorsement, or endorsement naming NW Prime, Quaint Oak, or
+   iSmash Franchising, was found. The prior quote schedules written-contract
+   and class-specific Additional Insured forms and expressly blanket
+   primary/noncontributory and waiver forms.
+5. The Leavitt GL is auditable and uses only $100,000 of gross sales. The prior
+   package used approximately $355,000 and specifically described Rage Room,
+   Splatter Room, and Gift Shop. Unless $100,000 is the correct annual forecast,
+   the Leavitt premium can increase at audit and the operating description may
+   be incomplete. Correct revenue and all attractions before binding.
+6. No total fire exclusion comparable to the prior Kinsale quote was located
+   in the Leavitt form schedule. That is favorable, but the final quote and
+   issued forms must confirm it.
+
+Excess findings
+---------------
+Leavitt provides $2 million over the scheduled CSU primary GL only. It has no
+duty to defend; it may participate at its discretion. It does not broaden
+primary coverage, does not drop down for an uncovered or unavailable primary
+loss, and separately excludes Assault or Battery. The Sexual Misconduct
+endorsement is not scheduled as underlying insurance, so the $2 million
+excess should not be assumed to sit above that $100,000 sublimit.
+
+The prior Kinsale excess also has material limitations: defense expenses can
+reduce limits, it is non-drop-down, and it excludes assault, battery, abuse,
+and molestation. Neither excess should be described simply as an unrestricted
+additional $2 million.
+
+Lease, landlord, lender, and franchisor gaps
+--------------------------------------------
+Both alternatives use non-admitted/surplus-lines carriers, so neither document
+set by itself proves compliance with any lease language requiring admitted
+coverage. Obtain written landlord acceptance if necessary.
+
+The Leavitt declarations also state that the surplus-lines contract is not
+protected by a Washington guaranty association.
+
+The Leavitt specimens do not show:
+
+- NW Prime and required related parties named on operative endorsements;
+- Quaint Oak as lender loss payee/mortgagee with the needed lender wording;
+- iSmash Franchising as required additional insured;
+- a blanket GL waiver of subrogation;
+- required landlord/lender/franchisor-specific cancellation or material-change
+  notice and nonvitiation wording (the forms do contain standard cancellation
+  notice to the first Named Insured: 10 days for nonpayment and 30 days for
+  other cancellation);
+- Workers Compensation and Employers Liability/WA stop-gap coverage.
+
+Ashley's email says these requirements can be addressed, but that is not a
+substitute for the actual endorsements. The prior package schedules broader GL
+contractual endorsements, but it also does not by itself prove every named
+landlord/lender/franchisor endorsement or Workers Compensation compliance.
+
+Corrections to request before a Leavitt binding decision
+--------------------------------------------------------
+1. A corrected carrier quote and form schedule resolving all email/specimen
+   conflicts: 72-hour BI wait, $2,500-per-sign base limit, Sexual Misconduct,
+   and confirming the known audit structure (GL audited; CP and XS not audited).
+2. A BI worksheet and either an adequate BI/EE limit or an Agreed Value/
+   coinsurance solution; confirm Extra Expense, restoration, extended BI,
+   civil-authority, utility interruption, and dependent-property terms.
+3. Schedule outdoor signs for at least the required amount, $50,000 glass,
+   equipment breakdown with BI/EE, and any required utility/flood solution.
+4. Correct the $100,000 auditable sales basis and confirm that all operations
+   are classified: smash/rage rooms, paint/splatter rooms, axe throwing if
+   offered, parties, food/beverage, merchandise, and any mobile operations.
+5. Add or price an Assault-and-Battery sublimit; confirm the exact Sexual
+   Misconduct sublimit and whether excess can schedule it.
+6. Provide the exact NW Prime, Quaint Oak, iSmash Franchising, waiver-of-
+   subrogation, primary/noncontributory, lender loss-payable/mortgagee,
+   nonvitiation, and cancellation-notice endorsements.
+7. Provide separate Workers Compensation, Employers Liability, and applicable
+   Washington stop-gap evidence.
+8. Provide financing terms, carrier financial rating, final taxes/fees,
+   confirmation of the 25% minimum-earned terms, and a binder before treating
+   coverage as effective.
+
+Bottom line
+-----------
+At current wording, the prior IA/SPG package is the more complete documented
+package even though it costs more and has serious weaknesses: theft exclusion,
+lower TI, surplus-lines status, inconsistent proposed dates, ambiguous ACV
+endorsement, and scheduled primary-GL exclusions involving fire, construction,
+water-related injury/property damage, and injury to independent contractors or
+subcontractors, plus excess gaps. Its retail proposal also identifies Kinsale
+as A-/VIII while the carrier quote says A/XIV; that discrepancy requires
+resolution. Leavitt can be the better-value option only after the written
+corrections above are incorporated into the actual quote, binder, and issued
+forms. Do not rely on email summaries where they conflict with the attached
+specimen language.
+
+Sources reviewed
+----------------
+Leavitt evidence:
+- evidence/insurance/attachments/2026-12-02/CP Specimen Policy.pdf
+  Key displayed pages: 1, 4-5, 14-17, 30, 38-42, 53-57, 65, 70-71.
+- evidence/insurance/attachments/2026-12-02/GL Specimen Policy.pdf
+  Key displayed pages: 1, 4-6, 16, 18, 45-47, 52-53, 61, 69-70, 74-78.
+- evidence/insurance/attachments/2026-12-02/XS Specimen Policy.pdf
+  Key displayed pages: 1, 4-5, 19-20, 25, 28-29, 38.
+- evidence/emails/2026-12-02_refresh.json
+
+Prior IA/SPG evidence:
+- evidence/insurance/2026-11-22_operational_review/2026-2027 Insurance Proposal.PDF
+- evidence/insurance/2026-11-22_operational_review/2026-2027 Refresh Prop Quote SPG.PDF
+- evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed GL Quote SPG.PDF
+- evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed Excess Quote SPG.PDF
+- evidence/insurance/2026-11-22_operational_review/2026-2027 Finance Agreement.PDF

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-04T00:10:01Z",
+  "algorithm": "SHA-256",
+  "checked_through_utc": "2026-12-04T00:10:01Z",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-03_1610_refresh.json",
+      "size_bytes": 147002,
+      "sha256": "442b957142f89d15e7b4d245ba7011a07611194e7c5e2100febc204a35bcb0e9"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-03_1610_refresh_summary.txt",
+      "size_bytes": 6683,
+      "sha256": "37c1ae8ac10acb960d9972b43572c54371907cf30a91c1cc9e675df24fe66dd5"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-02_Carney_CCS_Invoice_51184.44_Revised.pdf",
+      "size_bytes": 1130584,
+      "sha256": "9c3c94eb63964767b83e41c7bc340cd83ab5440aa104e7cebc70ad75fd39563e"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Quaint_Oak_Insurance_Clauses.pdf",
+      "size_bytes": 50031,
+      "sha256": "cb48608d9a9571645354c42e2334e2bbec5347d8ea25b268fb41062e6298dc79"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Leavitt_Smash_District_LLC_Proposal.pdf",
+      "size_bytes": 2135079,
+      "sha256": "cb0c246d738503124d35317c27956e69e0233fef28dae1f88513508934aad995"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Leavitt_Smash_District_LLC_Financing_Option.pdf",
+      "size_bytes": 934158,
+      "sha256": "66d4ff68bef8762ad59f218f8f10517c91b6b2b13e6894ac742050fff3621a5f"
+    }
+  ],
+  "notes": [
+    "The JSON archive preserves sixteen selected Outlook messages with complete connector-provided bodies and headers.",
+    "Four non-inline PDF attachments were downloaded and hashed; five inline signature/logo images were retained as metadata only.",
+    "Relevant PDF pages were rendered and visually inspected for the summarized Carney, lender and Leavitt terms.",
+    "All prior email evidence remains unchanged.",
+    "No mailbox state was changed during this refresh."
+  ]
+}
+

@@ -1,0 +1,33 @@
+{
+  "refresh_date_local": "2026-11-23",
+  "timezone": "America/Los_Angeles",
+  "retrieved_at_utc": "2026-11-23T15:26:30Z",
+  "retrieved_at_local": "2026-11-23 07:26:30 PST",
+  "baseline_archive": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-23_refresh.json",
+  "baseline_sha256": "dc59befc6f6cd8ba112c91f6c01ba8f79de1d47288c2c740df4e4dffa5c4ed92",
+  "baseline_retrieved_at_utc": "2026-11-23T15:23:13Z",
+  "query": {
+    "filter": "receivedDateTime ge 2026-11-23T15:10:00Z",
+    "order_by": "receivedDateTime desc",
+    "top": 30,
+    "skip": 0
+  },
+  "pagination": {
+    "count": 4,
+    "has_more": false,
+    "next_from_index": null
+  },
+  "new_relevant_message_count": 0,
+  "messages": [],
+  "findings": [
+    "No additional project messages found after the morning archive in the completed overlapping live check.",
+    "Morning archive preserves nine overnight relevant full-body messages, including three failed insurance-revision sends and corresponding nondelivery reports, one DocuSign reminder and two procurement messages.",
+    "No newer Carney/Alex/Onesta/iSmash/City/Quaint Oak reply found. Requested November23 fountain inspection remains unconfirmed.",
+    "No accepted policy changes, insurance binding or new payment authorization established."
+  ],
+  "limitations": [
+    "This is an incremental read-only check referencing the preserved morning export, not a fresh re-export of all earlier messages.",
+    "No new relevant attachments, so no attachment download attempted.",
+    "No email sent, mailbox state modified, document signed, payment authorized or previous evidence overwritten/deleted."
+  ]
+}

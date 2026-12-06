@@ -1,0 +1,66 @@
+{
+  "refresh_date_local": "2026-11-30",
+  "timezone": "America/Los_Angeles",
+  "retrieved_at_utc": "2026-11-30T23:18:49.090Z",
+  "retrieved_at_local": "2026-11-30 15:18:49 PST",
+  "baseline_archive": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-30_refresh.json",
+  "baseline_sha256": "40066fbbd291b758622e61f72691beb8e4531f5fe5a0ec04c89ea1ca34abe2f1",
+  "baseline_verified_boundary_utc": "2026-11-30T23:01:46Z",
+  "baseline_verified_boundary_local": "2026-11-30 15:01:46 PST",
+  "overlap_start_utc": "2026-11-30T22:55:00Z",
+  "scope": "Incremental read-only Outlook refresh covering Carney, Onesta, iSmash, Alex/NW Prime and Motion Property Group, City of Everett, Bay Alarm and HVAC, First Western/rent, UCS, Quaint Oak/IFS, Ashley/Leavitt, Insurance Allies, FIRST Insurance Funding, SPG/AxeThrowingInsurance, DocuSign and related project vendors.",
+  "broad_scan": {
+    "query": "received>=2026-11-30",
+    "pagination_complete": true,
+    "pages": [
+      {"from_index": 0, "count": 30, "next_from_index": 30, "latest_utc": "2026-11-30T23:12:55Z", "oldest_utc": "2026-11-30T20:07:19Z"},
+      {"from_index": 30, "count": 30, "next_from_index": 60, "latest_utc": "2026-11-30T20:03:33Z", "oldest_utc": "2026-11-30T16:55:56Z"},
+      {"from_index": 60, "count": 27, "next_from_index": 87, "latest_utc": "2026-11-30T16:52:37Z", "oldest_utc": "2026-11-30T14:37:54Z"},
+      {"from_index": 87, "count": 31, "next_from_index": 118, "latest_utc": "2026-11-30T14:33:52Z", "oldest_utc": "2026-11-30T12:22:13Z"},
+      {"from_index": 118, "count": 33, "next_from_index": 151, "latest_utc": "2026-11-30T11:47:28Z", "oldest_utc": "2026-11-30T04:09:00Z"},
+      {"from_index": 151, "count": 13, "next_from_index": null, "latest_utc": "2026-11-30T03:28:52Z", "oldest_utc": "2026-11-30T00:04:13Z"}
+    ],
+    "unique_messages_scanned": 164,
+    "messages_after_exact_cutoff": 1,
+    "new_relevant_messages": 0
+  },
+  "targeted_checks": [
+    {"category": "Carney and Onesta", "new_relevant_messages": 0},
+    {"category": "iSmash corporate and City of Everett", "new_relevant_messages": 0},
+    {"category": "Alex, NW Prime, Motion, First Western and rent", "new_relevant_messages": 0},
+    {"category": "HVAC, JH Kelly and Bay Alarm", "new_relevant_messages": 0},
+    {"category": "Quaint Oak, IFS, SBA compliance, Carney disbursement and escrow", "new_relevant_messages": 0},
+    {"category": "Ashley/Leavitt, Insurance Allies, FIRST Insurance Funding, SPG and insurance DocuSign", "new_relevant_messages": 0},
+    {"category": "UCS and other project vendors", "new_relevant_messages": 0}
+  ],
+  "post_cutoff_messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEiAAAARPm-s742-kq1G05hoJ2zSAAJimCMzgAAAA==",
+      "receivedDateTime": "2026-11-30T23:12:55Z",
+      "received_local": "2026-11-30 15:12:55 PST",
+      "subject": "16x20 Canvas Prints for $15.99? That's Scary Good",
+      "sender": "appliancebillow@thedailyselect.it.com",
+      "sender_name": "CanvasPrints Promo",
+      "toRecipients": [],
+      "ccRecipients": [],
+      "has_attachments": false,
+      "classification": "Unrelated advertising; not project evidence"
+    }
+  ],
+  "new_relevant_message_count": 0,
+  "messages": [],
+  "findings": [
+    "No project-relevant email arrived after the verified 2026-11-30T23:01:46Z cutoff through the final 2026-11-30T23:18:49.090Z check.",
+    "The prior 3:01 PM PST findings remain current: no Carney response or revised closeout documentation; no HVAC appointment confirmation or completion; no Bay Alarm evaluation; no lender payment authorization or disbursement; no new insurance terms or binder; no rent-payment confirmation; and no camera-replacement shipment confirmation.",
+    "The newest Quaint Oak equipment-list DocuSign completion remains the previously archived 2026-11-30T22:52:49Z message and is not evidence of insurance binding, Carney payment authorization or lender disbursement."
+  ],
+  "attachment_audit": {
+    "post_cutoff_material_attachments": 0,
+    "downloaded": 0
+  },
+  "limitations": [
+    "This is an incremental overlap check referencing the preserved 2026-11-30 main archive, not a replacement export of earlier messages.",
+    "No email was sent or drafted, no mailbox item was moved, deleted, categorized or marked read/unread, and no payment, disbursement, policy binding or external action was authorized."
+  ],
+  "mutation_statement": "Read-only refresh; the earlier archive and evidence were preserved unchanged except for this new incremental checkpoint."
+}

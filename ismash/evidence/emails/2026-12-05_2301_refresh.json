@@ -1,0 +1,1220 @@
+{
+  "archive_type": "reconciled_incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-06T07:01:28Z",
+  "generated_at_local": "2026-12-05T23:01:28-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-03_1619_refresh.json",
+    "archive_sha256": "7f679ec3df7719614e6bbe7c3bd2fca099a63b7ad64cd27642771bc6d229f605",
+    "received_boundary_utc": "2026-12-04T00:19:32Z",
+    "received_boundary_local": "2026-12-03T16:19:32-08:00",
+    "note": "Incremental refresh after the latest verified December 3 reconciled checkpoint; all earlier archives remain preserved."
+  },
+  "discovery": {
+    "broad_query": "received>=2026-12-04",
+    "broad_pages_scanned": 8,
+    "broad_provider_results_scanned": 235,
+    "messages_after_baseline_boundary": 234,
+    "broad_stop_reason": "reached prior verified boundary",
+    "targeted_domain_query_pattern": "<domain> received>=2026-12-04",
+    "targeted_domain_results": {
+      "carneycontracting.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "onestallc.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "ismashfranchise.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "nwprime.com": {
+        "result_count": 1,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "motionpg.com": {
+        "result_count": 1,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "everettwa.gov": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "quaintoak.com": {
+        "result_count": 8,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "innovfs.net": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "leavitt.com": {
+        "result_count": 3,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "insuranceallies.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "firstinsurancefunding.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "bayalarm.com": {
+        "result_count": 1,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "jhkelly.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "ucs-corp.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "firstwesternproperties.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "managebuilding.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "email.wunderite.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "docusign.net": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "snopud.com": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "e.read.ai": {
+        "result_count": 0,
+        "has_more": false,
+        "next_from_index": null
+      },
+      "rollerdigital.com": {
+        "result_count": 1,
+        "has_more": false,
+        "next_from_index": null
+      }
+    },
+    "selected_relevant_count": 14,
+    "excluded_message_count": 220,
+    "final_boundary_query": "received>=2026-12-06",
+    "final_boundary_result_count": 16,
+    "final_boundary_has_more": false,
+    "final_boundary_newest_message_utc": "2026-12-06T06:20:36Z",
+    "final_boundary_recheck_through_utc": "2026-12-06T07:01:28Z",
+    "final_boundary_recheck_through_local": "2026-12-05T23:01:28-08:00",
+    "final_recheck_newer_message_count": 0,
+    "final_recheck_newer_relevant_count": 0,
+    "selection_method": "Fully paginated broad Outlook scan to the prior verified boundary; tracked-party/domain and franchise-business filtering; targeted-domain reconciliation; full batch fetch; attachment metadata and binary preservation; and a final newest-mail boundary recheck."
+  },
+  "selection": {
+    "received_after_utc": "2026-12-04T00:19:32Z",
+    "oldest_selected_utc": "2026-12-04T00:24:05Z",
+    "newest_selected_utc": "2026-12-04T21:06:48Z",
+    "selected_message_count": 14,
+    "new_material_attachment_count": 1,
+    "exact_duplicate_attachment_count": 1,
+    "inline_attachment_metadata_count": 4,
+    "scope": "iSmash construction/Carney, landlord/property/HVAC/fire safety, SBA/lender, insurance, utilities, operating expenses, franchise meeting, ROLLER/payment support and owner evidence threads.",
+    "excluded_from_selected": "Unrelated personal, retail, marketing, spam and newsletter mail."
+  },
+  "reconciliation": {
+    "supersedes_for_handoff": [
+      {
+        "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2255_refresh.json",
+        "sha256": "1d966a5856ed5ecd403a4d9fefcb2c876128f61bd3ff92290b753f2d1f60abeb",
+        "contribution": "broader fourteen-message selection, including the complete Divya-forwarded ACH message and ROLLER support case"
+      },
+      {
+        "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2257_refresh.json",
+        "sha256": "40575f8d6a3f625bdf36ea4462f1dfd3920271b4ba0fc24638269bcb63b28b8f",
+        "contribution": "locally saved and visually inspected Bay Alarm PDF plus exact-duplicate verification for the forwarded Leavitt proposal"
+      }
+    ],
+    "note": "This archive is the authoritative handoff. Both intermediate snapshots remain preserved unchanged as audit history."
+  },
+  "findings": [
+    "Steven Willard set December 10, 2026 as the target to wrap up insurance and Carney payment matters.",
+    "Quaint Oak said the proposal is insufficient and requires actual binders showing coverage is in place. Bharath said binding would be provided by end of day or Monday; no binder, policy, COI or lender acceptance appeared by the boundary.",
+    "Bharath selected Leavitt's terrorism-excluded option and requested binders and a less expensive payment method.",
+    "Leavitt said binders can be requested only after payment selection/payment and required signed paperwork. Third-party financing is $3,688.17 down plus ten $1,145.27 payments, totaling $15,140.87 with an $838.20 finance charge at 16.875% APR. Direct bill is approximately $5,528.41 initially plus nine approximately $1,117.33 payments, totaling approximately $15,584.38; Ashley said third-party financing is approximately $443.51 less overall.",
+    "Bay Alarm asked Bharath to complete and promptly return its Emergency Notification List. The blank one-page form was saved locally, visually inspected and SHA-256 hashed.",
+    "Quaint Oak asked whether Wells Fargo micro-ACH transactions on account ending 1461 were authorized. The complete Divya-forwarded inquiry is preserved; Bharath confirmed the transactions were for ACH setup and Laura acknowledged. A separate $0.93 debit alert was received in the same period. This is not evidence of a Carney-payment authorization.",
+    "The automated December 4 Everett weekly-call report says the call covered party-room readiness, pricing and offerings, a safety-related product change, advertising performance and unresolved payment discrepancies. Visible actions were for Jacquie Shortino to arrange party-room signage for local printing and Scott Laviano to send updated additional-guest wording. The email is a limited automated summary/link, not a full transcript.",
+    "ROLLER Support documented two mistaken $91.23 refunds that could not be reversed, leaving a $95.57 booking balance. It advised collecting by payment link or in person and explained the venue's 5% card-fee calculation."
+  ],
+  "explicit_non_findings": [
+    "No new authored response from Carney/Troy/Ron/Jeff/Michael and no resolution of Carney closeout, punch-list, HVAC-balancing, warranty/manual, final-release, completion-timing or final-payment issues.",
+    "No evidence that the $51,184.44 Carney final payment was authorized or disbursed and no unconditional final lien release.",
+    "No new authored message from Onesta, iSmash corporate, Alex/NW Prime, Katie/Motion, the City of Everett, JH Kelly, UCS, First Western Properties, ManageBuilding, PUD or PC Recycle.",
+    "No direct written JH Kelly or Bay Alarm technical report, photos, code/heat-detector approval, ventilation/filtration proposal, remediation schedule, cost allocation or authorized work.",
+    "No insurance binder, COI, issued policy, completed Leavitt signature/payment, lender acceptance or lender disbursement approval.",
+    "No completed Bay Alarm emergency-contact form or confirmed monitoring-account transfer.",
+    "The Read.ai email links to its report; this refresh did not download a full transcript from Read.ai.",
+    "No project-relevant message arrived on December 5 local time; the latest selected project/business message was ROLLER Support on December 4 at 1:06:48 PM PST.",
+    "No mailbox state was changed and no prior evidence was deleted."
+  ],
+  "attachment_inventory": [
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAA==",
+      "source_subject": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAAESABAA9ui-JNSHTkWJXaBt-R2Eaw==",
+      "name": "image001.png",
+      "content_type": "image/png",
+      "size_bytes_graph": 9094,
+      "is_inline": true,
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true,
+      "local_path": null,
+      "preservation_status": "metadata_only_inline"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAA==",
+      "source_subject": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAAESABAAcQkm-gGioEOu81yFZQhMtg==",
+      "name": "Emergency Notification List (1).pdf",
+      "content_type": "application/pdf",
+      "size_bytes_graph": 60414,
+      "is_inline": false,
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true,
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-05/2026-12-04_Bay_Alarm_Emergency_Notification_List.pdf",
+      "sha256": "a4ca21f0413fc8b2d7019bd18a0cae081b752796b27ab72ea135682c46cf0546",
+      "preservation_status": "saved_local"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+      "source_subject": "Re: Smash District Compliance and Final Payment Update",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAAESABAA-p3HVynlnki5LbguGqX3uQ==",
+      "name": "image003.png",
+      "content_type": "image/png",
+      "size_bytes_graph": 8947,
+      "is_inline": true,
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true,
+      "local_path": null,
+      "preservation_status": "metadata_only_inline"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+      "source_subject": "Re: Smash District Compliance and Final Payment Update",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAAESABAA412lOArccUOFs2-Fpgjb_g==",
+      "name": "image004.png",
+      "content_type": "image/png",
+      "size_bytes_graph": 8892,
+      "is_inline": true,
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true,
+      "local_path": null,
+      "preservation_status": "metadata_only_inline"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+      "source_subject": "Re: Smash District Compliance and Final Payment Update",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAAESABAAF_4mC3k-6E6oHiNL734iCw==",
+      "name": "image005.png",
+      "content_type": "image/png",
+      "size_bytes_graph": 9905,
+      "is_inline": true,
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true,
+      "local_path": null,
+      "preservation_status": "metadata_only_inline"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+      "source_subject": "Re: Smash District Compliance and Final Payment Update",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAAESABAAcz6cpj_dmkmqu_1t4vNGzw==",
+      "name": "Smash District LLC Proposal.pdf",
+      "content_type": "application/pdf",
+      "size_bytes_graph": 2135347,
+      "is_inline": false,
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true,
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Leavitt_Smash_District_LLC_Proposal.pdf",
+      "sha256": "cb0c246d738503124d35317c27956e69e0233fef28dae1f88513508934aad995",
+      "preservation_status": "exact_duplicate_existing"
+    }
+  ],
+  "pdf_inspection": {
+    "method": "Downloaded the material Bay Alarm PDF, inspected its single page visually, and compared SHA-256 for the forwarded Leavitt proposal against the already preserved December 3 copy.",
+    "reviewed_local_files": [
+      "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-05/2026-12-04_Bay_Alarm_Emergency_Notification_List.pdf"
+    ],
+    "findings": [
+      "The Bay Alarm attachment is a blank one-page emergency-notification/contact form. It requests up to three contacts, phone/email details, a codeword, optional BayNet-authorized-user details, fire and burglary jurisdictions, signatures and date.",
+      "The forwarded Leavitt proposal is byte-for-byte identical to the December 3 preserved proposal and was not copied a second time."
+    ]
+  },
+  "provenance_notes": [
+    "The archive preserves Microsoft Graph/connector representations of complete selected messages, not raw RFC-822/MIME .eml exports.",
+    "Internet message IDs, conversation IDs, reply references and connector-returned bodies are retained when supplied.",
+    "The new Bay Alarm PDF is locally hashed; the forwarded Leavitt proposal is byte-identical to the December 3 preserved copy."
+  ],
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only search, fetch and attachment preservation. No email was sent, drafted, moved, deleted, marked, categorized or otherwise modified."
+  },
+  "mailbox_mutations": [],
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAA==",
+      "subject": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "body": {
+        "contentType": "html",
+        "content": "Good afternoon.\n\n\n\nIf you could complete the attached emergency notification list and return it\nas soon as possible.\n\n\n\nWe will update your contact information.\n\n\n\nLet me know if you have any further questions.  \n\n\n\n____\n\n**![Logo\n\nDescription automatically generated](cid:image001.png@01DD8342.389916A0)**|\n**Dianna Williams  \n** Office Manager  \n  \n**Bay Alarm Company  \n** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n(425) 595-3953  \n  \n  \n****** **  \n---|---  \n  \n\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Thursday, December 3, 2026 1:28 PM  \n**To:** Katie Kalamakis <katie@motionpg.com>; Williams, Dianna\n<Dianna.Williams@bayalarm.com>  \n**Subject:** Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA\n\n\n\nHi Dianna,\n\nNeed to update contact details for active monitoring. Can you let me know the\nprocedure.\n\n\n\nThanks\n\nBharath\n\n* * *\n\n**From:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Sent:** Thursday, December 3, 2026 12:18 PM  \n**To:** Dianna Williams\n<[Dianna.Williams@bayalarm.com](mailto:Dianna.Williams@bayalarm.com)>  \n**Cc:** ALEX JO <[alex@nwprime.com](mailto:alex@nwprime.com)>; Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA\n\n\n\nThat is correct.  The invoices for monitoring should go directly to the tenant\nThey are copied on this email and will be reaching out to update the contact\ninformation and billing information.\n\n\n\nThank you.\n\n\n\nKatie Kalamakis\n\n  \n  \n\n> On Dec 3, 2026, at 11:57 AM, Williams, Dianna\n> <[Dianna.Williams@bayalarm.com](mailto:Dianna.Williams@bayalarm.com)> wrote:\n\n> ﻿\n>\n> Good morning Katie.\n>\n>  \n>\n> Marius just confirmed with me that you are ready to have your fire alarm\n> system monitored.\n>\n>  \n>\n> Can you please confirm to me via email that you would like this account\n> active.\n>\n>  \n>\n> Thank you and please let me know if you have any questions.\n>\n>  \n>\n> **< image001.png>**| **Dianna Williams  \n> ** Office Manager  \n>  \n> **Bay Alarm Company  \n> ** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n> (425) 595-3953  \n>  \n> ** **  \n> ---|---  \n>  \n>  \n>\n>  \n>\n> **From:** [katie@motionpg.com](mailto:katie@motionpg.com)\n> <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n> **Sent:** Monday, October 12, 2026 1:00 PM  \n> **To:** Williams, Dianna\n> <[Dianna.Williams@bayalarm.com](mailto:Dianna.Williams@bayalarm.com)>  \n> **Cc:** 'ALEX JO' <[ALEX@nwprime.com](mailto:ALEX@nwprime.com)>; 'Bharath\n> Mysore' <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n> **Subject:** [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA\n>\n>  \n>\n> | This email originated from **outside** of the organization. If this email appears to be from a Bay Alarm employee it is likely a phishing attempt. Do not click links or open attachments unless you recognize the sender and know the content is safe. You can forward this email to [bass@bayalarm.com](mailto:bass@bayalarm.com) to have us check if it is safe.|   \n> ---|---|---  \n>  \n>  \n>\n> The tenant has requested that the monitoring service be delayed until they\n> open for business.\n>\n>  \n>\n> They will reach out once the monitoring shall commence. Please hold billing\n> for the account at this time.\n>\n>  \n>\n> Thank you.\n>\n>  \n>\n> Katie Kalamakis\n>\n> **Motion Property Group**\n>\n> 425-890-4682\n>\n> [katie@motionpg.com](mailto:katie@motionpg.com)\n>\n>  \n>\n> **From:** Williams, Dianna\n> <[Dianna.Williams@bayalarm.com](mailto:Dianna.Williams@bayalarm.com)>  \n> **Sent:** Monday, October 5, 2026 4:58 PM  \n> **To:** [katie@motionpg.com](mailto:katie@motionpg.com)  \n> **Subject:** 607 SE Everett Mall Way #1, Everett, WA\n>\n>  \n>\n> Good afternoon Katie.\n>\n>  \n>\n> Thank you for reaching out and notifying us with your request regarding\n> monitoring at this location.\n>\n>  \n>\n> I would like to express my concerns with suspending monitoring as this is\n> your _Fire Alarm System._ Cancelling the monitoring would remove all\n> notifications in the event of a fire. Without notifications we will not know\n> to contact the fire department if an alarm should occur.  I would recommend\n> that you inquire with your insurance company as well, as previous experience\n> has shown that it might be a requirement of coverage.\n>\n>  \n>\n> Thank you Katie, and please let me know how I can further assist you.  \n>\n>  \n>\n>  \n>\n>  \n>\n> _ _\n>\n> **< image001.png>**| **Dianna Williams  \n> ** Office Manager  \n>  \n> **Bay Alarm Company  \n> ** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n> (425) 595-3953** **  \n> ---|---  \n>  \n>  \n>\n>  \n\n"
+      },
+      "bodyPreview": "Good afternoon.\r\n\r\nIf you could complete the attached emergency notification list and return it as soon as possible.\r\n\r\nWe will update your contact information.\r\n\r\nLet me know if you have any further questions.\r\n\r\nDianna Williams\r\nOffice Manager\r\n\r\nBay Al",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdjwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "Dianna.Williams@bayalarm.com",
+          "name": "Williams, Dianna"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "Dianna.Williams@bayalarm.com",
+          "name": "Williams, Dianna"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAFfBf2BjPqLWB01uVK-qi60=",
+      "internetMessageId": "<DM5PR2201MB1180BF0906E42239251697E8974A2@DM5PR2201MB1180.namprd22.prod.outlook.com>",
+      "sentDateTime": "2026-12-04T00:23:29Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-04T00:24:05Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": true,
+      "inReplyTo": [
+        "<IA1P220MB32580883BDC0E031BA5F81B821C84B2@IA1P220MB325808.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "references": [
+        "<DM5PR2201MB1180DBEB7154684EC0055501974B2@DM5PR2201MB1180.namprd22.prod.outlook.com>",
+        "<5658B8C3-39EC-412B-BCC6-FD1272E3F1DC@motionpg.com>",
+        "<IA1P220MB32580883BDC0E031BA5F81B821C84B2@IA1P220MB325808.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdjwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "attachment_metadata": [
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAA==",
+          "source_subject": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAAESABAA9ui-JNSHTkWJXaBt-R2Eaw==",
+          "name": "image001.png",
+          "content_type": "image/png",
+          "size_bytes_graph": 9094,
+          "is_inline": true,
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "local_path": null,
+          "preservation_status": "metadata_only_inline"
+        },
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAA==",
+          "source_subject": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdjwAAAAESABAAcQkm-gGioEOu81yFZQhMtg==",
+          "name": "Emergency Notification List (1).pdf",
+          "content_type": "application/pdf",
+          "size_bytes_graph": 60414,
+          "is_inline": false,
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-05/2026-12-04_Bay_Alarm_Emergency_Notification_List.pdf",
+          "sha256": "a4ca21f0413fc8b2d7019bd18a0cae081b752796b27ab72ea135682c46cf0546",
+          "preservation_status": "saved_local"
+        }
+      ]
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjLPDGgAAAA==",
+      "subject": "A debit was posted to your account",
+      "body": {
+        "contentType": "html",
+        "content": "| | ![Quaint Oak Bank](https://urldefense.com/v3/__https://23586174.fs1.hubspotusercontent-na1.net/hubfs/23586174/Branding*20Assets/QO-Bank-MemberFDIC-FullColor-Logo.png__;JQ!!P9vvK-4S!lASAwfX3UW1kmLRl_wjIdTCeYQrFoBbjX4r053U6ubzTENCurjjI_HBAuTNTljjhcXVJOXfA9ZBrhy-80ggO5lp4$)  \n---  \n|  \n---  \n| Account Number ending *1461  \n  \nTransaction Date - Dec 04, 2026  \nTransaction Amount - $0.93  \n  \nA debit transaction on your account *1461 was posted on Dec 04, 2026.  \nThank you for your business!  \nSincerely,  \nYour Quaint Oak Bank Team  \n  \n---  \n---  \n| Need to get in touch? Visit our contact us page for multiple ways to\nconnect. Please do not reply to this email, as email replies are not\nmonitored.©2024 Quaint Oak Bank. All rights reserved.Quaint Oak Bank will\nnever send unsolicited emails asking customers to provide, update or verify\ntheir personal or account information, such as passwords, Tax IDs, PINs, card\nnumbers, or other confidential information. As always, Quaint Oak Bank\nrespects your privacy. To learn more, visit\n[https://www.quaintoak.com/privacy/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2Fprivacy%2F&data=05%7C02%7C%7C444109cb489f4c8ac86808df51f729bd%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319794134787496%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pentEE9nMPNenmJw9A22dtyUUlNGmUY7Jjqkx1wjzU0%3D&reserved=0).  \n---\n\n"
+      },
+      "bodyPreview": "Account Number ending *1461\r\n\r\nTransaction Date - Dec 04, 2026\r\nTransaction Amount - $0.93\r\n\r\nA debit transaction on your account *1461 was posted on Dec 04, 2026.\r\nThank you for your business!\r\nSincerely,\r\nYour Quaint Oak Bank Team\r\nNeed to get in touch?",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLPDGgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "alerts@quaintoak.com",
+          "name": "Quaint Oak Bank"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "alerts@quaintoak.com",
+          "name": "Quaint Oak Bank"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAAaXo9VCb4dIkGMarwCKn0s=",
+      "internetMessageId": "<7WY44UAYZUU4.UIKVM0YCDZ6B1@notifidelivery-647d6596c4-pfffz>",
+      "sentDateTime": "2026-12-04T11:10:08Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-12-04T11:10:13Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [],
+      "references": [],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLPDGgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "A debit was posted to your account"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdvAAAAA==",
+      "subject": "RE: Smash District Compliance and Final Payment Update",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath,\n\n\n\nRo is off today on PTO so please make sure to copy me on any correspondence.\nWe need to get this [insurances, Carney payment(s)] wrapped up by 12/10.\n\n\n\nThank you,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image003.png@01DD83CE.793A2BE0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800086787%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xIbMUCwYrSf6oFbXxc52Nc9yKNgGVgfK0NtVdGtCmPU%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800105163%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Jrv5yYpkZ%2FrRtDJcuNfAF3i9cSbgIwq6lfetLkfqzMc%3D&reserved=0)\n__\n\n\n\n![](cid:image004.png@01DD83CE.793A2BE0)\n\n\n\n**From:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Sent:** Thursday, December 3, 2026 8:22 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Cc:** Steven Willard <swillard@quaintoak.com>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nGood morning Bharath\n\n\n\n\n\nAttached are the insurance clauses for each type of insurances and how they\nshould be listed\n\n\n\nBusiness Interruption Insurance - Certificate Holder Lenders Loss Payee\n\n\n\nQuaint Oak Bank ISAOA/ATIMA\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\n\n\nThank you\n\n\n\nRo\n\n** **\n\n** **\n\n**Rose Moran******\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image005.png@01DD83CE.793A2BE0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** _ _**\n\n**_ _**\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n_ _\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800116147%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Zz9vuQdFnT6bcxUDEWCFfe4YzRqE2KHXsyJEx6R%2FXZY%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800126483%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=RmqiTRmBdYn3ebod9nc4U9idSWepdgdNZFXtPqpbx%2FU%3D&reserved=0)\n\n\n\n**![](cid:image004.png@01DD83CE.793A2BE0)**__\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, December 2, 2026 10:29 PM  \n**To:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nRo,\n\nFinal Lien Release - Carney has provided the updated invoice for 51,184.44 -\nthis is to account for my overpayment to them. Do we need any more update in\nany other document from Carney ? There are still open items from Carney which\nshould be addressed by end of this week. Waiting on those before releasing the\npayment.\n\n\n\nBusiness Interruption and BPP insurance documents - will send it by Friday.\nAnything specific need to added related to bank ?\n\n\n\nWorker Comp insurance - this will be updated by state once we file the next\nquarter report.\n\n\n\nEquipment purchase - I have approved the docusign. I have couple more items\nand will upload them in a couple of days.\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Monday, November 30, 2026 11:32 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Smash District Compliance and Final Payment Update\n\n\n\nHi Bharath,\n\nBelow are the compliance items needed to close out the project and release the\nremaining loan funds. At this time, **$73,179.91** remains available, with\n**$52,184.44** still owed to Carney Construction.\n\nPlease let me know how much you would like released to Carney Construction.\nAny remaining funds will be placed into an escrow account and disbursed once\nthe final amount has been determined.\n\nAs discussed, principal and interest payments begin with the **January 1, 2027\npayment**. Your loan is set up for automatic debit from your Quaint Oak\nchecking account. Please make sure sufficient funds are in the account when\nthe payment is due. If you are transferring funds from another bank, please\nallow enough time for the transfer to be processed and posted before the\npayment is withdrawn.\n\nFor the outstanding compliance items below, I have noted the items we\ndiscussed:\n\n  1. **Evidence of Business Interruption Insurance**\n  2. **Evidence of Business Personal Property Insurance**\n  3. **Evidence of Worker’s Compensation Insurance**  \nPlease provide the quarterly reporting record reflecting the number of\nemployees and the amount being paid.\n\n  4. **Complete listing of all equipment purchased with the Use of Proceeds**  \nFor all equipment valued at **$5,000 or more** , please include the make,\nmodel, and serial number. The equipment list was sent via DocuSign and needs\nto be reviewed and signed.\n\n  5. **Final Lien Release**  \nLien releases have been received for the final payment of **$52,184.44**. If\nthe amount to be paid to Carney Construction differs from $52,184.44, an\nupdated invoice will be required.\n\nPlease let me know if you have any questions.\n\n\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image005.png@01DD83CE.793A2BE0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800136734%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=U76%2BSKhBEKUgYTgWlOL61HefDmuk2lTBHR6x9o0XEzY%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800146958%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=fpnAlq4ToPclmwA2vfeKpXgdihWXqBG5V8G6%2BZE8fqY%3D&reserved=0)\n\n\n\n**![](cid:image004.png@01DD83CE.793A2BE0)**\n\n\n\n"
+      },
+      "bodyPreview": "Bharath,\r\n\r\nRo is off today on PTO so please make sure to copy me on any correspondence. We need to get this [insurances, Carney payment(s)] wrapped up by 12/10.\r\n\r\nThank you,\r\n\r\nSteven Willard\r\nCommercial Relationship Manager/SBA Team Leader\r\nDelaware Va",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdvAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMUNyDoHeUoUk5Qo8shJmLc=",
+      "internetMessageId": "<CH8PR05MB111669EB3E3FA73A2791B3E17DC4A2@CH8PR05MB11166.namprd05.prod.outlook.com>",
+      "sentDateTime": "2026-12-04T14:04:32Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "JYeggle@quaintoak.com",
+            "name": "Jessica Yeggle"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-04T14:04:40Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [
+        "<SA3PR05MB11097EDACECC2C913B1D85BDDCB4B2@SA3PR05MB11097.namprd05.prod.outlook.com>"
+      ],
+      "references": [
+        "<SA3PR05MB11097B9770A4584C332F4682DCB4E2@SA3PR05MB11097.namprd05.prod.outlook.com>",
+        "<DS6P220MB538069370D8CBE37294471742DC84B2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<SA3PR05MB11097EDACECC2C913B1D85BDDCB4B2@SA3PR05MB11097.namprd05.prod.outlook.com>"
+      ],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdvAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Smash District Compliance and Final Payment Update"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACYy0VzoAAAA=",
+      "subject": "Fw: ACH confirm",
+      "body": {
+        "contentType": "html",
+        "content": "  \n\n  \n\nSent via the Samsung Galaxy S26 Ultra, an AT&T 5G smartphone  \nGet [Outlook for\nAndroid](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FAAb9ysg&data=05%7C02%7C%7Ccff693d1a6aa49d91d9c08df5216620f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319928217957029%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2YC8YAIC7XYyEZN8yEPciXg%2FOv8NZHDRmwdx0OblIOg%3D&reserved=0)\n\n* * *\n\n**From:** Laura Cozzi-Fulmer <lcozzi-fulmer@quaintoak.com>  \n**Sent:** Friday, 04 December 2026 06:36:08  \n**To:** divya83bkmn@outlook.com <divya83bkmn@outlook.com>  \n**Subject:** ACH confirm\n\n\n\nGood morning,\n\n\n\nSmash District x1461 has a few micro ACH’s from Wells Fargo. Can you confirm\nthat this was set up by you.\n\nThank you.\n\n\n\n\n\n**Laura Cozzi-Fulmer**\n\nBusiness Banking Representative\n\nNMLS #615596\n\n![quaint oak bank logo](cid:image001.png@01DD83D2.E34CB990)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 215.364.4059  \nF:  215.364.4650  \n[lcozzi-fulmer@quaintoak.com](mailto:lcozzi-fulmer@quaintoak.com)\n\n\n\n**Visit Us Online\nat********[QuaintOak.com](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Ccff693d1a6aa49d91d9c08df5216620f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319928217974101%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=q%2FB74a4H1j5EOHfTORqGk5%2BNjvdP7phGVaUifVagvuY%3D&reserved=0)**\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n"
+      },
+      "bodyPreview": "Sent via the Samsung Galaxy S26 Ultra, an AT&T 5G smartphone\r\nGet Outlook for Android\r\n________________________________\r\nFrom: Laura Cozzi-Fulmer <lcozzi-fulmer@quaintoak.com>\r\nSent: Friday, 04 December 2026 06:36:08\r\nTo: divya83bkmn@outlook.com <divy",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAH2GX1PQAAAET5v7O%2BNv5KtRtOYaCds0gACYy0VzoAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "Divya83bkmn@outlook.com",
+          "name": "Divya Mahalingaiah"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "Divya83bkmn@outlook.com",
+          "name": "Divya Mahalingaiah"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAP2ST7BC5UrFkG7CHfStfQA=",
+      "internetMessageId": "<BYAPR05MB4550FA2E8DA817E1A5133276BE4A2@BYAPR05MB4550.namprd05.prod.outlook.com>",
+      "sentDateTime": "2026-12-04T14:53:36Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAA==",
+      "receivedDateTime": "2026-12-04T14:53:41Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [
+        "<PH7PR05MB906096A0B9DEE905CC89E3EAE74A2@PH7PR05MB9060.namprd05.prod.outlook.com>"
+      ],
+      "references": [
+        "<PH7PR05MB906096A0B9DEE905CC89E3EAE74A2@PH7PR05MB9060.namprd05.prod.outlook.com>"
+      ],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAH2GX1PQAAAET5v7O%2BNv5KtRtOYaCds0gACYy0VzoAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Fw: ACH confirm"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+      "subject": "Re: Smash District Compliance and Final Payment Update",
+      "body": {
+        "contentType": "html",
+        "content": "Thanks Steven,\n\nHere is the insurance proposal\n\n* * *\n\n**From:** Steven Willard <swillard@quaintoak.com>  \n**Sent:** Friday, December 4, 2026 6:04 AM  \n**To:** Rosemarie Moran <RMoran@quaintoak.com>; Bharath Mysore\n<bharathkumarmn@hotmail.com>  \n**Cc:** Jessica Yeggle <JYeggle@quaintoak.com>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nBharath,\n\n\n\nRo is off today on PTO so please make sure to copy me on any correspondence.\nWe need to get this [insurances, Carney payment(s)] wrapped up by 12/10.\n\n\n\nThank you,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image003.png@01DD83CE.793A2BE0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800086787%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xIbMUCwYrSf6oFbXxc52Nc9yKNgGVgfK0NtVdGtCmPU%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800105163%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Jrv5yYpkZ%2FrRtDJcuNfAF3i9cSbgIwq6lfetLkfqzMc%3D&reserved=0)\n__\n\n\n\n![](cid:image004.png@01DD83CE.793A2BE0)\n\n\n\n**From:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Sent:** Thursday, December 3, 2026 8:22 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Cc:** Steven Willard <swillard@quaintoak.com>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nGood morning Bharath\n\n\n\n\n\nAttached are the insurance clauses for each type of insurances and how they\nshould be listed\n\n\n\nBusiness Interruption Insurance - Certificate Holder Lenders Loss Payee\n\n\n\nQuaint Oak Bank ISAOA/ATIMA\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\n\n\nThank you\n\n\n\nRo\n\n** **\n\n** **\n\n**Rose Moran******\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image005.png@01DD83CE.793A2BE0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** _ _**\n\n**_ _**\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n_ _\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800116147%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Zz9vuQdFnT6bcxUDEWCFfe4YzRqE2KHXsyJEx6R%2FXZY%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800126483%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=RmqiTRmBdYn3ebod9nc4U9idSWepdgdNZFXtPqpbx%2FU%3D&reserved=0)\n\n\n\n**![](cid:image004.png@01DD83CE.793A2BE0)**__\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, December 2, 2026 10:29 PM  \n**To:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nRo,\n\nFinal Lien Release - Carney has provided the updated invoice for 51,184.44 -\nthis is to account for my overpayment to them. Do we need any more update in\nany other document from Carney ? There are still open items from Carney which\nshould be addressed by end of this week. Waiting on those before releasing the\npayment.\n\n\n\nBusiness Interruption and BPP insurance documents - will send it by Friday.\nAnything specific need to added related to bank ?\n\n\n\nWorker Comp insurance - this will be updated by state once we file the next\nquarter report.\n\n\n\nEquipment purchase - I have approved the docusign. I have couple more items\nand will upload them in a couple of days.\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Monday, November 30, 2026 11:32 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Smash District Compliance and Final Payment Update\n\n\n\nHi Bharath,\n\nBelow are the compliance items needed to close out the project and release the\nremaining loan funds. At this time, **$73,179.91** remains available, with\n**$52,184.44** still owed to Carney Construction.\n\nPlease let me know how much you would like released to Carney Construction.\nAny remaining funds will be placed into an escrow account and disbursed once\nthe final amount has been determined.\n\nAs discussed, principal and interest payments begin with the **January 1, 2027\npayment**. Your loan is set up for automatic debit from your Quaint Oak\nchecking account. Please make sure sufficient funds are in the account when\nthe payment is due. If you are transferring funds from another bank, please\nallow enough time for the transfer to be processed and posted before the\npayment is withdrawn.\n\nFor the outstanding compliance items below, I have noted the items we\ndiscussed:\n\n  1. **Evidence of Business Interruption Insurance**\n  2. **Evidence of Business Personal Property Insurance**\n  3. **Evidence of Worker’s Compensation Insurance**  \nPlease provide the quarterly reporting record reflecting the number of\nemployees and the amount being paid.\n\n  4. **Complete listing of all equipment purchased with the Use of Proceeds**  \nFor all equipment valued at **$5,000 or more** , please include the make,\nmodel, and serial number. The equipment list was sent via DocuSign and needs\nto be reviewed and signed.\n\n  5. **Final Lien Release**  \nLien releases have been received for the final payment of **$52,184.44**. If\nthe amount to be paid to Carney Construction differs from $52,184.44, an\nupdated invoice will be required.\n\nPlease let me know if you have any questions.\n\n\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image005.png@01DD83CE.793A2BE0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800136734%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=U76%2BSKhBEKUgYTgWlOL61HefDmuk2lTBHR6x9o0XEzY%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7Cc090b2412ff34ac2aa4f08df520f8782%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319898800146958%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=fpnAlq4ToPclmwA2vfeKpXgdihWXqBG5V8G6%2BZE8fqY%3D&reserved=0)\n\n\n\n**![](cid:image004.png@01DD83CE.793A2BE0)**\n\n\n\n"
+      },
+      "bodyPreview": "Thanks Steven,\r\nHere is the insurance proposal\r\n________________________________\r\nFrom: Steven Willard <swillard@quaintoak.com>\r\nSent: Friday, December 4, 2026 6:04 AM\r\nTo: Rosemarie Moran <RMoran@quaintoak.com>; Bharath Mysore <bharathkumarmn@hotmail.com",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLRDXQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMUNyDoHeUoUk5Qo8shJmLc=",
+      "internetMessageId": "<DS6P220MB5380697F853262D7446C39A81DC84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "sentDateTime": "2026-12-04T16:07:06Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "JYeggle@quaintoak.com",
+            "name": "Jessica Yeggle"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-04T16:07:07Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": true,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLRDXQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Smash District Compliance and Final Payment Update",
+      "attachment_metadata": [
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+          "source_subject": "Re: Smash District Compliance and Final Payment Update",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAAESABAA-p3HVynlnki5LbguGqX3uQ==",
+          "name": "image003.png",
+          "content_type": "image/png",
+          "size_bytes_graph": 8947,
+          "is_inline": true,
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "local_path": null,
+          "preservation_status": "metadata_only_inline"
+        },
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+          "source_subject": "Re: Smash District Compliance and Final Payment Update",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAAESABAA412lOArccUOFs2-Fpgjb_g==",
+          "name": "image004.png",
+          "content_type": "image/png",
+          "size_bytes_graph": 8892,
+          "is_inline": true,
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "local_path": null,
+          "preservation_status": "metadata_only_inline"
+        },
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+          "source_subject": "Re: Smash District Compliance and Final Payment Update",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAAESABAAF_4mC3k-6E6oHiNL734iCw==",
+          "name": "image005.png",
+          "content_type": "image/png",
+          "size_bytes_graph": 9905,
+          "is_inline": true,
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "local_path": null,
+          "preservation_status": "metadata_only_inline"
+        },
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAA==",
+          "source_subject": "Re: Smash District Compliance and Final Payment Update",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXQAAAAESABAAcz6cpj_dmkmqu_1t4vNGzw==",
+          "name": "Smash District LLC Proposal.pdf",
+          "content_type": "application/pdf",
+          "size_bytes_graph": 2135347,
+          "is_inline": false,
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Leavitt_Smash_District_LLC_Proposal.pdf",
+          "sha256": "cb0c246d738503124d35317c27956e69e0233fef28dae1f88513508934aad995",
+          "preservation_status": "exact_duplicate_existing"
+        }
+      ]
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdyQAAAA==",
+      "subject": "RE: Smash District Compliance and Final Payment Update",
+      "body": {
+        "contentType": "html",
+        "content": "Thank you, but we will need the actual binders showing that the coverage is in\nplace.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD83DF.CF64D360)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290844432%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=yYy%2BtfZAyWnp%2FqNTDDd%2BNaYGkviDB27bAkJCxSkAe7s%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290862875%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=l7GDD3rWu4HrO1GLdrm3Q4GZ%2B0ukdfJhdoSFj%2Bpzruw%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD83DF.CF64D360)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 4, 2026 11:07 AM  \n**To:** Steven Willard <swillard@quaintoak.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Cc:** Jessica Yeggle <JYeggle@quaintoak.com>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nThanks Steven,\n\nHere is the insurance proposal\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Friday, December 4, 2026 6:04 AM  \n**To:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>;\nBharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Jessica Yeggle <[JYeggle@quaintoak.com](mailto:JYeggle@quaintoak.com)>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nBharath,\n\n\n\nRo is off today on PTO so please make sure to copy me on any correspondence.\nWe need to get this [insurances, Carney payment(s)] wrapped up by 12/10.\n\n\n\nThank you,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD83DF.CF64D360)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290873847%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=D3WZ9CBKEj5oPsuD8axmI%2Bx8JCS94SBiF9KE2GTpRZw%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290886128%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=M8aORFFiy0HxWNFBImSGxTjEl4YonATVgU4c00uo3WM%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD83DF.CF64D360)\n\n\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Thursday, December 3, 2026 8:22 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nGood morning Bharath\n\n\n\n\n\nAttached are the insurance clauses for each type of insurances and how they\nshould be listed\n\n\n\nBusiness Interruption Insurance - Certificate Holder Lenders Loss Payee\n\n\n\nQuaint Oak Bank ISAOA/ATIMA\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\n\n\nThank you\n\n\n\nRo\n\n** **\n\n** **\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image003.png@01DD83DF.CF64D360)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290901208%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=VWcWluETEnX7BHxHDpQK2masdu6YaaEY9RUwlxtTlJE%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290912615%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ZgbbylfoZFO70DzrDUdVkKi2VNCHYLn8aF3ahvU336w%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD83DF.CF64D360)**\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, December 2, 2026 10:29 PM  \n**To:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nRo,\n\nFinal Lien Release - Carney has provided the updated invoice for 51,184.44 -\nthis is to account for my overpayment to them. Do we need any more update in\nany other document from Carney ? There are still open items from Carney which\nshould be addressed by end of this week. Waiting on those before releasing the\npayment.\n\n\n\nBusiness Interruption and BPP insurance documents - will send it by Friday.\nAnything specific need to added related to bank ?\n\n\n\nWorker Comp insurance - this will be updated by state once we file the next\nquarter report.\n\n\n\nEquipment purchase - I have approved the docusign. I have couple more items\nand will upload them in a couple of days.\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Monday, November 30, 2026 11:32 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Smash District Compliance and Final Payment Update\n\n\n\nHi Bharath,\n\nBelow are the compliance items needed to close out the project and release the\nremaining loan funds. At this time, **$73,179.91** remains available, with\n**$52,184.44** still owed to Carney Construction.\n\nPlease let me know how much you would like released to Carney Construction.\nAny remaining funds will be placed into an escrow account and disbursed once\nthe final amount has been determined.\n\nAs discussed, principal and interest payments begin with the **January 1, 2027\npayment**. Your loan is set up for automatic debit from your Quaint Oak\nchecking account. Please make sure sufficient funds are in the account when\nthe payment is due. If you are transferring funds from another bank, please\nallow enough time for the transfer to be processed and posted before the\npayment is withdrawn.\n\nFor the outstanding compliance items below, I have noted the items we\ndiscussed:\n\n  1. **Evidence of Business Interruption Insurance**\n  2. **Evidence of Business Personal Property Insurance**\n  3. **Evidence of Worker’s Compensation Insurance**  \nPlease provide the quarterly reporting record reflecting the number of\nemployees and the amount being paid.\n\n  4. **Complete listing of all equipment purchased with the Use of Proceeds**  \nFor all equipment valued at **$5,000 or more** , please include the make,\nmodel, and serial number. The equipment list was sent via DocuSign and needs\nto be reviewed and signed.\n\n  5. **Final Lien Release**  \nLien releases have been received for the final payment of **$52,184.44**. If\nthe amount to be paid to Carney Construction differs from $52,184.44, an\nupdated invoice will be required.\n\nPlease let me know if you have any questions.\n\n\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image003.png@01DD83DF.CF64D360)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290924162%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2UcFjSLwYNHyluuFI%2FB8nXUdmFA4ijidAP4GWAju2S8%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290934667%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pU2S9ZOHijGZ3X6xMaFEZl04ZJ3atlTiABfFK6ovj00%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD83DF.CF64D360)**\n\n\n\n"
+      },
+      "bodyPreview": "Thank you, but we will need the actual binders showing that the coverage is in place.\r\n\r\nSteven Willard\r\nCommercial Relationship Manager/SBA Team Leader\r\nDelaware Valley Office (Corporate Office)\r\n501 Knowles Avenue\r\nSouthampton, PA 18966\r\nO: 215.364.4059",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdyQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMUNyDoHeUoUk5Qo8shJmLc=",
+      "internetMessageId": "<CH8PR05MB11166C3AA12894E7DF8E596DDDC4A2@CH8PR05MB11166.namprd05.prod.outlook.com>",
+      "sentDateTime": "2026-12-04T16:08:38Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "JYeggle@quaintoak.com",
+            "name": "Jessica Yeggle"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-04T16:08:49Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [
+        "<DS6P220MB5380697F853262D7446C39A81DC84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "references": [
+        "<SA3PR05MB11097B9770A4584C332F4682DCB4E2@SA3PR05MB11097.namprd05.prod.outlook.com>",
+        "<DS6P220MB538069370D8CBE37294471742DC84B2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<SA3PR05MB11097EDACECC2C913B1D85BDDCB4B2@SA3PR05MB11097.namprd05.prod.outlook.com>",
+        "<CH8PR05MB111669EB3E3FA73A2791B3E17DC4A2@CH8PR05MB11166.namprd05.prod.outlook.com>",
+        "<DS6P220MB5380697F853262D7446C39A81DC84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdyQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Smash District Compliance and Final Payment Update"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXgAAAA==",
+      "subject": "Re: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26",
+      "body": {
+        "contentType": "html",
+        "content": "Ashley,\n\nI will go with excluding terrorism option.\n\nMy bank is asking to share the actual binders showing that the coverage is in\nplace. Can you provide the details ?\n\nAlso the financing charges are eating into saving from other vendors. Is there\na better option ?\n\n  \n\nRegards\n\nBharath\n\n* * *\n\n**From:** Ashley Michalson <ashley-michalson@leavitt.com>  \n**Sent:** Thursday, December 3, 2026 2:52 PM  \n**To:** bharathkumarmn@hotmail.com <bharathkumarmn@hotmail.com>;\ndivya83bkmn@outlook.com <divya83bkmn@outlook.com>  \n**Cc:** Staysha Wilson <staysha-wilson@leavitt.com>  \n**Subject:** 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff\n12/07/26\n\n\n\nBharath-\n\n\n\nAttached is the revised formal insurance proposal. I know you're working on a\ntight timeline to get this information to the bank, so I wanted to get it over\nto you as soon as possible.\n\n\n\n**This is the best quote option we have available based on the coverage\nchanges you've requested.** The revised proposal reflects those changes, with\none item I want to clarify.\n\n\n\nI previously misread the outdoor signage coverage form. The quote currently\nincludes **$2,500 in outdoor sign coverage, rather than the $25,000\nrequested.** If you would like to increase this limit to $25,000, we can\nrequest that adjustment at binding. However, it will result in additional\npremium, which we would need the carrier to confirm.\n\n\n\nI did not want to delay getting the proposal to you for the bank while we work\nthrough this remaining item.\n\n\n\nTo proceed with binding coverage, we will need the following:\n\n**Payment Options:**\n\n  * $14,302.67 paid in full (excluding terrorism)\n  * $14,440.67 paid in full (including terrorism)\n  * $3,688.17 down payment (if financing)\n\n** **\n\n**Required Signed Documents:**\n\n[https://app.wunderite.com/auth/invite/cc655f89-7177-4ccc-9142-fc068c88ec17/accept](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fapp.wunderite.com%2Fauth%2Finvite%2Fcc655f89-7177-4ccc-9142-fc068c88ec17%2Faccept&data=05%7C02%7C%7C28ecfd9daabb4fe82ebe08df51902db2%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319353133094339%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XJe3rOZS%2B1EOlWWjMQiOMXfg03R84hbEZV7P86tbvoI%3D&reserved=0)\n\n  * Named Insured & Locations\n  * General Liability\n  * Property\n  * Premium Summary / Rejecting Optional Coverages\n  * ACORD 125 & 131\n  * Terrorism Rejection Forms (3), if applicable\n  * Premium Finance Agreement (if financing)\n\n** **\n\n**Payment Instructions**\n\n _Payment is required to secure coverage.___\n\nPlease use our secure payment portal:\n\n[https://leavittrecreation.epaypolicy.com/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fleavittrecreation.epaypolicy.com%2F&data=05%7C02%7C%7C28ecfd9daabb4fe82ebe08df51902db2%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319353133119690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=S8VekLl13s6HPv9jWNcYV5Hq2GT5RQxXupcnvyYLckg%3D&reserved=0)\n\n  1. Click the payment link above.\n  2. Enter your business name exactly as it should appear on the payment.\n  3. Enter your email address.\n  4. When asked \"Do you have an account number?\", select No.\n  5. In the Account Number field, enter: **50038**\n  6. Enter your billing ZIP code: **98021**\n  7. Click the blue Add button to manually enter your payment amount.\n  8. Enter the applicable payment amount.\n  9. In the Comments/Description box, enter \"Premium Payment\" or \"Down Payment.\"\n  10. Select ACH (bank account) or Credit Card.\n  11. Enter your payment information and click Complete Payment.\n\nA receipt will be emailed to the email address provided.\n\n** **\n\n**Payment Processing Fees:**\n\n  * ACH: $3.25\n  * Credit Card: 3.75%\n\n\n\nOnce we receive the required signed documents and payment, we will request\nthat the insurance company issue the policy and provide a binder.\n\n\n\nPlease let me know if you would like to proceed with increasing the outdoor\nsignage coverage to $25,000 so we can address that adjustment at binding.\n\nIf you have any questions, please feel free to call me.\n\n\n\nThank you for allowing Leavitt Recreation & Hospitality Insurance to assist\nwith your insurance needs.\n\n  \n\n![Portrait](cid:image001.png@01DD833D.513F0070)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD833D.513F0070)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image003.png@01DD833D.513F0070)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n|  |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n  \n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n"
+      },
+      "bodyPreview": "Ashley,\r\nI will go with excluding terrorism option.\r\nMy bank is asking to share the actual binders showing that the coverage is in place. Can you provide the details ?\r\nAlso the financing charges are eating into saving from other vendors. Is there a bette",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLRDXgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMzn6IUjIk5xmNcJC3owLo8=",
+      "internetMessageId": "<DS6P220MB5380691A7FE9AFA5B9C4CD8B45C84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "sentDateTime": "2026-12-04T16:12:58Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "ashley-michalson@leavitt.com",
+            "name": "Ashley Michalson"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "staysha-wilson@leavitt.com",
+            "name": "Staysha Wilson"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-04T16:12:59Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLRDXgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDXwAAAA==",
+      "subject": "Re: ACH confirm",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Laura,\n\nThis is us setting ACH transfer between accounts.\n\n  \n\nThanks\n\nBharath\n\n* * *\n\n**From:** Divya Mahalingaiah <Divya83bkmn@outlook.com>  \n**Sent:** Friday, December 4, 2026 6:53 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Subject:** Fw: ACH confirm\n\n\n\n  \n\n  \n\nSent via the Samsung Galaxy S26 Ultra, an AT&T 5G smartphone  \nGet [Outlook for\nAndroid](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FAAb9ysg&data=05%7C02%7C%7Ccff693d1a6aa49d91d9c08df5216620f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319928217957029%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2YC8YAIC7XYyEZN8yEPciXg%2FOv8NZHDRmwdx0OblIOg%3D&reserved=0)\n\n* * *\n\n**From:** Laura Cozzi-Fulmer <lcozzi-fulmer@quaintoak.com>  \n**Sent:** Friday, 04 December 2026 06:36:08  \n**To:** divya83bkmn@outlook.com <divya83bkmn@outlook.com>  \n**Subject:** ACH confirm\n\n\n\nGood morning,\n\n\n\nSmash District x1461 has a few micro ACH’s from Wells Fargo. Can you confirm\nthat this was set up by you.\n\nThank you.\n\n\n\n\n\n**Laura Cozzi-Fulmer**\n\nBusiness Banking Representative\n\nNMLS #615596\n\n![quaint oak bank logo](cid:image001.png@01DD83D2.E34CB990)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 215.364.4059  \nF:  215.364.4650  \n[lcozzi-fulmer@quaintoak.com](mailto:lcozzi-fulmer@quaintoak.com)\n\n\n\n**Visit Us Online\nat********[QuaintOak.com](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Ccff693d1a6aa49d91d9c08df5216620f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319928217974101%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=q%2FB74a4H1j5EOHfTORqGk5%2BNjvdP7phGVaUifVagvuY%3D&reserved=0)**\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n"
+      },
+      "bodyPreview": "Hi Laura,\r\nThis is us setting ACH transfer between accounts.\r\n\r\nThanks\r\nBharath\r\n________________________________\r\nFrom: Divya Mahalingaiah <Divya83bkmn@outlook.com>\r\nSent: Friday, December 4, 2026 6:53 AM\r\nTo: Bharath Mysore <bharathkumarmn@hotmail.com>",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLRDXwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAP2ST7BC5UrFkG7CHfStfQA=",
+      "internetMessageId": "<DS6P220MB538069111782770754FD88B0EDC84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "sentDateTime": "2026-12-04T16:14:16Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "lcozzi-fulmer@quaintoak.com",
+            "name": "lcozzi-fulmer@quaintoak.com"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "divya83bkmn@outlook.com",
+            "name": "Divya Mahalingaiah"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-04T16:14:17Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLRDXwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: ACH confirm"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACYy0VzsAAAA=",
+      "subject": "RE: ACH confirm",
+      "body": {
+        "contentType": "html",
+        "content": "Okay great. Thank you for confirming.\n\n\n\n**Laura Cozzi-Fulmer**\n\nBusiness Banking Representative\n\nNMLS #615596\n\n![quaint oak bank logo](cid:image001.png@01DD83E0.E4E07090)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 215.364.4059  \nF:  215.364.4650  \n[lcozzi-fulmer@quaintoak.com](mailto:lcozzi-fulmer@quaintoak.com)\n\n\n\n**Visit Us Online\nat********[QuaintOak.com](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C0bb901991dd449d97fad08df522246ca%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319979334680967%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=V0gBcY2WyBmvaHEvwpOXopS4C6cBuF74%2BPTD3RE7Gw0%3D&reserved=0)**\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 4, 2026 11:14 AM  \n**To:** Laura Cozzi-Fulmer <lcozzi-fulmer@quaintoak.com>; Divya Mahalingaiah\n<divya83bkmn@outlook.com>  \n**Subject:** Re: ACH confirm\n\n\n\n| You don't often get email from [bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com). [Learn why this is important](https://aka.ms/LearnAboutSenderIdentification) |   \n---|---|---  \n  \nHi Laura,\n\nThis is us setting ACH transfer between accounts.\n\n\n\nThanks\n\nBharath\n\n* * *\n\n**From:** Divya Mahalingaiah\n<[Divya83bkmn@outlook.com](mailto:Divya83bkmn@outlook.com)>  \n**Sent:** Friday, December 4, 2026 6:53 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** Fw: ACH confirm\n\n\n\n\n\n\n\nSent via the Samsung Galaxy S26 Ultra, an AT&T 5G smartphone  \nGet [Outlook for\nAndroid](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FAAb9ysg&data=05%7C02%7C%7C0bb901991dd449d97fad08df522246ca%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319979334701854%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=BK4i7A05IsRLYqGJVXP%2FsB7Xw3eA7gcSpuCtWxGa08k%3D&reserved=0)\n\n* * *\n\n**From:** Laura Cozzi-Fulmer <[lcozzi-fulmer@quaintoak.com](mailto:lcozzi-\nfulmer@quaintoak.com)>  \n**Sent:** Friday, 04 December 2026 06:36:08  \n**To:** [divya83bkmn@outlook.com](mailto:divya83bkmn@outlook.com)\n<[divya83bkmn@outlook.com](mailto:divya83bkmn@outlook.com)>  \n**Subject:** ACH confirm\n\n\n\nGood morning,\n\n\n\nSmash District x1461 has a few micro ACH’s from Wells Fargo. Can you confirm\nthat this was set up by you.\n\nThank you.\n\n\n\n\n\n**Laura Cozzi-Fulmer**\n\nBusiness Banking Representative\n\nNMLS #615596\n\n![quaint oak bank logo](cid:image001.png@01DD83E0.E4E07090)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 215.364.4059  \nF:  215.364.4650  \n[lcozzi-fulmer@quaintoak.com](mailto:lcozzi-fulmer@quaintoak.com)\n\n\n\n**Visit Us Online\nat********[QuaintOak.com](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C0bb901991dd449d97fad08df522246ca%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319979334713788%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=tQYA7X4tVzmtCEhd1YcSFcd70El9QAON4RijI496Llk%3D&reserved=0)**\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n"
+      },
+      "bodyPreview": "Okay great. Thank you for confirming.\r\n\r\nLaura Cozzi-Fulmer\r\nBusiness Banking Representative\r\nNMLS #615596\r\nDelaware Valley Office (Corporate Office)\r\n501 Knowles Avenue\r\nSouthampton, PA 18966\r\nNMLS 815841\r\nO: 215.364.4059\r\nF:  215.364.4650\r\nlcozzi-fulmer",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAH2GX1PQAAAET5v7O%2BNv5KtRtOYaCds0gACYy0VzsAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "lcozzi-fulmer@quaintoak.com",
+          "name": "Laura Cozzi-Fulmer"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "lcozzi-fulmer@quaintoak.com",
+          "name": "Laura Cozzi-Fulmer"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAP2ST7BC5UrFkG7CHfStfQA=",
+      "internetMessageId": "<PH7PR05MB906086BDC0EF05EC4C4842C6E74A2@PH7PR05MB9060.namprd05.prod.outlook.com>",
+      "sentDateTime": "2026-12-04T16:16:24Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAA==",
+      "receivedDateTime": "2026-12-04T16:18:53Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [
+        "<DS6P220MB538069111782770754FD88B0EDC84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "references": [
+        "<PH7PR05MB906096A0B9DEE905CC89E3EAE74A2@PH7PR05MB9060.namprd05.prod.outlook.com>",
+        "<BYAPR05MB4550FA2E8DA817E1A5133276BE4A2@BYAPR05MB4550.namprd05.prod.outlook.com>",
+        "<DS6P220MB538069111782770754FD88B0EDC84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAH2GX1PQAAAET5v7O%2BNv5KtRtOYaCds0gACYy0VzsAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: ACH confirm"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdzgAAAA==",
+      "subject": "RE: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath-\n\n\n\nI completely understand your concern regarding the financing cost, so I\nreviewed the other payment option available to see if there was a better\nalternative.\n\n\n\nAside from paying the premium in full, I have two payment options available:\n\n**Option 1 – Third-Party Financing (what was originally presented)**\n\n  * $3,688.17 down payment\n  * 10 monthly payments of $1,145.27\n  * Finance charge of $838.20\n  * APR of 16.875%\n\n** **\n\n**Option 2 –Direct Bill**\n\n  * Approximately $5,528.41 initial payment\n  * 9 additional payments of approximately $1,117.33\n\nWhile the second option monthly installment is slightly lower, it requires\napproximately $1,840 more upfront and costs more overall. Because of that, the\nthird-party financing option I originally provided is still the less expensive\noption over the full policy term.\n\n\n\nThese are the only two installment options I have available.\n\n\n\nRegarding the binder for your bank, we can request and send the binders as\nsoon as we have your payment selection/payment and the required signed\npaperwork completed.****\n\n\n\nSince you have elected to exclude terrorism coverage, you can reject the\nterrorism coverage on the proposal documents I previously sent for signature.\nI have included the link again below for convenience:\n\n[https://app.wunderite.com/auth/invite/cc655f89-7177-4ccc-9142-fc068c88ec17/accept](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fapp.wunderite.com%2Fauth%2Finvite%2Fcc655f89-7177-4ccc-9142-fc068c88ec17%2Faccept&data=05%7C02%7C%7Cfb5d4425f151451ba76508df522460bc%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319988323325712%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=9Xa2jiod%2FMM66PJBbY%2F8J9OdS8BroYyJlGzUED8Q%2BU0%3D&reserved=0)\n\n\n\nOnce the paperwork is completed and you let me know which payment option you\nwould like to use, we can move forward with binding coverage and getting the\nbinders to you for the bank.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD83D2.8B309290)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD83D2.8B309290)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image004.png@01DD83D2.8B309290)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n| | | | | | | | |   \n  \n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n\n\n\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 4, 2026 9:13 AM  \n**To:** Ashley Michalson <ashley-michalson@leavitt.com>  \n**Cc:** Staysha Wilson <staysha-wilson@leavitt.com>  \n**Subject:** Re: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff\n12/07/26\n\n\n\nAshley,\n\nI will go with excluding terrorism option.\n\nMy bank is asking to share the actual binders showing that the coverage is in\nplace. Can you provide the details ?\n\nAlso the financing charges are eating into saving from other vendors. Is there\na better option ?\n\n\n\nRegards\n\nBharath\n\n* * *\n\n**From:** Ashley Michalson <[ashley-michalson@leavitt.com](mailto:ashley-\nmichalson@leavitt.com)>  \n**Sent:** Thursday, December 3, 2026 2:52 PM  \n**To:** [bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>;\n[divya83bkmn@outlook.com](mailto:divya83bkmn@outlook.com)\n<[divya83bkmn@outlook.com](mailto:divya83bkmn@outlook.com)>  \n**Cc:** Staysha Wilson <[staysha-wilson@leavitt.com](mailto:staysha-\nwilson@leavitt.com)>  \n**Subject:** 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff\n12/07/26\n\n\n\nBharath-\n\n\n\nAttached is the revised formal insurance proposal. I know you're working on a\ntight timeline to get this information to the bank, so I wanted to get it over\nto you as soon as possible.\n\n\n\n**This is the best quote option we have available based on the coverage\nchanges you've requested.** The revised proposal reflects those changes, with\none item I want to clarify.\n\n\n\nI previously misread the outdoor signage coverage form. The quote currently\nincludes **$2,500 in outdoor sign coverage, rather than the $25,000\nrequested.** If you would like to increase this limit to $25,000, we can\nrequest that adjustment at binding. However, it will result in additional\npremium, which we would need the carrier to confirm.\n\n\n\nI did not want to delay getting the proposal to you for the bank while we work\nthrough this remaining item.\n\n\n\nTo proceed with binding coverage, we will need the following:\n\n**Payment Options:**\n\n  * $14,302.67 paid in full (excluding terrorism)\n  * $14,440.67 paid in full (including terrorism)\n  * $3,688.17 down payment (if financing)\n\n** **\n\n**Required Signed Documents:**\n\n[https://app.wunderite.com/auth/invite/cc655f89-7177-4ccc-9142-fc068c88ec17/accept](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fapp.wunderite.com%2Fauth%2Finvite%2Fcc655f89-7177-4ccc-9142-fc068c88ec17%2Faccept&data=05%7C02%7C%7Cfb5d4425f151451ba76508df522460bc%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319988323354649%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=6GXLXaDkgO7u0CzXLl7NLYnQEM1yq2gdgycxVsSHHkc%3D&reserved=0)\n\n  * Named Insured & Locations\n  * General Liability\n  * Property\n  * Premium Summary / Rejecting Optional Coverages\n  * ACORD 125 & 131\n  * Terrorism Rejection Forms (3), if applicable\n  * Premium Finance Agreement (if financing)\n\n** **\n\n**Payment Instructions**\n\n _Payment is required to secure coverage._\n\nPlease use our secure payment portal:\n\n[https://leavittrecreation.epaypolicy.com/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fleavittrecreation.epaypolicy.com%2F&data=05%7C02%7C%7Cfb5d4425f151451ba76508df522460bc%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319988323369732%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pm48MWSbHK0NnNDeqkxbr9ttzqf%2BTEYnTnNuYfRaDNQ%3D&reserved=0)\n\n  1. Click the payment link above.\n  2. Enter your business name exactly as it should appear on the payment.\n  3. Enter your email address.\n  4. When asked \"Do you have an account number?\", select No.\n  5. In the Account Number field, enter: **50038**\n  6. Enter your billing ZIP code: **98021**\n  7. Click the blue Add button to manually enter your payment amount.\n  8. Enter the applicable payment amount.\n  9. In the Comments/Description box, enter \"Premium Payment\" or \"Down Payment.\"\n  10. Select ACH (bank account) or Credit Card.\n  11. Enter your payment information and click Complete Payment.\n\nA receipt will be emailed to the email address provided.\n\n** **\n\n**Payment Processing Fees:**\n\n  * ACH: $3.25\n  * Credit Card: 3.75%\n\n\n\nOnce we receive the required signed documents and payment, we will request\nthat the insurance company issue the policy and provide a binder.\n\n\n\nPlease let me know if you would like to proceed with increasing the outdoor\nsignage coverage to $25,000 so we can address that adjustment at binding.\n\nIf you have any questions, please feel free to call me.\n\n\n\nThank you for allowing Leavitt Recreation & Hospitality Insurance to assist\nwith your insurance needs.\n\n  \n\n![Portrait](cid:image001.png@01DD83D2.8B309290)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD83D2.8B309290)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image005.png@01DD83D2.8B309290)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n|  |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n  \n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n"
+      },
+      "bodyPreview": "Bharath-\r\n\r\nI completely understand your concern regarding the financing cost, so I reviewed the other payment option available to see if there was a better alternative.\r\n\r\nAside from paying the premium in full, I have two payment options available:\r\nOpti",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdzgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "ashley-michalson@leavitt.com",
+          "name": "Ashley Michalson"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "ashley-michalson@leavitt.com",
+          "name": "Ashley Michalson"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMzn6IUjIk5xmNcJC3owLo8=",
+      "internetMessageId": "<CH4PR19MB29873513FF9EB92A4043700478954A2@CH4PR19MB298735.namprd19.prod.outlook.com>",
+      "sentDateTime": "2026-12-04T16:33:40Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "staysha-wilson@leavitt.com",
+            "name": "Staysha Wilson"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-04T16:33:52Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [
+        "<DS6P220MB5380691A7FE9AFA5B9C4CD8B45C84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "references": [
+        "<PH6PR19MB325023E865028003BFE90C29D1954B2@PH6PR19MB325023.namprd19.prod.outlook.com>",
+        "<DS6P220MB5380691A7FE9AFA5B9C4CD8B45C84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdzgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjLRDYAAAAA==",
+      "subject": "Re: Smash District Compliance and Final Payment Update",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Steven, this is to review coverages needed by the bank. The actual binding\nwill be provided by EOD today or Monday.\n\n  \n\nRegards\n\nBharath\n\n* * *\n\n**From:** Steven Willard <swillard@quaintoak.com>  \n**Sent:** Friday, December 4, 2026 8:08 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Cc:** Jessica Yeggle <JYeggle@quaintoak.com>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nThank you, but we will need the actual binders showing that the coverage is in\nplace.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD83DF.CF64D360)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290844432%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=yYy%2BtfZAyWnp%2FqNTDDd%2BNaYGkviDB27bAkJCxSkAe7s%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290862875%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=l7GDD3rWu4HrO1GLdrm3Q4GZ%2B0ukdfJhdoSFj%2Bpzruw%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD83DF.CF64D360)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 4, 2026 11:07 AM  \n**To:** Steven Willard <swillard@quaintoak.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Cc:** Jessica Yeggle <JYeggle@quaintoak.com>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nThanks Steven,\n\nHere is the insurance proposal\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Friday, December 4, 2026 6:04 AM  \n**To:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>;\nBharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Jessica Yeggle <[JYeggle@quaintoak.com](mailto:JYeggle@quaintoak.com)>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nBharath,\n\n\n\nRo is off today on PTO so please make sure to copy me on any correspondence.\nWe need to get this [insurances, Carney payment(s)] wrapped up by 12/10.\n\n\n\nThank you,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD83DF.CF64D360)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290873847%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=D3WZ9CBKEj5oPsuD8axmI%2Bx8JCS94SBiF9KE2GTpRZw%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290886128%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=M8aORFFiy0HxWNFBImSGxTjEl4YonATVgU4c00uo3WM%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD83DF.CF64D360)\n\n\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Thursday, December 3, 2026 8:22 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nGood morning Bharath\n\n\n\n\n\nAttached are the insurance clauses for each type of insurances and how they\nshould be listed\n\n\n\nBusiness Interruption Insurance - Certificate Holder Lenders Loss Payee\n\n\n\nQuaint Oak Bank ISAOA/ATIMA\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\n\n\nThank you\n\n\n\nRo\n\n** **\n\n** **\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image003.png@01DD83DF.CF64D360)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290901208%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=VWcWluETEnX7BHxHDpQK2masdu6YaaEY9RUwlxtTlJE%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290912615%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ZgbbylfoZFO70DzrDUdVkKi2VNCHYLn8aF3ahvU336w%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD83DF.CF64D360)**\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, December 2, 2026 10:29 PM  \n**To:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nRo,\n\nFinal Lien Release - Carney has provided the updated invoice for 51,184.44 -\nthis is to account for my overpayment to them. Do we need any more update in\nany other document from Carney ? There are still open items from Carney which\nshould be addressed by end of this week. Waiting on those before releasing the\npayment.\n\n\n\nBusiness Interruption and BPP insurance documents - will send it by Friday.\nAnything specific need to added related to bank ?\n\n\n\nWorker Comp insurance - this will be updated by state once we file the next\nquarter report.\n\n\n\nEquipment purchase - I have approved the docusign. I have couple more items\nand will upload them in a couple of days.\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Monday, November 30, 2026 11:32 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Smash District Compliance and Final Payment Update\n\n\n\nHi Bharath,\n\nBelow are the compliance items needed to close out the project and release the\nremaining loan funds. At this time, **$73,179.91** remains available, with\n**$52,184.44** still owed to Carney Construction.\n\nPlease let me know how much you would like released to Carney Construction.\nAny remaining funds will be placed into an escrow account and disbursed once\nthe final amount has been determined.\n\nAs discussed, principal and interest payments begin with the **January 1, 2027\npayment**. Your loan is set up for automatic debit from your Quaint Oak\nchecking account. Please make sure sufficient funds are in the account when\nthe payment is due. If you are transferring funds from another bank, please\nallow enough time for the transfer to be processed and posted before the\npayment is withdrawn.\n\nFor the outstanding compliance items below, I have noted the items we\ndiscussed:\n\n  1. **Evidence of Business Interruption Insurance**\n  2. **Evidence of Business Personal Property Insurance**\n  3. **Evidence of Worker’s Compensation Insurance**  \nPlease provide the quarterly reporting record reflecting the number of\nemployees and the amount being paid.\n\n  4. **Complete listing of all equipment purchased with the Use of Proceeds**  \nFor all equipment valued at **$5,000 or more** , please include the make,\nmodel, and serial number. The equipment list was sent via DocuSign and needs\nto be reviewed and signed.\n\n  5. **Final Lien Release**  \nLien releases have been received for the final payment of **$52,184.44**. If\nthe amount to be paid to Carney Construction differs from $52,184.44, an\nupdated invoice will be required.\n\nPlease let me know if you have any questions.\n\n\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image003.png@01DD83DF.CF64D360)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290924162%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2UcFjSLwYNHyluuFI%2FB8nXUdmFA4ijidAP4GWAju2S8%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C9784a3af1fcb4df0f49208df5220e0ba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319973290934667%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pU2S9ZOHijGZ3X6xMaFEZl04ZJ3atlTiABfFK6ovj00%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD83DF.CF64D360)**\n\n\n\n"
+      },
+      "bodyPreview": "Hi Steven, this is to review coverages needed by the bank. The actual binding will be provided by EOD today or Monday.\r\n\r\nRegards\r\nBharath\r\n________________________________\r\nFrom: Steven Willard <swillard@quaintoak.com>\r\nSent: Friday, December 4, 2026 8:0",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLRDYAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMUNyDoHeUoUk5Qo8shJmLc=",
+      "internetMessageId": "<DS6P220MB5380699836E14085CB5A32EA90C84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "sentDateTime": "2026-12-04T16:33:54Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "JYeggle@quaintoak.com",
+            "name": "Jessica Yeggle"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-04T16:33:55Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLRDYAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Smash District Compliance and Final Payment Update"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOd0QAAAA==",
+      "subject": "RE: Smash District Compliance and Final Payment Update",
+      "body": {
+        "contentType": "html",
+        "content": "Ok, will review and be back to you ASAP.\n\n\n\nThank you,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD83E6.605D8000)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438787899%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pGwekeuP7SB28DOuOjYC7bHg%2BE01m%2Bko6jtuZZKmcl4%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438815656%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=BiVmRjQsQvRSUbTnZdjDjKVAVT3JmcgoGCV58czanxk%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD83E6.605D8000)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 4, 2026 11:34 AM  \n**To:** Steven Willard <swillard@quaintoak.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Cc:** Jessica Yeggle <JYeggle@quaintoak.com>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nHi Steven, this is to review coverages needed by the bank. The actual binding\nwill be provided by EOD today or Monday.\n\n\n\nRegards\n\nBharath\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Friday, December 4, 2026 8:08 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>; Rosemarie\nMoran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Cc:** Jessica Yeggle <[JYeggle@quaintoak.com](mailto:JYeggle@quaintoak.com)>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nThank you, but we will need the actual binders showing that the coverage is in\nplace.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD83E6.605D8000)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438830979%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=JRW6eXoyf%2BhoFAou2h0CxzWUM06sc6GVw5snTxwszrY%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438841720%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=KqXgOzciWI88Ea6drVq7rIHK8dRn%2BJDOzNu7vNQ6WF8%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD83E6.605D8000)\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Friday, December 4, 2026 11:07 AM  \n**To:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>; Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Cc:** Jessica Yeggle <[JYeggle@quaintoak.com](mailto:JYeggle@quaintoak.com)>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nThanks Steven,\n\nHere is the insurance proposal\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Friday, December 4, 2026 6:04 AM  \n**To:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>;\nBharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Jessica Yeggle <[JYeggle@quaintoak.com](mailto:JYeggle@quaintoak.com)>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nBharath,\n\n\n\nRo is off today on PTO so please make sure to copy me on any correspondence.\nWe need to get this [insurances, Carney payment(s)] wrapped up by 12/10.\n\n\n\nThank you,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD83E6.605D8000)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438852039%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=NPHFgI83i6sfroC%2FocJRPQW9KcZgQSemsFkW2IwWQ98%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438862190%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=PS32Hazj8A0Nyq%2FFep7URRdibKNWdCKQgrJ3qZKVluM%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD83E6.605D8000)\n\n\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Thursday, December 3, 2026 8:22 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** RE: Smash District Compliance and Final Payment Update\n\n\n\nGood morning Bharath\n\n\n\n\n\nAttached are the insurance clauses for each type of insurances and how they\nshould be listed\n\n\n\nBusiness Interruption Insurance - Certificate Holder Lenders Loss Payee\n\n\n\nQuaint Oak Bank ISAOA/ATIMA\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\n\n\nThank you\n\n\n\nRo\n\n** **\n\n** **\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image003.png@01DD83E6.605D8000)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438872313%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=e%2Fx%2F4pj6Wx9cpQRgL83hrqgGlbj1MJEi7zfUyFZoLPA%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438882477%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=HpfWQ1rn9sZlq6ZfTwBd9mNshcsnfOimOq6o%2BrGuRZU%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD83E6.605D8000)**\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, December 2, 2026 10:29 PM  \n**To:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nRo,\n\nFinal Lien Release - Carney has provided the updated invoice for 51,184.44 -\nthis is to account for my overpayment to them. Do we need any more update in\nany other document from Carney ? There are still open items from Carney which\nshould be addressed by end of this week. Waiting on those before releasing the\npayment.\n\n\n\nBusiness Interruption and BPP insurance documents - will send it by Friday.\nAnything specific need to added related to bank ?\n\n\n\nWorker Comp insurance - this will be updated by state once we file the next\nquarter report.\n\n\n\nEquipment purchase - I have approved the docusign. I have couple more items\nand will upload them in a couple of days.\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Monday, November 30, 2026 11:32 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Smash District Compliance and Final Payment Update\n\n\n\nHi Bharath,\n\nBelow are the compliance items needed to close out the project and release the\nremaining loan funds. At this time, **$73,179.91** remains available, with\n**$52,184.44** still owed to Carney Construction.\n\nPlease let me know how much you would like released to Carney Construction.\nAny remaining funds will be placed into an escrow account and disbursed once\nthe final amount has been determined.\n\nAs discussed, principal and interest payments begin with the **January 1, 2027\npayment**. Your loan is set up for automatic debit from your Quaint Oak\nchecking account. Please make sure sufficient funds are in the account when\nthe payment is due. If you are transferring funds from another bank, please\nallow enough time for the transfer to be processed and posted before the\npayment is withdrawn.\n\nFor the outstanding compliance items below, I have noted the items we\ndiscussed:\n\n  1. **Evidence of Business Interruption Insurance**\n  2. **Evidence of Business Personal Property Insurance**\n  3. **Evidence of Worker’s Compensation Insurance**  \nPlease provide the quarterly reporting record reflecting the number of\nemployees and the amount being paid.\n\n  4. **Complete listing of all equipment purchased with the Use of Proceeds**  \nFor all equipment valued at **$5,000 or more** , please include the make,\nmodel, and serial number. The equipment list was sent via DocuSign and needs\nto be reviewed and signed.\n\n  5. **Final Lien Release**  \nLien releases have been received for the final payment of **$52,184.44**. If\nthe amount to be paid to Carney Construction differs from $52,184.44, an\nupdated invoice will be required.\n\nPlease let me know if you have any questions.\n\n\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image003.png@01DD83E6.605D8000)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438893193%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=3tB21itAD%2BXpZIJiPR4kcmEfbEw621HXB9MShsS%2B9Jw%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C101af281d11348d1f04008df52276e4f%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320001438903990%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=8g4Xgld0OYGZMuB9vL9ipZhuuKk1eACt6ibpHx0gQVw%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD83E6.605D8000)**\n\n\n\n"
+      },
+      "bodyPreview": "Ok, will review and be back to you ASAP.\r\n\r\nThank you,\r\n\r\nSteven Willard\r\nCommercial Relationship Manager/SBA Team Leader\r\nDelaware Valley Office (Corporate Office)\r\n501 Knowles Avenue\r\nSouthampton, PA 18966\r\nO: 215.364.4059\r\nM: 518.339.9345\r\nF:  215.364.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOd0QAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMUNyDoHeUoUk5Qo8shJmLc=",
+      "internetMessageId": "<CH8PR05MB111667B589FE4C04185790DCBDC4A2@CH8PR05MB11166.namprd05.prod.outlook.com>",
+      "sentDateTime": "2026-12-04T16:55:38Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "JYeggle@quaintoak.com",
+            "name": "Jessica Yeggle"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-04T16:55:44Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [
+        "<DS6P220MB5380699836E14085CB5A32EA90C84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "references": [
+        "<SA3PR05MB11097B9770A4584C332F4682DCB4E2@SA3PR05MB11097.namprd05.prod.outlook.com>",
+        "<DS6P220MB538069370D8CBE37294471742DC84B2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<SA3PR05MB11097EDACECC2C913B1D85BDDCB4B2@SA3PR05MB11097.namprd05.prod.outlook.com>",
+        "<CH8PR05MB111669EB3E3FA73A2791B3E17DC4A2@CH8PR05MB11166.namprd05.prod.outlook.com>",
+        "<DS6P220MB5380697F853262D7446C39A81DC84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<CH8PR05MB11166C3AA12894E7DF8E596DDDC4A2@CH8PR05MB11166.namprd05.prod.outlook.com>",
+        "<DS6P220MB5380699836E14085CB5A32EA90C84A2@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOd0QAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Smash District Compliance and Final Payment Update"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjLPDTwAAAA==",
+      "subject": "🗓 Fw: Everett weekly calls on December 4, 2026 @ 11:30 AM | Read Meeting Report",
+      "body": {
+        "contentType": "html",
+        "content": "The meeting addressed party-room readiness, pricing and offerings, a safety-\nrelated product change, advertising performance, and payment discrepancies.\nSeveral payment errors remained unresolved because the system could not\nreverse or collect the affected amounts directly. Divya proposed converting an\nempty space into a party room, including capacity for corporate groups of\nabout... ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌\n­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌\n­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌\n­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌\n­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌\n­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌\n­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­ ͏ ‌   ­\n\n| | | ![](https://cdn.mcauto-images-production.sendgrid.net/00bd680edee2a32e/19e60e8d-252f-4953-a33a-268aeb9a5432/280x72.png)  \n---  \n  \n| | Fw: Everett weekly calls  \n---  \nDecember 4, 2026 at 11:30 AM  \n| [![](cid:thumbnail)\n](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqT6AXLwm3zPvY-2F0dk-2F0ZQdvC0yhddUASLWsGBnzOLZsEJ4pes87ghqutLABIxdRxU-2B7uq85dgUZ8meBBX1baLe3zpQuGy2TE4O9gbDqRFIavUzHRTLrZlvw-2B57mrRqcnOxB-2BzzlZsDejn8AetXzoAcg8LJhPitcG8dCv-2BTaWhQ-2BCMXzZdn5joWHiJiso8zTc3qLcLoV0Zzt8X-2F-2BKyuuMZ8-3DDMuf_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWXQHJmaIWd-2Fz-2BI0GWPguhb-2B1LZrQn3pFgB3qZc3UXS9ej8iA-2B9SPFlUKzKXDJ1n4b0wq11LwCkohVK-2BjfduhWf1mniYSdSSivLcx39HMNoAMxxuDMpQ46-2BAOnk8RxSVP4TI1fv-2BqWQS2qDz6YK1tri0-2BzdBjzrx2xg9HIPZgsAwu-2Bl7ApYKlk9-2FCDksBTbeScBq-2B4pb0qfmwI6wLSzBhgCC4uTwrYUdrgcx3vqR8YpVpl1Tv1jriQcUC18Wq-2FtnxMpMulmBCljbOWRKw32glHYw-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165438982%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2IrDhNL9lboB3QAopdlonmjBmM3HHDyrowitoCu7Lhc%3D&reserved=0)  \n---  \nThe meeting addressed party-room readiness, pricing and offerings, a safety-\nrelated product change, advertising performance, and payment discrepancies.\nSeveral payment errors remained unresolved because the system could not\nreverse or collect the affected amounts directly.  \nDivya proposed converting an empty space into a party room, including capacity\nfor corporate groups of about... [see\nmore](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqT6AXLwm3zPvY-2F0dk-2F0ZQdvC0yhddUASLWsGBnzOLZsEJ4pes87ghqutLABIxdRxU-2B7uq85dgUZ8meBBX1baLe3zpQuGy2TE4O9gbDqRFIavUzHRTLrZlvw-2B57mrRqcnOxB-2BzzlZsDejn8AetXzoAcg8LJhPitcG8dCv-2BTaWhQ-2BaXAeGcte-2B8QsOFcCBPEPHDrkDXGuDWW-2FKGON9zF6MfY-3DF93Q_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWuy6URkQrNZxpJxjnBQzBTROI5dZKHoi1eGvvurpK912rRZ9C3eHKiqIGHnCyEtfoz74KVXie-2Bn9IoePNFa2-2FseWRYSfjqPybziFEMlfNHoabTWxFadqo91Ql5jUMSws7Hrn4jGz55raBQAwpFsHP27HtMYvVNaF2AMFuB4n162NXPDXNSUKzyIhNsBq9-2FkPGARUq7ShEqacWJc2pmO-2BWGmK2FoslavX3pba4016TW3-2B-2BtdnYr3q3f7HqN4lXbEnUNEu6As-2Bpwlafei1PPyzTTg-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165464574%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=AY4TOA89eIf5FKaI1XU66jEiTftY5ipte3HJ3ioNxfE%3D&reserved=0)  \n  \n| | | [View Report ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqT6AXLwm3zPvY-2F0dk-2F0ZQdvC0yhddUASLWsGBnzOLZsEJ4pes87ghqutLABIxdRxU-2B7uq85dgUZ8meBBX1baLe3zpQuGy2TE4O9gbDqRFIavUzHRTLrZlvw-2B57mrRqcnOxB-2BzzlZsDejn8AetXzoAcg8LJhPitcG8dCv-2BTaWhQ-2BuaOmBXG93dyM1DbqLZZJj1uwkkfXJhhuH4tdZMvo8S8-3DhyUW_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWy-2BCG9uFC10KAR8YJzkD8213c0abMJIwU-2Fb6qqzev1QlngIV2XEHwscaj0eJUm3y0nx8mILLOuupSUL77vckr9b8ljaSFKvrWQN4K-2BFsdc98sLASyhLs9s8PDwjGcRIcMNFW91NhR9bVPpDWxZWNf6fByCmjs2riSjYOD36tJp7FIb6kgHn2jrztELJjM8hh6jcm8pTPJ-2FSIEi9JZd9X1aq0Db0sUY3iqSCAUr9IqasJqJ-2Fih5aiGqV5BdviHOrj1W13HbTbhcE-2Ff7tfpajGXFA-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165481368%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Eh3hOemRU%2B3ZSVbR8jSiKgvRM2s9svNxhIeq2uSxNRs%3D&reserved=0)  \n---  \n  \n| | [Share Report ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqT6AXLwm3zPvY-2F0dk-2F0ZQdvC0yhddUASLWsGBnzOLZsEJ4pes87ghqutLABIxdRxU-2B7uq85dgUZ8meBBX1baLe3zpQuGy2TE4O9gbDqRFIavUzHRTLrZlvw-2B57mrRqcnOxB-2BzzlZsDejn8AetXzoAcg8LJhPitcG8dCv-2BTaWhQ-2BuaOmBXG93dyM1DbqLZZJj88gxY2CuQk3oqPB0G-2FixMbbdSEmv6-2B8GqFx0CRcEukta_39_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWTrkMWPbXnbNwLlzAAEjy0WTQjkk1uWvL6rhOoFao9sT9bnBPzbZo1gM1OOtHl1Qp5LXEENxDUO2hizsig-2Bo2yG12owpmBSHQ-2BLNPVTfar0o94HufXVsGVci-2BH-2BFjCOqNyAtXRMhhud5zApODVXsMWj3CzQPQJIeDFensYqyMTj0zpjlXM2vlnrfk8JU1LLQIFUCOKq3F5j1BHR9YtrNCqb-2BICSvNALkpnWPhQV5rkV8D2-2F-2FBv2J6lsDLQWy7CpP9thqJ-2BcyDNj2XX3t2DIkT-2Bw-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165493381%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ahf8GQ88Qd%2F4wG6XhVXOUoLNQH88V5KhAarxss9dwyg%3D&reserved=0)  \n---  \n  \n| | Action Items  \n---  \n  \n| | •| Jacquie Shortino will arrange a design for party-room signage and make it available for local printing.  \n---|---  \n| •| Scott Laviano will send stores updated wording for the additional-guest\noption.  \n---|---  \n[See all 9 action items\n→](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqT6AXLwm3zPvY-2F0dk-2F0ZQdvC0yhddUASLWsGBnzOLZsEJ4pes87ghqutLABIxdRxU-2B7uq85dgUZ8meBBX1baLe3zpQuGy2TE4O9gbDqRFIavUzHRTLrZlvw-2B57mrRqcnOxB-2BzzlZsDejn8AetXzoAcg8LJhPitcG8dCv-2BTaWhQ-2BpnNH4Ce3UyLZpisdUOyj1p6iduc8Ct7BUrpyGnDOJqw-3DL7Ft_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWcrqOKuN5LsnFshCcrRpocJkjKdxR0URtSpnntAxZtYOSegLOEmQL-2BKPn-2BYYInGeoTW-2B7ENyH6f4mMWcsam9-2Fkr-2BM9teTYhrZsKObqWvhPsr57-2BBBnwp8aNgvU1A77h56WzK2KObVWhgyhd46wbx-2BZUn7kgk3GSNTbsVWJqAIcC0o04dnmWz-2F2jsSmOOhM6ouw8ULqnITCuI1IdJWAJUQicZy8f7Ms4E47mKM3z1kURWD81exDS71iDyCD-2BBWyZqa9yJuFnlaSddv1yv81zTYgg-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165504978%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=MYugKr9aWRdcOo687W2pQ1juuwz9y5wa6SUZfHyNsyc%3D&reserved=0)  \n  \n---  \n  \n| | | [View Your Action Items ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqT6AXLwm3zPvY-2F0dk-2F0ZQdvC0yhddUASLWsGBnzOLZsEJ4pes87ghqutLABIxdRxU-2B7uq85dgUZ8meBBX1baLe3zpQuGy2TE4O9gbDqRFIavUzHRTLrZlvw-2B57mrRqcnOxB-2BzzlZsDejn8AetXzoAcg8LJhPitcG8dCv-2BTaWhQ-2BuaOmBXG93dyM1DbqLZZJj6SCTxdu5WhnyAnX8P4V02Frc-2FUMvi7YKImNmxclm2IURVef_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWmdw4x9-2Fav61p0TNlHKHcF3N08s-2F0o4qG2JDL3NlDWDzwX5dT-2ButYV1xuT1RtYWQOV9La89gbmteFhTs1JqN8p7HOdYq267TEFQ0Akz2J0-2FoawAHvjby-2FJraHce6Q349tkth-2BvZLSnAreW02wrNqrK7wsQFQTzMf-2FaPdEsqHPPVZ-2FESI1zpIAgPUS9TpTzk68HEJOmJ18CeYGOOtTocENbuiz9SO1opYCR4-2Baj9SnIktfm8Hq2HGOokYfIdr6IzLO-2FxmHHmthq4wKAFBVTP2V0w-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165515895%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ZPMSD%2FsP6wluNZOMxTR56DUSOXtKW8M%2FlLw5OMprldk%3D&reserved=0)  \n---  \n  \n---  \n  \n| | | | ![Want to share Meeting Reports?](https://cdn.mcauto-images-production.sendgrid.net/00bd680edee2a32e/9148a1b0-9b11-4262-a365-1f8383bc4150/270x271.png)  \n---  \nWant to share Meeting Reports?Read can automatically send a recap email to all\nparticipants after a meeting[Update my email preferences\n→](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqT6AXLwm3zPvY-2F0dk-2F0ZQft4oIA2lJcZtC5zycIkkUSPC8X1WgnU8pANlbC0MWQBNM2VWjg47AvHcmNEDlKxJx4pxIOWXq7snKOxPN933sR4qGheL6MxEhpNOMQlIUD3fDBkMW-2F3SNE9ot6u-2FkWJNMB-2BgXxBXqdISpuHnPSXZq6sMg-2BC72TKp04fz7ZSCK4TPN8U-2Bzkmt-2BOainwbH2vZJc-3DLdWg_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWxlOXKkGRORaQbHxO7gjBRQUKBwabWw9HPTrWdJQEeGlY0H55m-2FOY2mk03LFr38GRYk2KyM2l9rXqrROB9oinN7Doa1-2B37NHrWtC1CKxrPeyO7fNc4R-2F7UcIRx0dk5TvdDKH0OZlE7N7Z0s8mzkPAfdCQwcPNutKQGv6wKrbXd11GwfO-2FcaAl0mfY8qXBA8yrLmtKa0S3ib3fsjr2AstGtVZEFCmZMmzGLiZ0cJwXzXOnavwk7umY4NbITb7hICrUlt9uZkASnjQTa2h9l6h2jw-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165526590%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0asrEJpPwutTosYG7G%2FP54s3B0dIkpchsEmO%2BS0iWbY%3D&reserved=0)  \n  \n---  \n  \n| | Skip the back-and-forth of meeting scheduling with Smart Scheduler [cal.read.ai/bharath-cecqu](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcnqpkXJc6Pq7-2F03H5bzgcNksdDe2fXMDyu4FI-2BkQ3gZedeAD_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWC7aTHt5p2AO6q1so9mSQHVYqNPUdLu8UUG6IvgxV9qoyRTpTNzFaGiwoGbkeDfMQ7dXMErZi0dS5PIXn2FWx-2BGvSUdsmdlOxVO9qO5i-2Bm6pRfMEdzF5Gl0DWdL3jDW15hxtP8dhGS9vrUNtaMA1daCv3wmX-2B7bmuJqSjqPrSeEbalVdk-2B4bxtU86b8hvXXtZgP-2BMnlxCWddYsWYGQFwNBWYsic4tesgRUlXQUOusvLC24oo7cmA87RAS8SxNfNw3jrxXZ6NvCluSrDrKSZwiBg-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165537257%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=GPHdoPQ%2BBqx7ZDcaTniuk8R243GWTuXsg4ufdvh7YzY%3D&reserved=0)  \n---  \n  \n|  \n---  \n  \n| Need help? Visit the [Support\nCenter](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqxnyTK41tUqTtfhV3QiI7eVg28Uks9fYJmWXkMckvRrvI4VeDHnKY5m33oVV1uueA-3D-3DVPVd_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWBgejpQZ4Go548jqtJTsb0Wg-2FT0pn-2Fi0Mzr51kfNgxeEdqOUArCu1SQMZkxGEtHXWiyUoqDY7Al55uUBfU5STtPBxi-2BOHuchRiTe4KwqGJe8Hoz00N-2B9-2F-2Bw-2Bajt-2BUD5q8UrShnfZ24eu3aTuUyc9JgRZsxx-2F6YtA8nLp4PmXKZu4ApJbJmDs0Rg0YNGTN5vKK5STsAzIBN244OBhG2PV1h-2Bo90-2F2jwMeusYM5zee9jOk4DKyYgB-2FToPa9TrvzRhyt-2BHR8Zr2YzSZqqnlxyqQVUA-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165548007%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XVsy4LscpZ7bQofeMxhA9SvJNRjMR%2BQUKjjmy5dlAlw%3D&reserved=0)\nor [contact us](mailto:support@read.ai).  \n---  \n[Unsubscribe](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fasm%2Funsubscribe%2F%3Fuser_id%3D25608997%26data%3DCVd6jFaUaQ1qI8W2khnNsFljn5ntEJqZSTOVU9hC4C1oMDAwdTAwMF1LYwvWW8XX5etZQJKokUKmjqalj2NwNl0SeXjtq5aQ41Zq_CUXlbLeYOJahl6j8FW8YUXJE6a0omu-I320WYqWVtRvvF4NwKG9WtqFggMoniLTLRI4kQ7ZilinCls7yvPfDtCpy7IfCj1eOLPjFTnWjk2CW5mmXUkk1w7f5FIgHtdskKlp7FvQ2vADdK8LpUvIF5X8TfHz0bqJKKnxVskQZSoEkEdoOqNvYUug_KFS-\neMBv7GBKjxDntH3eQS2ZfwnJQmiNqAJgiBDx9f5nTBsUwyvbE6WY5EZ5FlQ5_TETDKHg3F6YZAETBnwsHdCDqqVZ4V4llm6dlpe5FhJIvWS-\nSaQy735Ohl7bZ2V1xDaxHVcXzMO4x6X8TnGURx3vBBgSYEuIX0vylZ8h_LXmOeHsbKXZPFZh7t7S7GELKsXM7tnt86ACZ37aBwfcXcK1W-GKfVdprC9mkyB9Y0mN63A0R1ES3yWs6TTs-S8f2R32ip_Ddmf7ZxS-\nH_hg7h4FFsNrzhYIQa0RMuiqBnv-\neBABLDQOqEIFgCzhGEeG4PbrDcJLTLaZ1WanXCTTMpJHgH1l05Nh1L9G53y0yxkPxc5fhTyUmc1To32GhhfmX8anHJDm5EFV4topPxxkUjyWA2qi7_awjpEpG3iGO-\nmjJYw2L9R-Y9Zp3NG7-vNEbQLbe8HyRgg7BEOXFevDgxuUQ%3D%3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165560767%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=gr8GAaxZCWnsFHfJbsO55nJkEOvC7sOxtF0xcDuruzM%3D&reserved=0)\n• [Email\nPreferences](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fu25608997.ct.sendgrid.net%2Fls%2Fclick%3Fupn%3Du001.CrUrehIev9dAOd9CS5LlcqT6AXLwm3zPvY-2F0dk-2F0ZQft4oIA2lJcZtC5zycIkkUSEL776GIRzr6NjEGCRoheaA-3D-3DxcK1_ZvtiD8YWvpfrbXfTNMtqpZ9RXgYnnL6-2Bmy5AuHi69y1UHcWlLK83SSuHTBjfto-2FfnVSCIw5K32i-2FAzHuRfk6G-2By6nrqg7QQec7tPVFHTDkVC1t7j4mcEnhpeR3uHos5Quy-2FHOH4ZyAzko-2FN0eRckeWzgPXRV-2BkmnBGjTQthuhoJEvWywxtH4GGEkmF81Gbu52JvIAVHYI0grpE8vmKh-2BcQLNDGqPi7-2FjwUbI9Zbp-2BasJEWa-2FTsnFnM99DhtCG9s5tmxZ5W42XbIRv2wY3Q11yadSBXesHssjfxXrbZtDMUOc0CqLkRRuV0QHdbfsccRWoas9hMrN1OqS5Nxi-2FyYXfWuMmTed5uIOP7iwF94t9YqL44KnvuNAUggioakxe29-2BIfGxrON0OJzNEXAvl748FiIcltT-2F5-2FFCV-2Fd4wHtpTGtaFax9bVVgIZqfKbCUqM2VhWMbME-2FyyWevmktknd3WyjhYMFnDBCuj6FxpWZ29UUE5vF-2BN5ZFuCy-2BXR4870grpFEBhZnDKwCKAqHOvqUow-2FcDb1E7-2FmVE4VvTji1Jb7a4GZGDUaMN1xdKAyXyfYhUcPFgsl7g3hUNTWSDz6a20tg-3D-3D&data=05%7C02%7C%7C01f282b68e994134168c08df5242602a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320117165573681%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=oHhEP05X%2F9Dy11J39O%2BRopUrp2kg53v6s7s3i1OmKms%3D&reserved=0)  \n  \n| Team at Read AI • 999 3rd Ave, Suite 3300, Seattle, WA 98104  \n---  \n  \n![](https://u25608997.ct.sendgrid.net/wf/open?upn=u001.lWcsOUP3QqUyaKAxnjRwpjr4c60OjNJ3NfTevJMoDijwc5q14jb6sytjBOOiC7vOYJLCuoHR2sPNBYgseqJ8WkWqam7klvtjUBTEgSpSsiq0p1asoQ5O5MzuQ44LTUeD0-2BjHGaQ8sLbMWJoIH2Q3uglCVuhJRaXMX8RRZD9ou9-2BX8jKicpcC-2F2Oewy1LfDVMUnpXJ49ziJI6eMu67yn6PsdXXW7yGtPtEIrVNQYidRqLj4TYOZA6VA50uwZwG6JuJ9bQxvT9e8WZsHL-2BX7cNuKHhpycXrf7qLT4-2Fna9QbYt6Peo0Oo6D2sqCiiCOAit4t19t1oaryPgSanY49yvYnmKhQi8Y7BVbEQAY1XR01HudfpwrPnRxuEa9Mu6fIFCD471yMpSv1KdIBAbdR6lufw3F0G-2FAWhU3f7EiesAmqn3U2JTDKkeZbDxeIhEoDKCaY2-2BSE5JROlxVW-2B16QSBEqQUrvsWwlBF2MehWFgk-2F-2Bmrtm-2FcWjls71usAChPxEQzoK2ZlPYVrZ-2FIjgcMPm-2FQ1uIbepe7BJ65oTXRpULUl3hSvWMvH7L1KugK-2BI9vd-2BIzA8ZATXD4DCEREhtoxxM8f70SDoql2GB42FwXt6tuOmuw-3D)\n\n"
+      },
+      "bodyPreview": "The meeting addressed party-room readiness, pricing and offerings, a safety-related product change, advertising performance, and payment discrepancies. Several payment errors remained unresolved because the system could not reverse or collect the affected",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLPDTwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "executiveassistant@e.read.ai",
+          "name": "Read Assistant"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "executiveassistant@e.read.ai",
+          "name": "Read Assistant"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAEMl-ERfN7ZJtzfCa9endV0=",
+      "internetMessageId": "<GrmVcnXXT6mbNBT3Vq1Q6g@geopod-ismtpd-138>",
+      "sentDateTime": "2026-12-04T20:08:33Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-12-04T20:08:36Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [],
+      "references": [],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLPDTwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "🗓 Fw: Everett weekly calls on December 4, 2026 @ 11:30 AM | Read Meeting Report"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOd6AAAAA==",
+      "subject": "ROLLER Support Request # 00260795",
+      "body": {
+        "contentType": "html",
+        "content": "  \n---  \nHi Bharath,  \n  \nThank you for your call today. Here's a summary of what we found and your\noptions.  \n  \nWhat happened  \nOn booking 170165803 (Kayla Anderson), two refunds of $91.23 were processed on\nDecember 3 by mistake:  \n\\- $91.23 to the Visa ending 3792  \n\\- $91.23 to the Mastercard  \n  \nI checked both refunds with our payments system, and they've already been\nprocessed back to the guest's cards. Unfortunately, refunds can't be reversed\nonce they've gone through.  \n  \nThe booking now shows a balance of $95.57 owing.  \n  \nYour options to recover the payment  \n  \nOption 1: Send the guest a payment link (recommended if they're not at the\nvenue)  \n1\\. Open the booking and select Take payment.  \n2\\. Keep Send payment request selected and choose Email or Text/SMS.  \n3\\. Check the guest's contact details.  \n4\\. Enter the amount and select Send request.  \nThe guest chooses which card to pay with when they open the link.  \n  \nOption 2: Take the payment in person  \nIf the guest comes back to the venue, select Take payment on the booking and\nprocess it on the card terminal.  \n  \nAbout the 5% card fee  \nYour venue adds a 5% transaction fee to card payments, which is added on top\nof the amount you enter. To have the guest pay exactly $91.23 in total, enter\n$86.89 as the amount ($86.89 + 5% = $91.23). If you'd like to collect the full\n$95.57 balance instead, enter $91.02 ($91.02 + 5% = $95.57).  \n  \nWe don't recommend changing the 5% fee in your Tax & fees settings, as it\napplies to all card payments across your venue.  \n  \nTip for next time  \nBefore confirming a refund, double-check the amount and the card selected, as\nrefunds are final once processed.  \n  \nIf you have any questions, just reply to this email.  \n  \nKind regards,  \n  \n| **Nana Güell**  \n---  \n  \n**EMEA:  **+44 33 3006 8224  \n**USA:**     +1 213 674 3800  \n**APAC:   **+61 3 6155 0102  \n  \n  \n | | [![ROLLER - All-in-on Venue Management software](https://signature.rollersoftware.com/email-logo.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.roller.software%2F&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080470480%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YfRD14RRqYd8Ic%2BrbnczArqz2BPBJBJQBdPvK2vz0pQ%3D&reserved=0)  \n---  \n[Website](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.roller.software%2F&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080492896%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=1ky2bBHpl%2F0ZOztNjwGFNoxaEC3B0QAIMomjTSxluQs%3D&reserved=0\n\"ROLLER - All-in-on Venue Management\nsoftware\")|[LinkedIn](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Froller%2F&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080504580%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=QtLk1DDMY5b7F8LLkMhAhKhSPsGMK%2BHkPQuASgVRiiw%3D&reserved=0\n\"ROLLER -\nLinkedIn\")|[Podcast](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.roller.software%2Fthe-\nguest-experience-\nshow%2F&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080517882%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Xxs1IPiGIMsEHtFON7GztLWtDGsmzErNxdeMypzGW6s%3D&reserved=0\n\"ROLLER - The Guest Experience\")  \n---  \n[![ROLLER - All-in-on Venue Management\nsoftware](https://signature.rollersoftware.com/may-2026.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.roller.software%2Fproduct-\nlaunch%2Fmay-2026&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080535029%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=RK0HuWOtOnFlxRonLLZuywuerW2tAk%2F5aiLt17IjyKk%3D&reserved=0\n\"ROLLER - All-in-on Venue Management software\")  \n---  \nCheck out our consistently high industry ratings:  \n---  \n[![ROLLER - Sofware Advice](https://signature.rollersoftware.com/software-\nadvice.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.softwareadvice.com%2Fretail%2Fweb-\nbased-point-of-sale-software-\ncomparison%2F%23frontrunners&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080545945%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=kpDzjsZLuItUoXILV6dszx2EnZpMUxEWOrgaD%2FRMVzY%3D&reserved=0\n\"ROLLER - Sofware Advice\")[![ROLLER -\nG2](https://uat.signature.rollersoftware.com/users-love-\nus.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.g2.com%2Fproducts%2Froller-\nsoftware%2Freviews%3Futm_source%3Drewards-\nbadge&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080556359%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xQRJPZJ7xFQaWd4rS%2B%2BR8tA%2FjsBIKknq%2ByzJeseTcqQ%3D&reserved=0\n\"ROLLER - G2\")[![ROLLER -\nCapterra](https://signature.rollersoftware.com/capterra.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.capterra.com%2Fpoint-\nof-sale-\nsoftware%2Fshortlist&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080571181%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=PsAPDupiRaUUvOY%2FOHNJagYJPVcG%2FmeIUaLrUmdqPOY%3D&reserved=0\n\"ROLLER - Capterra\")[![ROLLER - Sourceforge User\nReviews](https://uat.signature.rollersoftware.com/leader-spring-white-\nsourceforge.svg)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsourceforge.net%2Fsoftware%2Fproduct%2FROLLER%2F&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080585575%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=H33PrpnZellvKko2u5xnvpB8H5XiAQQewV22nbRIyeY%3D&reserved=0\n\"ROLLER - Sourceforge User Reviews\")[![ROLLER -\nGetApp](https://uat.signature.rollersoftware.com/getapp.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.getapp.com%2Fcustomer-\nmanagement-software%2Fpoint-of-sale%2Fcategory-\nleaders&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080599663%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=D0RDCJQ1lbPHv5IbqRA8kvi7QiQpdQDv8VWxXsYCQ0A%3D&reserved=0\n\"ROLLER - GetApp\")[![ROLLER - Slashdot User\nReviews](https://uat.signature.rollersoftware.com/leader-spring-white-\nslashdot.svg)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fslashdot.org%2Fsoftware%2Fp%2FROLLER%2F&data=05%7C02%7C%7C4e6cc321e2ec43bfe34508df524a8153%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639320152080611852%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=vOKmRj81%2B%2F4WDtk2%2FJRLas8gDapB3CblZaypxX2d8uE%3D&reserved=0\n\"ROLLER - Slashdot User Reviews\")  \n---  \n  \n\n\n\n\n  \n  \n![](https://rollerdigital.my.salesforce.com/servlet/servlet.ImageServer?oid=00DDo000001CbMh&esid=018PH00000rK1EM&from=ext)  \n  \nthread::GWQOZYQhJja51-CreDlwmiU::\n\n"
+      },
+      "bodyPreview": "Hi Bharath,\r\n\r\nThank you for your call today. Here's a summary of what we found and your options.\r\n\r\nWhat happened\r\nOn booking 170165803 (Kayla Anderson), two refunds of $91.23 were processed on December 3 by mistake:\r\n- $91.23 to the Visa ending 3792",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOd6AAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "support@rollerdigital.com",
+          "name": "ROLLER Support"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "support@rollerdigital.com",
+          "name": "ROLLER Support"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQACreSwbJf9ZBiDlcaYgnvDE=",
+      "internetMessageId": "<010101a242e184b0-a2a14f0b-4aa5-43b7-8fc9-133ce5b0548e-000000@us-west-2.amazonses.com>",
+      "sentDateTime": "2026-12-04T21:06:45Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-04T21:06:48Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": [],
+      "references": [],
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOd6AAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "ROLLER Support Request # 00260795"
+    }
+  ]
+}
+

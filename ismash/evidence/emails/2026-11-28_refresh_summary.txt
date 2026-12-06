@@ -1,0 +1,47 @@
+EMAIL REFRESH — November 28, 2026, checked through approximately 8:40 PM PST
+Previous verified archive boundary: November 26, 2026, 11:44 AM PST.
+Scanned 256 unique mailbox messages with overlap from the prior boundary; 255 were later than the prior cutoff. Pagination and the final boundary recheck completed. Preserved 13 relevant full message records and one iCalendar cancellation attachment.
+
+ACTION REQUIRED — IFS / QUAINT OAK LOAN SERVICING
+- IFS sent a third request for 2026 real-estate-tax payment evidence for the Bothell collateral property.
+- It requests a reply or secure upload within seven days.
+- IFS states this evidence is required by the loan agreement and warns that failure can result in technical default.
+- No reply or upload confirmation was found in the checked mailbox window.
+
+QUAINT OAK / CARNEY FINAL DISBURSEMENT
+- On November 26 at 12:11 PM PST, you clarified to Steven and Rose that Carney's final invoice exists, but corrections/fixes remain incomplete for months, some billing is incorrect, and Carney has not defined its warranty process.
+- You proposed a Monday discussion at 1:00 PM Eastern. Steven sent a Teams invitation and you accepted it.
+- The thread therefore supports Monday, November 30 at approximately 10:00 AM PST, although the invitation email body itself does not expose the event date/time.
+- No amount-specific payment approval, full-payment authorization, bank disbursement confirmation, or Carney receipt was found.
+
+HVAC AND FIRE-ALARM SAFETY
+- Alex directed Motion to treat the HVAC failure, repeated fire-alarm activations, and business interruption as a top-priority matter.
+- Katie reported that the failed unit needs an ignitor control board ordered Wednesday, but the part was unavailable Friday, so permanent repair could not be completed.
+- Motion stated the other two HVAC units were operational and scheduled a JH Kelly technician for 11:00 AM Friday to assess temporary fan/ventilation adjustments.
+- Katie reported that Bay Alarm said the fire-alarm system was online and monitored. This is Motion's report of its conversation, not a direct Bay Alarm email.
+- Motion suggested temporarily stopping activities that generate airborne powder, smoke, or dust until adequate ventilation is confirmed and said required fire-protection equipment should not be disabled.
+- No later email confirms technician attendance, temporary adjustments, part delivery/installation, permanent repair, or a final repair ETA.
+
+FRIDAY ISMASH / CARNEY CALL
+- Scott Laviano canceled the November 27 Everett weekly call scheduled for 11:30 AM PST.
+- The downloaded iCalendar attachment has METHOD:CANCEL and STATUS:CANCELLED.
+- Its attendee metadata lists Ron Tobiasz as DECLINED. It does not state why Ron declined or why Scott canceled.
+- No replacement meeting was found.
+
+INSURANCE
+- Insurance Allies sent a DocuSign reminder for ACORD 125, 126, 131 and 140, excess/property diligence forms, and Kinsale NKL.
+- No completed signature, binder, policy, premium-payment confirmation, or effective-coverage confirmation was found. The reminder alone does not establish binding.
+- No new Ashley Michalson/Leavitt message was found.
+
+OTHER STATUS
+- You asked UCS to replace a UniVision camera that intermittently goes offline after swapping cameras isolated the problem. No vendor response was found.
+- No new direct authored Carney email, Onesta message, or City of Everett message was found.
+- No new punch-list, water-fountain, Smash Room 3 door, fan-switch, warranty-resolution, Carney payment, or repair-completion email was found.
+
+FILES
+Raw connector archive: 2026-11-28_refresh.json
+Readable summary: 2026-11-28_refresh_summary.txt
+Integrity manifest: 2026-11-28_refresh_integrity.json
+Calendar evidence: attachments/2026-11-28/everett_weekly_call_cancellation_2026-11-27.ics
+
+No email was sent, no payment was authorized, no disbursement was confirmed, no insurance document was signed, no policy was bound or changed, no calendar event was changed, and no prior evidence was deleted.

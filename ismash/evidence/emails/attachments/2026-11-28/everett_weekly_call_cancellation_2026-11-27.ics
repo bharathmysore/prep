@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:CANCEL
+BEGIN:VTIMEZONE
+TZID:America/New_York
+X-LIC-LOCATION:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261127T143000
+DTEND;TZID=America/New_York:20261127T153059
+DTSTAMP:20261127T175831Z
+ORGANIZER;CN=Scott Laviano:mailto:slaviano@ismashfranchise.com
+UID:pp402blge2of11r5knvunfoba2_R20260522T183000@google.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;CN=Scott 
+ Laviano;X-NUM-GUESTS=0:mailto:slaviano@ismashfranchise.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;CN=iS
+ mash Marketing Team;X-NUM-GUESTS=0:mailto:marketing@ismashfranchise.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;CN=iS
+ mash Support;X-NUM-GUESTS=0:mailto:support@ismashfranchise.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;CN=divya8
+ 3bkmn@outlook.com;X-NUM-GUESTS=0:mailto:divya83bkmn@outlook.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;CN=bharat
+ hkumarmn@hotmail.com;X-NUM-GUESTS=0:mailto:bharathkumarmn@hotmail.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=DECLINED;CN=ron@ca
+ rneycontracting.com;X-NUM-GUESTS=0:mailto:ron@carneycontracting.com
+X-GOOGLE-CONFERENCE:https://meet.google.com/nqm-nmqw-bik
+RECURRENCE-ID;TZID=America/New_York:20261127T143000
+CREATED:20260302T155652Z
+DESCRIPTION:-::~:~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~
+ :~:~:~:~:~:~:~:~::~:~::-\nJoin with Google Meet: https://meet.google.com/nq
+ m-nmqw-bik\nOr dial: (US) +1 574-318-7787 PIN: 144544367#\nMore phone numbe
+ rs: https://tel.meet/nqm-nmqw-bik?pin=7387599883541&hs=7\n\nLearn more abou
+ t Meet at: https://support.google.com/a/users/answer/9282720\n\nPlease do n
+ ot edit this section.\n-::~:~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:
+ ~:~:~:~:~:~:~:~:~:~:~:~:~:~::~:~::-
+LAST-MODIFIED:20261127T175825Z
+LOCATION:
+SEQUENCE:4
+STATUS:CANCELLED
+SUMMARY:Everett weekly calls
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:This is an event reminder
+TRIGGER:-P0DT0H5M0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

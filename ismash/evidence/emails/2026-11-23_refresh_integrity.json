@@ -1,0 +1,69 @@
+{
+  "archive_sha256": "dc59befc6f6cd8ba112c91f6c01ba8f79de1d47288c2c740df4e4dffa5c4ed92",
+  "summary_sha256": "b8e7f486dddeb3854a7f8b07717ccd95dc68aa870f413352bd662a2b725923c3",
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eGYAAAAA==",
+      "subject": "Reminder: Complete with Docusign: 2026-2027 Docs to Bind",
+      "receivedDateTime": "2026-11-23T14:26:56Z",
+      "body_utf8_bytes": 5596,
+      "body_sha256": "7fed8eec26409e68d86297320e3d0be705e9610a802e94878a98cff242d32a89"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eGRwAAAA==",
+      "subject": "Undeliverable: Re: 2026-2027 Operational Insurance Proposal - Smash District LLC",
+      "receivedDateTime": "2026-11-23T08:44:03Z",
+      "body_utf8_bytes": 8059,
+      "body_sha256": "117381d56199f3f87eada25b52cb1e10027f4d99ef66bee93031d704a37fb1ae"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV2AAAAA==",
+      "subject": "Re: 2026-2027 Operational Insurance Proposal - Smash District LLC",
+      "receivedDateTime": "2026-11-23T08:43:58Z",
+      "body_utf8_bytes": 8440,
+      "body_sha256": "b5fd074dc212d74f6b504e5d1fc540a46e8d0609ddf378edd36b38a9711312a8"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJg3ed0AAAAA==",
+      "subject": "Undeliverable: Re: 2026-2027 Operational Insurance Proposal - Smash District LLC",
+      "receivedDateTime": "2026-11-23T08:41:24Z",
+      "body_utf8_bytes": 8058,
+      "body_sha256": "93eb31120bdaf3bb1fdec4cfa76c985a5bdeab401a5f62567736dbdabb704e38"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJg3ed0QAAAA==",
+      "subject": "Re: 2026-2027 Operational Insurance Proposal - Smash District LLC",
+      "receivedDateTime": "2026-11-23T08:41:20Z",
+      "body_utf8_bytes": 8493,
+      "body_sha256": "099608034ff515aa75e9693574b39610506d16d3b0bb3e0970f823db871e84eb"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJg3edzwAAAA==",
+      "subject": "Undeliverable: Re: 2026-2027 Operational Insurance Proposal - Smash District LLC",
+      "receivedDateTime": "2026-11-23T08:36:35Z",
+      "body_utf8_bytes": 8058,
+      "body_sha256": "aa31c3e30bb4db002ed53fda6fd4cbc0048589026a65a0b145f839eaa71f3259"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV1gAAAA==",
+      "subject": "Re: 2026-2027 Operational Insurance Proposal - Smash District LLC",
+      "receivedDateTime": "2026-11-23T08:36:30Z",
+      "body_utf8_bytes": 8493,
+      "body_sha256": "099608034ff515aa75e9693574b39610506d16d3b0bb3e0970f823db871e84eb"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eGQwAAAA==",
+      "subject": "Fw: Order Confirmation #1604236491 PO #WEB2823074183",
+      "receivedDateTime": "2026-11-23T08:18:05Z",
+      "body_utf8_bytes": 58458,
+      "body_sha256": "894c86c0936b77fb92025ce8ac29893a7b4874cf5ed946d4bdcf267bd947495d"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJg3edygAAAA==",
+      "subject": "Shipped: \"600cc Water Gun for Kids...\"",
+      "receivedDateTime": "2026-11-23T07:25:56Z",
+      "body_utf8_bytes": 13981,
+      "body_sha256": "1546f3623235cd7c7f5f7681ef0375dcee16afbdd75f3c40bbca7808c9d29f05"
+    }
+  ]
+}

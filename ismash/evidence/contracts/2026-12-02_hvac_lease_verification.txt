@@ -1,0 +1,90 @@
+HVAC LEASE VERIFICATION — DECEMBER 2, 2026
+
+Question
+Whether the proposed response to Motion/NW Prime accurately states that the HVAC defect predated public opening, the landlord had to provide working HVAC, and the landlord should provide turnover-condition records.
+
+Conclusion
+The central working-HVAC position is strongly supported by the executed lease, but several statements should be narrowed.
+
+Executed lease
+1. Exhibit D, PDF page 43 / D-1:
+   - Landlord shall provide HVAC at one ton per 300 square feet, including any necessary fresh-air intake, in good working order.
+   - Landlord guarantees the HVAC's good working condition and system performance throughout the Term.
+   - The as-is delivery is expressly subject to Landlord's Work and latent defects.
+
+2. Article 9.1, PDF page 14 / printed page 13:
+   - Tenant generally maintains and repairs systems exclusively serving the Premises, including heating and air conditioning.
+   - Landlord, at its sole cost, is responsible for all latent defects in the Building, Premises and/or mechanical systems over the Term.
+
+3. Article 9.2, PDF pages 14–15 / printed pages 13–14:
+   - Landlord contracts for HVAC preventive maintenance, filter changes, service, repair and replacement.
+   - Tenant generally pays those maintenance, repair and replacement costs.
+   - The lease therefore does not automatically make the landlord responsible for every HVAC repair. Whether this board failure is a pre-existing/latent defect, routine repair or tenant-caused damage requires technical evidence.
+
+4. Rider 1, PDF page 33 / R1-2:
+   - Permitted Use is an iSmash recreation and entertainment facility including smash rooms, axe throwing, snack bar, offices and splatter-paint rooms.
+   - The lease establishes landlord knowledge of the general business, but it does not expressly mention smoke bombs or smoke effects.
+
+5. Exhibit C §§4.17 and 4.20, PDF pages 39–40 / C-3–C-4:
+   - Tenant may not impair or interfere with the HVAC or fire/life-safety systems, injure/overload equipment, or create a hazard or nuisance.
+
+6. Exhibit E §6.11, PDF page 48 / E-5:
+   - If Tenant requires additional air-handling or air-conditioning capacity, Tenant must notify Landlord during the plan-submission period.
+
+7. Article 7.3, PDF page 12 / printed page 11:
+   - Landlord does not warrant uninterrupted utility/service operation, and interruption generally does not create damages or rent abatement.
+   - This does not erase Exhibit D's express good-working-condition and system-performance guarantee, but it is a limitation the landlord may invoke.
+
+Evidence chronology
+- November 4–5, 2026: owner reported HVAC heating failure during closeout.
+- November 6, 2026: Carney reported RTU #2 inoperable due to a faulty PCB and RTU #1 requiring further evaluation because of delayed ignition, gas odor and an 8°F temperature rise.
+- Later November 6: Troy stated that the landlord should deliver a working unit and offered a $3,500 PCB repair.
+- November 11: owner stated that the grand opening was the coming weekend. The defect record therefore predates the public opening.
+- Landlord then arranged JH Kelly service. Later property-management emails state that an attempted repair did not resolve the failure and that an ignition/control-board replacement was required. No November 9 JH Kelly report was located.
+- November 24: owner reported that, while the HVAC/fan was off, smoke alarms were interrupting sessions.
+- November 27: Alex's email itself referred to HVAC failure, repeated fire-alarm activations and business interruptions.
+
+Accuracy corrections
+- Do not say JH Kelly originally diagnosed the faulty PCB unless its service report is obtained. The direct written faulty-PCB diagnosis is Carney's November 6 report. Property management later documented JH Kelly's ignition-board repair process.
+- Requesting a pre-handover condition report and service records is reasonable and relevant to Exhibit D, but the lease does not expressly require a formal turnover report.
+- The lease supports landlord knowledge of the general iSmash permitted use, not specific approval of smoke bombs.
+- The record shows the smoke concern arose while a known HVAC defect remained unresolved, but that timing does not by itself prove what caused the alarms or what caused the board failure.
+- Do not accept responsibility for repair costs until the written technical findings distinguish pre-existing/latent failure, routine repair and any operational effect.
+
+Suggested email language
+
+Hi Katie,
+
+Thank you for confirming tomorrow's evaluation. Before that meeting, I would like to clarify the HVAC history and request that the contractors address the pre-existing equipment condition separately from the later smoke-alarm concern.
+
+Before we opened to the public, Carney documented in writing on November 6 that RTU #2 was inoperable because of a faulty PCB and that RTU #1 required further evaluation. Carney also stated that the landlord should deliver a working unit. Property management then arranged for JH Kelly to inspect and repair the system. Subsequent updates confirmed that an attempted repair did not resolve the problem and that an ignition/control-board replacement was required.
+
+The smoke-alarm and accumulation concern was observed while the HVAC system was already operating with a known unresolved unit failure and loss of fan operation. That sequence does not, by itself, establish causation in either direction. The written findings from JH Kelly and Bay Alarm should therefore distinguish the pre-existing HVAC failure from any separate effect they attribute to our operations.
+
+Exhibit D of the Lease requires the Landlord to provide HVAC at one ton per 300 square feet, including any necessary fresh-air intake, in good working order, and guarantees the HVAC's good working condition and system performance throughout the Lease term. Article 9.1 also assigns latent defects in the Building, Premises and mechanical systems to the Landlord at its sole cost. We recognize that Articles 9.1 and 9.2 separately address tenant maintenance and routine repair costs; that is why the condition, timing and cause of this failure need to be documented before responsibility for any cost is assigned.
+
+Please provide the available delivery-condition, inspection, preventive-maintenance and service records for all HVAC units serving our suite, including:
+
+- Unit identification, capacity and area served;
+- Condition and operating status at delivery and before opening;
+- All pre-opening inspection or test results;
+- Prior reported deficiencies and repair recommendations;
+- Maintenance and repair history;
+- Outside-air/economizer settings and measured fresh-air supply; and
+- Any known operating limitation or restriction.
+
+We disclosed the nature of the iSmash recreation and entertainment business before signing the Lease, and Rider 1 reflects that permitted use. We will cooperate fully with the contractor evaluation and reasonable temporary precautions. However, pending the written technical findings, we cannot agree that our operations caused the HVAC failure or accept responsibility for repair costs associated with a pre-existing or latent condition.
+
+Please have JH Kelly and Bay Alarm provide their written findings and recommendations after the meeting, including the current operating condition of all units, the cause and timing of the failed board, the fresh-air and ventilation performance, and any proposed operating restrictions or modifications.
+
+Thank you,
+Bharath
+
+Sources
+- Executed lease: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Lease-2025-SmashDistrictLLC.pdf
+- HVAC evidence review: /Users/bmysoren/prep/ismash/evidence/emails/2026-11-19_hvac_notice_and_responsibility_review.json
+- Opening evidence: /Users/bmysoren/prep/ismash/evidence/emails/2026-11-16_refresh.json
+- Landlord/JH Kelly repair updates: /Users/bmysoren/prep/ismash/evidence/emails/2026-11-24_refresh.json, 2026-11-28_refresh.json and 2026-11-30_refresh.json
+
+No email was sent and no external action was taken.
+

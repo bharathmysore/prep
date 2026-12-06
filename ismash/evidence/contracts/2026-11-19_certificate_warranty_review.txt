@@ -1,0 +1,41 @@
+REVIEW: SUBSTANTIAL COMPLETION CERTIFICATE AND WARRANTY LETTER
+Reviewed November 19, 2026. Both supplied documents are one page. Source documents were visually inspected and preserved unchanged. This is a comparison against the signed agreement, not a finding that either document is automatically invalid.
+
+SOURCES
+- Substantial Completion Certificate 11.18.2026.pdf, page 1.
+- Warranty Letter 11.18.2026.pdf, page 1.
+- Signed January 19, 2026 design-build agreement: /Users/bmysoren/Desktop/2026/iSmash/Construction/Construction_Estimate_Increased_iSmash_Everett.pdf. Relevant PDF pages: 1-3, 7-9, 14-16, 19 and 22.
+
+CORRECTIONS AND CLARIFICATIONS TO REQUEST
+
+1. Correct Carney's contractual role in BOTH documents.
+Both call Carney a Subcontractor. Article 1 identifies it as Design-Builder; Section 2.4.22 defines a Subcontractor as an entity retained by the Design-Builder. Replace the role throughout, identify the correct contracting entity and Owner Smash District, LLC, add the signer's title and confirmation of authority. Correct the warranty letter's project spelling and duplicate Suite 1. These template defects do not establish that the signature is unauthorized.
+
+2. Revise the Substantial Completion certificate for both parties' signatures and the full contractual standard.
+Section 2.4.23 (PDF page 3) requires a certificate signed by both parties and intended use without unscheduled disruption. The supplied certificate has only Carney's signature block and omits the latter qualification. Request an Owner signature block, identification of the Work or designated portion certified, and the complete contractual standard. Actual signature/issue dates should remain separate from the agreed effective date.
+November 5 is not automatically wrong because the certificate was issued November 18 or because punch-list work remains. Ask for the factual basis and joint confirmation. Bounded email review found Alex reporting City approval/CO November 3, Troy congratulating Owner November 4, Owner reporting no heat November 4, and later requests for the certificate. It did not find affirmative Owner acceptance of November 5 in the reviewed records. This is not a claim that no acceptance exists anywhere.
+
+3. Attach an agreed outstanding-work schedule rather than treating everything as minor with no firm dates.
+The certificate labels remaining work minor, says it does not prevent use, and promises completion within a reasonable time. Request an itemized schedule for the Room 3 door, paint-room levers, fan-switch resolution, HVAC/balancing dispute, fountain defects, push-bar verification and incomplete closeout records. Distinguish unfinished work, defects and disputed scope; do not imply every disputed item is conceded as Carney's responsibility. Include scope, responsible party, exact dates and Carney's estimated completion costs. Sections 9.1.7 and 9.1.12 (pages 14-15) require agreement on unfinished-work extent/time and specify the 150% mechanism.
+Suggested certificate clarification: This certificate confirms Substantial Completion only for the identified scope. It does not certify Final Completion, accept nonconforming Work, approve the final account, or resolve outstanding items identified in the attached schedule. The Agreement remains controlling.
+The agreement distinguishes Final Completion in Section 2.4.10. Sections 9.1.6/9.1.11 say use/payment is not acceptance of nonconforming work. This requested clarification does not independently override the separate final-payment claims waiver in Section 9.4.2.
+
+4. Reconcile the warranty letter's 60-day provision with the agreement.
+The letter permits Owner correction and charging Carney if defects are not corrected within 60 days after written notice. This creates ambiguity about a new mandatory waiting period. Section 3.9.1 (page 8) requires prompt correction of covered defective Work after prompt written notice and reasonable access/opportunity. Section 3.9.3 addresses correction within a reasonable time before final payment, using applicable Owner carry-out procedures. Article 11 contains separate notice/cure procedures. Do not treat the letter as authority to hire another contractor immediately and deduct costs.
+Suggested replacement/addendum: Carney shall promptly investigate and correct defective Work for which it is responsible following written notice, in accordance with Sections 3.9.1 and 3.9.3 and the Agreement's applicable notice and correction procedures. Nothing in this letter imposes a minimum 60-day waiting period, limits existing remedies, or modifies the Agreement. The promise to reimburse permitted correction costs and make good affected adjacent work remains in place.
+The agreement does not set an ordinary 24/48-hour warranty response deadline. Request service commitments as an improvement, not an existing contractual requirement.
+
+5. Clarify warranty/correction dates and preserve existing protections.
+Section 3.8.1 (page 7) starts the one-year warranty at Substantial Completion of the Work or designated portion. If November 5, 2026 is agreed, request an explicit corresponding one-year end date and coverage schedule. Preserve Section 3.9.2: for work first performed after Substantial Completion, the correction year runs from completion of that portion; corrective work does not restart/extend it. Do not automatically assert that replacing the existing wrong-swing door earns a fresh correction year. Preserve Section 3.9.6 (page 9), which says the one-year correction period is not a limitation period for enforcement of other contractual obligations. Preserve applicable manufacturer/special warranties and Section 3.8.2's product-specific terms.
+
+6. Add usable warranty reporting details and deliver the supporting records.
+Request reporting email/phone, designated Carney contact, local service contacts, urgent escalation path and acknowledgment/attendance/repair commitments. These service timeframes are requested practical improvements, not fixed deadlines found in the agreement. Section 3.8.4 requires written warranties/equipment manuals; Section 3.8.3 requires inspection/testing/approval certificates. The generic warranty letter does not replace those deliverables. Keep the fountain symptoms in a prompt written defect notice and give reasonable access to inspect/correct.
+
+PAYMENT LIMIT
+These document defects do not by themselves establish that no payment is due. Sections 9.1.7/9.1.12 provide a substantial-completion payment mechanism less 150% of Carney's estimated cost of agreed unfinished items; final-payment conditions appear separately in Section 9.4.1. Continue the requested account reconciliation without accepting unresolved work or proposed credits. User requested that the email ask Carney for the complete CO/payment details rather than disclose owner-calculated payment discrepancies; that preference remains unchanged.
+
+CONCISE REQUEST TO CARNEY
+Thank you for the Substantial Completion certificate and warranty letter. Please reissue them identifying Carney as the Design-Builder. For the certificate, please confirm the basis and scope of the proposed November 5 date, include both parties' signature blocks and the complete Section 2.4.23 standard, and attach an agreed outstanding-work schedule with firm completion dates and estimated costs. Please clarify that it records Substantial Completion only and does not accept unresolved defects or approve the final account. For the warranty letter, please reconcile the 60-day wording with Sections 3.9.1 and 3.9.3 so it does not create a new waiting period; preserve Sections 3.9.2 and 3.9.6 and applicable manufacturer warranties; and provide the reporting contacts, service process, warranty dates and remaining manuals. Receipt of these documents is acknowledged, with the above corrections and outstanding items still to be resolved under the Agreement.
+
+VERIFICATION
+Read-only independent contract review and bounded completion-date email review corroborated the findings. Original PDFs and previous drafts were not edited. No external message or payment instruction was sent.

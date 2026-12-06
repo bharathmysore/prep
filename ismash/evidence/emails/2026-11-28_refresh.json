@@ -1,0 +1,686 @@
+{
+  "refresh_date_local": "2026-11-28",
+  "timezone": "America/Los_Angeles",
+  "retrieved_at_utc": "2026-11-29T04:40:34Z",
+  "checked_through_local": "2026-11-28 20:40:34 PST",
+  "previous_archive": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh.json",
+  "previous_archive_retrieved_at_utc": "2026-11-26T19:44:24Z",
+  "overlap_start_utc": "2026-11-26T19:30:00Z",
+  "scope": "Read-only Outlook refresh covering Carney, Onesta LLC, iSmash corporate/operations, Alex/NW Prime and Motion Property Group, City of Everett, Quaint Oak/IFS, Ashley Michalson/Leavitt, Insurance Allies/FIRST Insurance Funding, Bay Alarm, project vendors and related operational evidence.",
+  "scan": {
+    "filter": "receivedDateTime ge 2026-11-26T19:30:00Z",
+    "pages": [
+      {
+        "page": 0,
+        "skip": 0,
+        "count": 36,
+        "has_more": true,
+        "next_from_index": 36,
+        "latest": "2026-11-29T04:17:04Z",
+        "oldest": "2026-11-28T18:23:13Z"
+      },
+      {
+        "page": 1,
+        "skip": 36,
+        "count": 30,
+        "has_more": true,
+        "next_from_index": 66,
+        "latest": "2026-11-28T18:21:30Z",
+        "oldest": "2026-11-28T13:54:40Z"
+      },
+      {
+        "page": 2,
+        "skip": 66,
+        "count": 34,
+        "has_more": true,
+        "next_from_index": 100,
+        "latest": "2026-11-28T13:51:36Z",
+        "oldest": "2026-11-28T03:57:01Z"
+      },
+      {
+        "page": 3,
+        "skip": 100,
+        "count": 32,
+        "has_more": true,
+        "next_from_index": 132,
+        "latest": "2026-11-28T03:51:20Z",
+        "oldest": "2026-11-27T20:25:21Z"
+      },
+      {
+        "page": 4,
+        "skip": 132,
+        "count": 30,
+        "has_more": true,
+        "next_from_index": 162,
+        "latest": "2026-11-27T20:23:19Z",
+        "oldest": "2026-11-27T16:27:07Z"
+      },
+      {
+        "page": 5,
+        "skip": 162,
+        "count": 29,
+        "has_more": true,
+        "next_from_index": 191,
+        "latest": "2026-11-27T16:18:09Z",
+        "oldest": "2026-11-27T13:18:22Z"
+      },
+      {
+        "page": 6,
+        "skip": 191,
+        "count": 29,
+        "has_more": true,
+        "next_from_index": 220,
+        "latest": "2026-11-27T13:12:09Z",
+        "oldest": "2026-11-27T04:01:12Z"
+      },
+      {
+        "page": 7,
+        "skip": 220,
+        "count": 32,
+        "has_more": true,
+        "next_from_index": 252,
+        "latest": "2026-11-27T03:50:35Z",
+        "oldest": "2026-11-26T20:11:22Z"
+      },
+      {
+        "page": 8,
+        "skip": 252,
+        "count": 4,
+        "has_more": false,
+        "next_from_index": null,
+        "latest": "2026-11-26T20:11:09Z",
+        "oldest": "2026-11-26T19:42:18Z"
+      }
+    ],
+    "unique_messages_scanned": 256,
+    "messages_after_prior_cutoff": 255,
+    "newest_scanned_utc": "2026-11-29T04:17:04Z",
+    "oldest_scanned_utc": "2026-11-26T19:42:18Z",
+    "pagination_complete": true,
+    "final_boundary_recheck": {
+      "filter": "receivedDateTime ge 2026-11-29T04:35:00Z",
+      "checked_at_utc": "2026-11-29T04:40:34Z",
+      "returned_count": 0,
+      "new_relevant_count": 0,
+      "has_more": false
+    }
+  },
+  "full_relevant_message_count": 13,
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJiXfV-gAAAA==",
+      "subject": "iSmash Everett",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Scott,\n\nWe had brought UniVision from you guys earlier this year. One of the camera\nappears to go offline at random time.\n\nWe switched camera with a different one and it appears to be fine for a couple\nof days now.\n\nWant to check how to get the camera replaced.\n\n  \n\nRegards\n\nBharath\n\n"
+      },
+      "bodyPreview": "Hi Scott,\r\nWe had brought UniVision from you guys earlier this year. One of the camera appears to go offline at random time.\r\nWe switched camera with a different one and it appears to be fine for a couple of days now.\r\nWant to check how to get the camera ",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJiXfV%2FgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "sgodfrey@ucs-corp.com",
+            "name": "sgodfrey@ucs-corp.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-11-29T04:17:04Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJiXfV%2FgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "iSmash Everett"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJh8dFQwAAAA==",
+      "subject": "Accepted: Final compliance/disbursement",
+      "body": {
+        "contentType": "html",
+        "content": "\n\n"
+      },
+      "bodyPreview": "",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8dFQwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-11-28T17:58:43Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8dFQwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Accepted: Final compliance/disbursement"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJh8a01wAAAA==",
+      "subject": "Reminder: Complete with Docusign: 2026-2027 Docs to Bind",
+      "body": {
+        "contentType": "html",
+        "content": "| | ![](https://na2.docusign.net/Member/Image.aspx?i=logo&l=dd774b84-f96d-484e-8d13-8bae208890fb)  \n---  \n| ![](https://docucdn-a.akamaihd.net/olive/images/2.98.0/email/iconSign.png)|\n\n# Insurance Allies Service sent you a document to review and sign.  \n  \n---  \n| [Review Documents\n](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fna2.docusign.net%2FSigning%2FEmailStart.aspx%3Fa%3D4fc5d855-b393-8154-8232-dad18b18464f%26etti%3D33%26acct%3D4dff11be-8d84-488e-bd90-a2ad4cd8e0ff%26er%3D00feea4e-b9fd-8879-8248-344a17123e04%26ensd%3DOlmiHSbJ0eI9ZkG%25252fXULDapMoUSgOznxOVQP4qPtV4bNTG4IDc%25252fa8rMsFEfcIvkvLS1mDdEIfT3%25252f55JgHQSG2SXEnGNQUwSmpLD%25252fZ0VLO%25252fVOyGeIbP1ZD1A1Eouys2amWCe47j0yAylqgBjalbe79Q82Q2V7Obwi%25252bGaEWQ8C%25252fqyDbjkAg9gRXZfQ4LDRzogmt&data=05%7C02%7C%7C3ed2a89fe9874a42d12908df4d5b1270%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314725665606494%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=QWJN6Vh2kE1kU4u6QXxCw2pCmKptwRy1Ogdab%2FkEKFE%3D&reserved=0)  \n---  \n  \n|\n\n## Insurance Allies Service\n\nService@insuranceallies.com  \n---  \nBharath Mysore,  \n  \nComplete with Docusign: 2026-2027 ACORD 125 (Operational).pdf, 2026-2027 ACORD\n126 (Operational).pdf, 2026-2027 ACORD 131 (Operational).pdf, 2026-2027 ACORD\n140 (Operational).pdf, Excess Diligence Forms.pdf, Prop Diligence Forms.pdf,\nKinsale NKL.pdf  \n  \nThank You, Insurance Allies Service  \n  \n  \n| Powered by | ![Docusign](https://docucdn-a.akamaihd.net/olive/images/2.98.0/email/emailLogo.png)  \n---|---  \n  \n## Do Not Share This Email\n\n  \nThis email contains a secure link to Docusign. Please do not share this email,\nlink, or access code with others.  \n\n## Alternate Signing Method\n\n  \nVisit Docusign.com, click 'Access Documents', and enter the security code:  \n4FC5D855B39381548232DAD18B18464F2 Copyright © 2026 Docusign, Inc. All rights\nreserved. 221 Main Street, Suite 1550 San Francisco, CA 94105This message was\nsent to you by Insurance Allies Service who is using the Docusign Electronic\nSignature Service. If you would rather not receive email from this sender you\nmay contact the sender with your request.[Contact\nUs](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsupport.docusign.com%2Fs%2FcontactSupport%3Flanguage%3Den_US&data=05%7C02%7C%7C3ed2a89fe9874a42d12908df4d5b1270%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314725665624797%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=J%2FmvwobTL1pVWP3d8EDtpWrgdMDZck6pSRAy77t6PFU%3D&reserved=0)\n[Terms of\nUse](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.docusign.com%2Flegal%2Fterms-\nand-\nconditions&data=05%7C02%7C%7C3ed2a89fe9874a42d12908df4d5b1270%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314725665635214%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=bkEUtlD4UHNgHb%2Bw5Z%2BLXy4TsrzwOQVMdCSUdR6Iu1E%3D&reserved=0)\n[Privacy](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.docusign.com%2Fprivacy&data=05%7C02%7C%7C3ed2a89fe9874a42d12908df4d5b1270%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314725665645330%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=PLS8YUtj9qcvZPOVRdM4CjiTK1fZU8IXfQvRWh2aihU%3D&reserved=0)\n[Support](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsupport.docusign.com%2F&data=05%7C02%7C%7C3ed2a89fe9874a42d12908df4d5b1270%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314725665655227%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2FMkB0uhNs7v8qUObn52PnI2Lm0Mx7ZWX1bSXZbeX8%2BQ%3D&reserved=0)\n[Report\nEmail](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fprotect.docusign.net%2Freport-\nabuse%3Fe%3DAUtomjpFak9GlbPL0zFFi114hlIP52JXPEW7k-IzcgW9uMOojTYvtLD3tgpo3z4gmz0elgt3xyvGk5r9xRD4YeErvFc97uvA15jAoqhW9SZLC0XGRNcYqcjz9J9vy10E5J4P0arbS5ap2y7cErj1y2-1LSi8w9gZ9gw-\nmNkdZbln_0NBSg03oDUN70M1w2LuqgR287JPxuywjUN-JUZXoZ-afNpkSVt-\nIzTYmP5svfwVYfg5oIev1-bBWeo-HbW-\npE3AdUZN4yh0FH_P7PYW359SsmdmyX1lkbD0RoqG96vBQ7q7U49xjQymow6icom2scq1PMg26k1Q4J3FWFPxk6ruhyZqjjbB4V3U_CcmT-\nTlqRzbTBVFYvRN4uIYWW9R-kc8xW8Jmc84CnbPTNqGrlUM98_L-m72t_Wz_k1rWB-4XuK-\nnmbZv9kLjhM47v5nxwK97TWmsDF2Su8MFxX8smgeUf75KxplhBfoNIMkHqqn%26lang%3Den&data=05%7C02%7C%7C3ed2a89fe9874a42d12908df4d5b1270%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314725665665051%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jH1JCDR5689gQlKansEkwaY%2BUbaFJiyX2Lzf1GgIjgI%3D&reserved=0)[Download\nthe Docusign\nApp](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.docusign.com%2Ffeatures-\nand-\nbenefits%2Fmobile%3Futm_campaign%3DGBL_XX_DBU_UPS_2211_SignNotificationEmailFooter%26utm_medium%3Dproduct%26utm_source%3Dpostsend&data=05%7C02%7C%7C3ed2a89fe9874a42d12908df4d5b1270%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314725665675633%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Dwnc2FhH56au1EeZF3GwLhQFeh9S2TW%2BQI5DihwdM7Q%3D&reserved=0)  \n![](https://2jxqrkdd.r.us-\neast-2.awstrack.me/I0/010f01a222897bad-3a0fa245-4ee9-45d2-8be2-05632d3ec75b-000000/15itYbDGjphbmL16tpNd5w7IiVs=258)\n\n"
+      },
+      "bodyPreview": "Insurance Allies Service sent you a document to review and sign.\r\nReview Documents\r\nInsurance Allies Service\r\nService@insuranceallies.com\r\nBharath Mysore,\r\n\r\nComplete with Docusign: 2026-2027 ACORD 125 (Operational).pdf, 2026-2027 ACORD 126 (Operational).",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a01wAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "dse_na2@docusign.net",
+          "name": "Insurance Allies Service via Docusign"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-28T14:22:46Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a01wAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Reminder: Complete with Docusign: 2026-2027 Docs to Bind"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJh8a0zwAAAA==",
+      "subject": "RE: Final compliance/disbursement",
+      "body": {
+        "contentType": "html",
+        "content": "Sounds good. I just sent a Teams invite.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7F0B.AB46BAD0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C97dd74f5394346341abe08df4d4cb8fe%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314664049287649%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ZFclhYaW99ag1rpfEFQYIMNG%2BPwyuk%2BBK2Et3pjx7LA%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C97dd74f5394346341abe08df4d4cb8fe%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314664049306284%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=LA%2FJNyelY0kzpERZu6th%2B3YKin%2FnqrPjTMzQXMD153o%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD7F0B.AB46BAD0)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Thursday, November 26, 2026 3:11 PM  \n**To:** Steven Willard <swillard@quaintoak.com>  \n**Cc:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Subject:** Re: Final compliance/disbursement\n\n\n\nHi Steven,\n\nWe have the final invoice from Carney but some of their work are still\npending/incomplete for months now. These are correction/fixes which has been\npending for months now. They also have billed some things incorrectly.\n\nThey are supposed to provide warranty on the work they have completed, so far\nthey havent defined any process on how to get it done.\n\nWe can talk on Monday at 1PM EST ?\n\n\n\nRegards\n\nBharath\n\n\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Wednesday, November 25, 2026 10:32 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** RE: Final compliance/disbursement\n\n\n\nBharath,\n\n\n\nI thought we had the final invoice from Carney and were just waiting for your\nokay to pay. If that is not the case it probably warrants a discussion with\nyou, Ro & I. I am off on Friday but free on Monday any time after 10:30 EST.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7F0B.AB46BAD0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C97dd74f5394346341abe08df4d4cb8fe%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314664049332936%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=9pg%2BJxaiIWrQ4ulWQfzOJRnJ4jhWWiEhudYD5YIzrXw%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C97dd74f5394346341abe08df4d4cb8fe%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314664049350425%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=NnYltZK%2F5GeySnREXAQhkgdJdig7n7KwsR1%2BWtvkFrQ%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD7F0B.AB46BAD0)\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, November 25, 2026 11:47 AM  \n**To:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Cc:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** Re: Final compliance/disbursement\n\n\n\nHi Steven,\n\nThe pending final compliance is related to insurance. Is there anything else\nneeded ? We verified with the state and our current worker comp insurance is\ngood enough for the current quarter.\n\n\n\nIs there anything else pending for compliance ?\n\n\n\nRelated to disbursement, i am fine partial payment but Carney has not provided\nme with a number ? Is there anyway the amount to be transfered to the checking\naccount and it can pay it to Carney ?\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Wednesday, November 25, 2026 6:51 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** Final compliance/disbursement\n\n\n\nBharath,\n\n\n\nPlease let us know when you approve the final disbursement due to Carney. The\nremaining loan funds need to be released prior to December 10, and are subject\nto receipt of the final compliance items. I know Ro is on top of this, so I am\njust following up as ‘belt & suspenders.’\n\n\n\nI hope you and your family have a wonderful Thanksgiving.\n\n\n\nBest Regards,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7F0B.AB46BAD0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C97dd74f5394346341abe08df4d4cb8fe%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314664049360960%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=n8e%2F9cfr7gIlJuF%2BR%2BpOLWghGxHftbXxZLtftP8MhP4%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C97dd74f5394346341abe08df4d4cb8fe%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314664049371352%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=r58l2cik%2Feombs44ZkwT4bJTB0639bJbluFDK9OLOAo%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD7F0B.AB46BAD0)\n\n\n\n"
+      },
+      "bodyPreview": "Sounds good. I just sent a Teams invite.\r\n\r\nSteven Willard\r\nCommercial Relationship Manager/SBA Team Leader\r\nDelaware Valley Office (Corporate Office)\r\n501 Knowles Avenue\r\nSouthampton, PA 18966\r\nO: 215.364.4059\r\nM: 518.339.9345\r\nF:  215.364.4650\r\nswillard",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0zwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-28T12:40:05Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0zwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Final compliance/disbursement"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJh8cG7gAAAA==",
+      "subject": "Re: Final compliance/disbursement",
+      "body": {
+        "contentType": "html",
+        "content": "  \n\n________________________________________________________________________________\n\nMicrosoft Teams meeting\n\nJoin:\n[https://teams.microsoft.com/meet/2648960999785665?p=l9qPjqvhzH0oX6igK4](https://na01.safelinks.protection.outlook.com/ap/t-59584e83/?url=https%3A%2F%2Fteams.microsoft.com%2Fmeet%2F2648960999785665%3Fp%3Dl9qPjqvhzH0oX6igK4&data=05%7C02%7C%7C69b19091eb714a325e6d08df4d4caa76%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314663812873199%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=kkSn5NP0WekAHDbe%2BuVddz%2BrhiM7eMLrHN%2Fjr2sWlQo%3D&reserved=0\n\"Meeting join\")\n\nMeeting ID: 264 896 099 978 566 5\n\nPasscode: [one-time authentication code withheld]\n\n* * *\n\n[Need help?](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Den-US&data=05%7C02%7C%7C69b19091eb714a325e6d08df4d4caa76%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314663812907019%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=wBvwQzHxQzIlpY6uKT0bnk8EOdaeGIS6WP9%2F3cRwS2w%3D&reserved=0) | [System reference](https://na01.safelinks.protection.outlook.com/ap/t-59584e83/?url=https%3A%2F%2Fteams.microsoft.com%2Fl%2Fmeetup-join%2F19%253ameeting_MmU0MjlkODAtMjk5Yi00YWRmLWE0NGUtODFkNDMwOTMwZDQx%2540thread.v2%2F0%3Fcontext%3D%257b%2522Tid%2522%253a%25223ac677a3-16fb-4080-bcba-26d5d8ce8d71%2522%252c%2522Oid%2522%253a%2522450d4878-efa4-49dd-b553-0241c61e892d%2522%257d&data=05%7C02%7C%7C69b19091eb714a325e6d08df4d4caa76%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314663812921527%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YN%2B0UpX8Hk2UO1rja9PNlcl0ypT6nB7DN%2Bli5QluV2E%3D&reserved=0)\n\nDial in by phone\n\n[+1 929-335-6927,,545186710#](tel:+19293356927,,545186710#) United States, New\nYork City\n\n[Find a local\nnumber](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F899099a4-15c6-4fc8-9092-1b2b952726b3%3Fid%3D545186710&data=05%7C02%7C%7C69b19091eb714a325e6d08df4d4caa76%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314663812933147%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=JSAA9XVO5x7hj86Ol%2FpW0SRQhvuqg54IJDUpI1K9g30%3D&reserved=0)\n\nPhone conference ID: 545 186 710#\n\nFor organizers: [Meeting options](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fteams.microsoft.com%2FmeetingOptions%2F%3ForganizerId%3D450d4878-efa4-49dd-b553-0241c61e892d%26tenantId%3D3ac677a3-16fb-4080-bcba-26d5d8ce8d71%26threadId%3D19_meeting_MmU0MjlkODAtMjk5Yi00YWRmLWE0NGUtODFkNDMwOTMwZDQx%40thread.v2%26messageId%3D0%26language%3Den-US&data=05%7C02%7C%7C69b19091eb714a325e6d08df4d4caa76%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314663812943772%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=5CS4RRv3rK3KyWygFNmyzRrzAvvSzt%2FrQpPFEg5frew%3D&reserved=0) | [Reset dial-in PIN](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7C%7C69b19091eb714a325e6d08df4d4caa76%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314663812954623%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=p6z%2B1oLfgZhh%2BKRHqA1ShZbCsDD6vRmeTc%2BAGeLK8Nk%3D&reserved=0)\n\n________________________________________________________________________________\n\n"
+      },
+      "bodyPreview": "________________________________________________________________________________\r\nMicrosoft Teams meeting\r\nJoin: https://teams.microsoft.com/meet/2648960999785665?p=l9qPjqvhzH0oX6igK4\r\nMeeting ID: 264 896 099 978 566 5\r\nPasscode: [one-time authentication code withheld]\r\n_____________",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8cG7gAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-11-28T12:39:41Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8cG7gAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Final compliance/disbursement"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJh8a0wgAAAA==",
+      "subject": "3rd Attempt on behalf of  Quaint Oak Bank: Real Estate Tax Payment Evidence Required for your Loan file ",
+      "body": {
+        "contentType": "html",
+        "content": "![](https://www.quaintoak.com/wp-content/uploads/2023/01/quaint-oak-bank-\nlogo.svg)\n\n### RE: 3rd Attempt on behalf of Quaint Oak Bank - Real Estate Tax Payment\nEvidence Required for Your Loan File\n\n**Loan Reference: Smash District LLC Loan number ending in: 89102**\n\nHello,\n\nWe are following up on our previous two email attempts on behalf of Quaint Oak\nBank, as we still require evidence of Real Estate Tax Payment for your loan\nfile for the loan collateral located at the address(s) noted below.\n**Providing this evidence is a requirement of your Loan Agreement and failure\nto do so can result in your loan being in technical default with this\nagreement.**\n\n**Please send payment evidence for all years and locations listed below as\nwell as latest year to date.**\n\n**+++REAL ESTATE TAX PAYMENT EVIDENCE DUE:**\n\n🔷Real Estate Taxes For SMASH DISTRICT LLC Payment Evidence (Tax Year 2026 ) -\nLOCATION: 411 233rd Pl SE, Bothell, WA 98021-5800. Snohamish County. -\nPARCEL/TAX ID: 005193-001-006-06 -  \n  \n\nPlease reply to this email within 7 days or [upload via secure sharefile\nlink](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Finnovativefinancingsolutionsmichaelryan.sharefile.com%2Fr-r6a72b329e1bf4f0eb448ca9fc73ae53c&data=05%7C02%7C%7C31ef982c618e41cc5f3a08df4d264a3a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314498975684751%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ZTHFg5NJ4R6kIkD83zG0TpJYyYbNQTaS%2Bn%2BUkv0iBpA%3D&reserved=0).\n\n  \n\n**Please note: there may be other items regarding your loan file that we need\nto collect or have come due since previous communications. Notification will\nbe sent in a separate email.**\n\nIf there is anyone else that should be included as a recipient for future\ncommunications please let us know.\n\nThank you in advance. We sincerely appreciate your cooperation and your\nbusiness.\n\nBest Regards,\n\nYour Servicing Department\n\n**Innovative Financing Solutions (IFS)**  \nPhone: (610) 228-4654  \nEmail: servicing@innovfs.net  \n**Pennsylvania Office**  \n3150 Township Line Road  \nDrexel Hill, PA 19026  \n**Florida Office**  \n17261 Cherrywood Court, Unit 8804  \nBonita Springs, FL 34135  \n![IFS Logo](https://innovativefinancingsolutions.net/wp-\ncontent/uploads/2023/01/logo-hd.png)![IFS\nLogo](https://innovativefinancingsolutions.net/wp-\ncontent/uploads/2023/01/titan-100.png)![IFS\nLogo](https://innovativefinancingsolutions.net/wp-content/uploads/2020/03/nl-\nphilly.png)![IFS Logo](https://innovativefinancingsolutions.net/wp-\ncontent/uploads/2020/03/NJBankers-endorsed.jpg)  \nWebsite: [Innovative Financing\nSolutions](https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.innovativefinancingsolutions.net%2F&data=05%7C02%7C%7C31ef982c618e41cc5f3a08df4d264a3a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639314498975702158%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2m%2FR51Lhyd9%2B%2B2%2BwET1T2sEYYqGJYjabU2HK8OVqciA%3D&reserved=0)\n\n  \n\nThis message and any attachments may contain confidential or privileged\ninformation and are only for the use of the intended recipient of this\nmessage. If you are not the intended recipient, please notify the sender by\nreturn email, and delete or destroy this and all copies of this message and\nall attachments. Any unauthorized disclosure, use, distribution, or\nreproduction of this message or any attachments is prohibited and may be\nunlawful. Any perceived U.S. Federal tax advice contained herein is not\nintended or written to be used, and cannot be used by any recipient of this\nemail, for the purpose of avoiding any penalties that may be imposed by the\nInternal Revenue Code, all as in accordance with Treasury Department Circular\n230.\n\n"
+      },
+      "bodyPreview": "RE: 3rd Attempt on behalf of Quaint Oak Bank - Real Estate Tax Payment Evidence Required for Your Loan File\r\n\r\nLoan Reference: Smash District LLC Loan number ending in: 89102\r\n\r\nHello,\r\n\r\nWe are following up on our previous two email attempts on behalf of",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0wgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "servicing@innovfs.net",
+          "name": "Servicing IFS"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "divya83bkmn@outlook.com",
+            "name": "divya83bkmn@outlook.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-28T08:04:57Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0wgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "3rd Attempt on behalf of  Quaint Oak Bank: Real Estate Tax Payment Evidence Required for your Loan file "
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJh8a0nwAAAA==",
+      "subject": "RE: URGENT: Suite 1 HVAC and Fire Alarm Safety",
+      "body": {
+        "contentType": "html",
+        "content": "The HVAC technician will be onsite at 11AM.\n\n\n\nCan you please confirm that someone will be in suite 1 to let them in?\n\n\n\nAlso please provide a contact phone number we can send the HVAC tech as well.\n\n\n\nThank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** katie@motionpg.com <katie@motionpg.com>  \n**Sent:** Friday, November 27, 2026 9:38 AM  \n**To:** 'ALEX JO' <ALEX@nwprime.com>; bharathkumarmn@hotmail.com  \n**Subject:** RE: URGENT: Suite 1 HVAC and Fire Alarm Safety\n\n\n\nGood morning,\n\n\n\nI wanted to provide you with an update this morning regarding the HVAC repairs\nand fire alarm concerns.\n\n\n\nJH Kelly’s HVAC office is closed today due to the Thanksgiving holiday;\nhowever, I was able to connect with their after-hours technician this morning.\nThey are working to get a technician onsite today to determine whether\nadjustments can safely be made to the fan controls on the unit awaiting repair\nto assist with air circulation and ventilation within your suite. The other\ntwo HVAC units servicing Suite 1 are currently fully operational.\n\n\n\nWith the HVAC office closed today, the technician was unable to confirm the\ndelivery status of the ignitor control board that was ordered on Wednesday.\nThey do not have the replacement part in stock, so the permanent repair cannot\nbe completed today.\n\n\n\nI will follow up with JH Kelly first thing Monday morning to confirm parts\navailability, coordinate installation, and obtain an anticipated repair\ncompletion date.\n\n\n\nFor the Fire Alarm System and Monitoring, I spoke with Bay Alarm this morning,\nand they confirmed that the fire alarm system is fully online and being\nmonitored at this time. They explained that taking the monitoring system\noffline would prevent the fire department from being dispatched but would not\nprevent the audible alarms from activating within your suite.\n\n\n\nFor safety purposes, the fire alarm system and all required monitoring\nservices should remain active, and no fire protection equipment should be\ndisabled.\n\n\n\nIn the interim and if possible, we suggest temporarily discontinuing\nactivities that generate airborne powder, smoke, or dust and have been\ntriggering the smoke alarms until adequate ventilation can be confirmed.\n\n\n\n_Please provide me with a contact phone number_ that we can give to JH Kelly\nfor when the technician arrives onsite, so they can confirm which area of the\nsuite is affected at this time. We will provide a further update once we\nreceive confirmation from JH Kelly regarding today's service visit and any\ntemporary adjustments that can be made.\n\n\n\nThank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** ALEX JO <[ALEX@nwprime.com](mailto:ALEX@nwprime.com)>  \n**Sent:** Friday, November 27, 2026 7:09 AM  \n**To:** [katie@motionpg.com](mailto:katie@motionpg.com)  \n**Cc:** [bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)  \n**Subject:** URGENT: Suite 1 HVAC and Fire Alarm Safety\n\n\n\nHi Katie,\n\nGiven the tenant’s latest report regarding the HVAC failure, repeated fire\nalarm activations, and business interruptions, please treat this matter as a\ntop priority.\n\nPlease coordinate with JH Kelly and Bay Alarm immediately and confirm the\nfollowing:\n\n  1. The earliest possible HVAC repair date and parts availability.\n  2. Whether safe temporary ventilation can be provided.\n  3. Whether the fire alarm system and required monitoring services are fully operational.\n  4. Any immediate safety measures necessary for the tenant’s continued operations.\n\nPlease ensure that no required fire protection equipment is disabled.\n\nGiven the Thanksgiving holiday, I would appreciate an update this morning,\nincluding a clear action plan and expected resolution date.\n\nThank you.\n\nBest regards,\n\nAlex Jo  \nPresident  \nNW Prime Properties, Inc.\n\n"
+      },
+      "bodyPreview": "The HVAC technician will be onsite at 11AM.\r\n\r\nCan you please confirm that someone will be in suite 1 to let them in?\r\n\r\nAlso please provide a contact phone number we can send the HVAC tech as well.\r\n\r\nThank you.\r\n\r\nKatie Kalamakis\r\nMotion Property Group",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0nwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "katie@motionpg.com",
+          "name": "katie@motionpg.com"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "ALEX@nwprime.com",
+            "name": "'ALEX JO'"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-27T18:17:52Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0nwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: URGENT: Suite 1 HVAC and Fire Alarm Safety"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJh8cG_QAAAA==",
+      "subject": "Canceled event: Everett weekly calls @ Fri Nov 27, 2026 2:30pm - 3:30pm (EST) (bharathkumarmn@hotmail.com)",
+      "body": {
+        "contentType": "html",
+        "content": "Everett weekly calls  | This event has been canceled.  \n---  \n  \n\n\n| | [| Join with Google Meet  \n---](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmeet.google.com%2Fnqm-nmqw-bik%3Fhs%3D224&data=05%7C02%7C%7Ce2cc8ba01fe64d1eb7e208df4cb00ca0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639313991324250875%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=3hvuJ2CNkY%2FJfHudzwh1N%2BLaFUNycGNiwDPDymfcpDE%3D&reserved=0)  \n|\n\n## Meeting link  \n  \n---  \n  \n[meet.google.com/nqm-nmqw-\nbik](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmeet.google.com%2Fnqm-\nnmqw-\nbik%3Fhs%3D224&data=05%7C02%7C%7Ce2cc8ba01fe64d1eb7e208df4cb00ca0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639313991324282599%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jANTtPUUJfJ35LJF%2FxZv9nE1Vgp%2BuEkgfwE3ciXY618%3D&reserved=0)  \n  \n|\n\n## Join by phone  \n  \n---  \n(US) [+1 574-318-7787](tel:+1-574-318-7787%3B144544367%23)  \nPIN: 144544367  \n  \n[More phone\nnumbers](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Ftel.meet%2Fnqm-\nnmqw-\nbik%3Fpin%3D7387599883541%26hs%3D0&data=05%7C02%7C%7Ce2cc8ba01fe64d1eb7e208df4cb00ca0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639313991324293314%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Yc%2Bo4vUfNphJ2vFodunF7P3xeDt5YgDGghi%2B%2F84UqK0%3D&reserved=0)  \n  \n  \n| | \n\n## When  \n  \n---  \nFriday Nov 27, 2026 ⋅ 2:30pm – 3:30pm (Eastern Time - New York)  \n  \n|\n\n## Guests  \n  \n---  \n  \n[Scott Laviano](mailto:slaviano@ismashfranchise.com) \\- organizer\n\n[iSmash Marketing Team](mailto:marketing@ismashfranchise.com)\n\n[iSmash Support](mailto:support@ismashfranchise.com)\n\n[divya83bkmn@outlook.com](mailto:divya83bkmn@outlook.com)\n\n[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)\n\n[ron@carneycontracting.com](mailto:ron@carneycontracting.com)  \n  \nSent by [Google\nCalendar](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcalendar.google.com%2Fcalendar%2F&data=05%7C02%7C%7Ce2cc8ba01fe64d1eb7e208df4cb00ca0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639313991324303661%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=sqnMryuyb5q9peHDp84bX7PnHD%2FQmvemsfhP77ji6k4%3D&reserved=0)You\nare receiving this email because you are an attendee on the event.Forwarding\nthis invitation could allow any recipient to send a response to the organizer,\nbe added to the guest list, invite others regardless of their own invitation\nstatus, or modify your RSVP. [Learn\nmore](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsupport.google.com%2Fcalendar%2Fanswer%2F37135%23forwarding&data=05%7C02%7C%7Ce2cc8ba01fe64d1eb7e208df4cb00ca0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639313991324317078%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=q0Y8q5xb%2Fhan%2Frub2z%2Bp92YYu%2FSImVbwlY0YFRmQ0yo%3D&reserved=0)  \n---\n\n"
+      },
+      "bodyPreview": "Everett weekly calls\r\n\r\nThis event has been canceled.\r\n\r\nJoin with Google Meet\r\nMeeting link\r\nmeet.google.com/nqm-nmqw-bik\r\nJoin by phone\r\n(US) +1 574-318-7787\r\nPIN: 144544367\r\n\r\nMore phone numbers\r\nWhen\r\nFriday Nov 27, 2026 ⋅ 2:30pm – 3:30pm (Eastern Tim",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8cG%2BQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "slaviano@ismashfranchise.com",
+          "name": "Scott Laviano"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "marketing@ismashfranchise.com",
+            "name": "iSmash Marketing Team"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "support@ismashfranchise.com",
+            "name": "iSmash Support"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "divya83bkmn@outlook.com",
+            "name": "divya83bkmn@outlook.com"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "ron@carneycontracting.com",
+            "name": "ron@carneycontracting.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-11-27T17:58:52Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": true,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8cG%2BQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Canceled event: Everett weekly calls @ Fri Nov 27, 2026 2:30pm - 3:30pm (EST) (bharathkumarmn@hotmail.com)"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJh8a0lwAAAA==",
+      "subject": "RE: URGENT: Suite 1 HVAC and Fire Alarm Safety",
+      "body": {
+        "contentType": "html",
+        "content": "Good morning,\n\n\n\nI wanted to provide you with an update this morning regarding the HVAC repairs\nand fire alarm concerns.\n\n\n\nJH Kelly’s HVAC office is closed today due to the Thanksgiving holiday;\nhowever, I was able to connect with their after-hours technician this morning.\nThey are working to get a technician onsite today to determine whether\nadjustments can safely be made to the fan controls on the unit awaiting repair\nto assist with air circulation and ventilation within your suite. The other\ntwo HVAC units servicing Suite 1 are currently fully operational.\n\n\n\nWith the HVAC office closed today, the technician was unable to confirm the\ndelivery status of the ignitor control board that was ordered on Wednesday.\nThey do not have the replacement part in stock, so the permanent repair cannot\nbe completed today.\n\n\n\nI will follow up with JH Kelly first thing Monday morning to confirm parts\navailability, coordinate installation, and obtain an anticipated repair\ncompletion date.\n\n\n\nFor the Fire Alarm System and Monitoring, I spoke with Bay Alarm this morning,\nand they confirmed that the fire alarm system is fully online and being\nmonitored at this time. They explained that taking the monitoring system\noffline would prevent the fire department from being dispatched but would not\nprevent the audible alarms from activating within your suite.\n\n\n\nFor safety purposes, the fire alarm system and all required monitoring\nservices should remain active, and no fire protection equipment should be\ndisabled.\n\n\n\nIn the interim and if possible, we suggest temporarily discontinuing\nactivities that generate airborne powder, smoke, or dust and have been\ntriggering the smoke alarms until adequate ventilation can be confirmed.\n\n\n\n_Please provide me with a contact phone number_ that we can give to JH Kelly\nfor when the technician arrives onsite, so they can confirm which area of the\nsuite is affected at this time. We will provide a further update once we\nreceive confirmation from JH Kelly regarding today's service visit and any\ntemporary adjustments that can be made.\n\n\n\nThank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** ALEX JO <ALEX@nwprime.com>  \n**Sent:** Friday, November 27, 2026 7:09 AM  \n**To:** katie@motionpg.com  \n**Cc:** bharathkumarmn@hotmail.com  \n**Subject:** URGENT: Suite 1 HVAC and Fire Alarm Safety\n\n\n\nHi Katie,\n\nGiven the tenant’s latest report regarding the HVAC failure, repeated fire\nalarm activations, and business interruptions, please treat this matter as a\ntop priority.\n\nPlease coordinate with JH Kelly and Bay Alarm immediately and confirm the\nfollowing:\n\n  1. The earliest possible HVAC repair date and parts availability.\n  2. Whether safe temporary ventilation can be provided.\n  3. Whether the fire alarm system and required monitoring services are fully operational.\n  4. Any immediate safety measures necessary for the tenant’s continued operations.\n\nPlease ensure that no required fire protection equipment is disabled.\n\nGiven the Thanksgiving holiday, I would appreciate an update this morning,\nincluding a clear action plan and expected resolution date.\n\nThank you.\n\nBest regards,\n\nAlex Jo  \nPresident  \nNW Prime Properties, Inc.\n\n"
+      },
+      "bodyPreview": "Good morning,\r\n\r\nI wanted to provide you with an update this morning regarding the HVAC repairs and fire alarm concerns.\r\n\r\nJH Kelly’s HVAC office is closed today due to the Thanksgiving holiday; however, I was able to connect with their after-hours techn",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0lwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "katie@motionpg.com",
+          "name": "katie@motionpg.com"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "ALEX@nwprime.com",
+            "name": "'ALEX JO'"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-27T17:38:12Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0lwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: URGENT: Suite 1 HVAC and Fire Alarm Safety"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJh8a0iwAAAA==",
+      "subject": "Re: URGENT: Suite 1 HVAC and Fire Alarm Safety",
+      "body": {
+        "contentType": "html",
+        "content": "I will call at 8am when HVAC opens to get an update on the repair schedule. I\nknow the part was ordered Wednesday.  We will see about getting a technician\nout today to assist with anything further until the part is available to\ninstall.\n\n  \n\nWe will be in touch shortly. Thank you.  \n\n  \n\nKatie Kalamakis\n\n  \n\n> On Nov 27, 2026, at 7:09 AM, ALEX JO <alex@nwprime.com> wrote:  \n>  \n>\n\n> ﻿\n>\n> Hi Katie,\n>\n> Given the tenant’s latest report regarding the HVAC failure, repeated fire\n> alarm activations, and business interruptions, please treat this matter as a\n> top priority.\n>\n> Please coordinate with JH Kelly and Bay Alarm immediately and confirm the\n> following:\n>\n>   1. The earliest possible HVAC repair date and parts availability.\n>   2. Whether safe temporary ventilation can be provided.\n>   3. Whether the fire alarm system and required monitoring services are\n> fully operational.\n>   4. Any immediate safety measures necessary for the tenant’s continued\n> operations.\n>\n\n>\n> Please ensure that no required fire protection equipment is disabled.\n>\n> Given the Thanksgiving holiday, I would appreciate an update this morning,\n> including a clear action plan and expected resolution date.\n>\n> Thank you.\n>\n> Best regards,\n>\n> Alex Jo  \n> President  \n> NW Prime Properties, Inc.\n\n"
+      },
+      "bodyPreview": "I will call at 8am when HVAC opens to get an update on the repair schedule. I know the part was ordered Wednesday.  We will see about getting a technician out today to assist with anything further until the part is available to install.\r\n\r\nWe will be in t",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0iwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "katie@motionpg.com",
+          "name": "Katie Kalamakis"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "alex@nwprime.com",
+            "name": "ALEX JO"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-27T15:25:18Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0iwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: URGENT: Suite 1 HVAC and Fire Alarm Safety"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJh8a0iQAAAA==",
+      "subject": "URGENT: Suite 1 HVAC and Fire Alarm Safety",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Katie,\n\nGiven the tenant’s latest report regarding the HVAC failure, repeated fire\nalarm activations, and business interruptions, please treat this matter as a\ntop priority.\n\nPlease coordinate with JH Kelly and Bay Alarm immediately and confirm the\nfollowing:\n\n  1. The earliest possible HVAC repair date and parts availability.\n  2. Whether safe temporary ventilation can be provided.\n  3. Whether the fire alarm system and required monitoring services are fully operational.\n  4. Any immediate safety measures necessary for the tenant’s continued operations.\n\nPlease ensure that no required fire protection equipment is disabled.\n\nGiven the Thanksgiving holiday, I would appreciate an update this morning,\nincluding a clear action plan and expected resolution date.\n\nThank you.\n\nBest regards,\n\nAlex Jo  \nPresident  \nNW Prime Properties, Inc.\n\n"
+      },
+      "bodyPreview": "Hi Katie,\r\n\r\nGiven the tenant’s latest report regarding the HVAC failure, repeated fire alarm activations, and business interruptions, please treat this matter as a top priority.\r\n\r\nPlease coordinate with JH Kelly and Bay Alarm immediately and confirm the",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0iQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "ALEX@nwprime.com",
+          "name": "ALEX JO"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "katie@motionpg.com",
+            "name": "katie@motionpg.com"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-27T15:09:10Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0iQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "URGENT: Suite 1 HVAC and Fire Alarm Safety"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJh8a0RAAAAA==",
+      "subject": "Automatic reply: Final compliance/disbursement",
+      "body": {
+        "contentType": "html",
+        "content": "I will be out PTO on 11/27,, back in the office on 11/30. If you need any\nassistance in the meantime please contact the main office at (215) 364-4059.\n\n"
+      },
+      "bodyPreview": "I will be out PTO on 11/27,, back in the office on 11/30. If you need any assistance in the meantime please contact the main office at (215) 364-4059.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0RAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-26T20:11:22Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8a0RAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Automatic reply: Final compliance/disbursement"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJh8dFQgAAAA==",
+      "subject": "Re: Final compliance/disbursement",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Steven,\n\nWe have the final invoice from Carney but some of their work are still\npending/incomplete for months now. These are correction/fixes which has been\npending for months now. They also have billed some things incorrectly.\n\nThey are supposed to provide warranty on the work they have completed, so far\nthey havent defined any process on how to get it done.\n\nWe can talk on Monday at 1PM EST ?\n\n  \n\nRegards\n\nBharath\n\n  \n\n* * *\n\n**From:** Steven Willard <swillard@quaintoak.com>  \n**Sent:** Wednesday, November 25, 2026 10:32 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Cc:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Subject:** RE: Final compliance/disbursement\n\n\n\nBharath,\n\n\n\nI thought we had the final invoice from Carney and were just waiting for your\nokay to pay. If that is not the case it probably warrants a discussion with\nyou, Ro & I. I am off on Friday but free on Monday any time after 10:30 EST.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7CE1.606795B0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C1a0285fd3bac4d93175508df4b2271aa%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312283441773962%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jyNRTkW4xTAwzYWyBOZkw0gwgyHF0viNKvp2Y27rS14%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C1a0285fd3bac4d93175508df4b2271aa%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312283441801693%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2FlWH9GOdPwT66En2wu5ftTneHWWJAydw%2F9hnAlAfXHA%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD7CE1.606795B0)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Wednesday, November 25, 2026 11:47 AM  \n**To:** Steven Willard <swillard@quaintoak.com>  \n**Cc:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Subject:** Re: Final compliance/disbursement\n\n\n\nHi Steven,\n\nThe pending final compliance is related to insurance. Is there anything else\nneeded ? We verified with the state and our current worker comp insurance is\ngood enough for the current quarter.\n\n\n\nIs there anything else pending for compliance ?\n\n\n\nRelated to disbursement, i am fine partial payment but Carney has not provided\nme with a number ? Is there anyway the amount to be transfered to the checking\naccount and it can pay it to Carney ?\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Wednesday, November 25, 2026 6:51 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** Final compliance/disbursement\n\n\n\nBharath,\n\n\n\nPlease let us know when you approve the final disbursement due to Carney. The\nremaining loan funds need to be released prior to December 10, and are subject\nto receipt of the final compliance items. I know Ro is on top of this, so I am\njust following up as ‘belt & suspenders.’\n\n\n\nI hope you and your family have a wonderful Thanksgiving.\n\n\n\nBest Regards,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7CE1.606795B0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C1a0285fd3bac4d93175508df4b2271aa%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312283441818852%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=HsFazn%2BjXJRuPyIiGtCfZ3VL81a08uqByT%2Bf%2BG04sgE%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C1a0285fd3bac4d93175508df4b2271aa%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312283441830350%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=fyq5F3n1aHc3rwIefkoZfYahIG%2FtuOkV2sf1EdTQtRs%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD7CE1.606795B0)\n\n\n\n"
+      },
+      "bodyPreview": "Hi Steven,\r\nWe have the final invoice from Carney but some of their work are still pending/incomplete for months now. These are correction/fixes which has been pending for months now. They also have billed some things incorrectly.\r\nThey are supposed to pr",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8dFQgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-11-26T20:11:09Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJh8dFQgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Final compliance/disbursement"
+    }
+  ],
+  "substantive_findings": {
+    "quaint_oak_carney_disbursement": {
+      "owner_clarification": "On November 26 at 12:11 PM PST, the owner told Steven and Rose that Carney's final invoice exists but corrections/fixes remain incomplete for months, some billing is incorrect, and Carney has not defined its warranty process. The owner proposed Monday at 1:00 PM Eastern.",
+      "bank_follow_up": "Steven sent a Teams invitation and said, 'Sounds good.' The owner accepted the invitation on November 28.",
+      "meeting_time_interpretation": "The email thread supports Monday, November 30 at 1:00 PM EST / 10:00 AM PST. The invitation email body contains joining details but does not independently expose the scheduled date/time.",
+      "payment_status": "No amount-specific payment approval, full-payment authorization, bank disbursement confirmation or Carney receipt was found."
+    },
+    "hvac_and_fire_alarm": {
+      "landlord_escalation": "Alex directed Motion to treat the HVAC failure, repeated fire-alarm activations and business interruption as a top priority and requested a repair date, temporary ventilation, confirmation of active monitoring and immediate safety measures.",
+      "motion_update": "Katie reported that an ignitor control board had been ordered Wednesday but was not in stock, so permanent repair could not be completed Friday. She stated the other two HVAC units were fully operational and planned to obtain part availability, installation timing and a completion date Monday.",
+      "temporary_service": "Katie scheduled a JH Kelly technician for 11:00 AM Friday to assess safe fan-control adjustments and ventilation.",
+      "fire_monitoring": "Katie reported that Bay Alarm told her the fire-alarm system was fully online and monitored. This is Motion's report of a Bay Alarm conversation, not a direct Bay Alarm email in this refresh.",
+      "interim_safety": "Motion suggested temporarily stopping activities that generate airborne powder, smoke or dust until adequate ventilation is confirmed and said no required fire-protection equipment should be disabled.",
+      "unresolved": "No later email confirms technician attendance, temporary adjustments, delivery or installation of the ignitor control board, permanent HVAC repair, or a final repair ETA."
+    },
+    "weekly_ismash_carney_call": {
+      "event": "The Friday, November 27 Everett weekly call was canceled by organizer Scott Laviano.",
+      "attachment_evidence": "The downloaded iCalendar cancellation has METHOD:CANCEL and STATUS:CANCELLED. Its attendee metadata lists Ron Tobiasz at ron@carneycontracting.com with PARTSTAT=DECLINED.",
+      "limitation": "The calendar metadata does not state why Ron declined or why Scott canceled, and no replacement meeting was found."
+    },
+    "insurance": {
+      "docusign_reminder": "Insurance Allies sent a DocuSign reminder to review and sign ACORD 125, 126, 131 and 140, excess/property diligence forms and Kinsale NKL.",
+      "status": "No completed signature, binder, policy, premium-payment confirmation or effective-coverage confirmation was found. The reminder alone does not establish binding."
+    },
+    "ifs_real_estate_tax_request": {
+      "status": "IFS sent a third request for 2026 real-estate-tax payment evidence for the Bothell collateral property and requested a response within seven days.",
+      "risk_statement": "IFS states that providing the evidence is required by the loan agreement and warns that failure can result in technical default.",
+      "response_status": "No owner reply or upload confirmation was found in the checked mailbox window."
+    },
+    "camera_replacement": {
+      "status": "On November 28 at 8:17 PM PST, the owner asked UCS about replacing a UniVision camera that intermittently goes offline after a camera swap isolated the problem.",
+      "response_status": "No vendor response was found at the final boundary."
+    }
+  },
+  "party_activity": {
+    "carney_contracting": "No new direct authored Carney email. Ron appears only as an attendee on the canceled weekly call; the iCalendar payload records his response as declined.",
+    "onesta_llc": "No new message.",
+    "ismash_corporate_operations": "Scott Laviano canceled the November 27 Everett weekly call. No replacement meeting or other substantive operations response was found.",
+    "city_of_everett": "No new direct message.",
+    "alex_nw_prime_motion": "Alex escalated HVAC/fire-alarm safety; Motion reported the ordered ignitor control board, scheduled a same-day technician and reported Bay Alarm monitoring active. Completion remains unconfirmed.",
+    "quaint_oak_ifs": "A Monday disbursement discussion was arranged and accepted; IFS separately sent a third real-estate-tax evidence request.",
+    "ashley_leavitt": "No new message.",
+    "insurance_allies": "DocuSign reminder sent; no completed signing or bound coverage found.",
+    "bay_alarm": "No new direct Bay Alarm email. Motion reported that Bay Alarm said monitoring was active.",
+    "ucs_camera": "Owner sent a camera-replacement request; no reply found."
+  },
+  "attachment_count": 1,
+  "attachments": [
+    {
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJh8cG_QAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJh8cG_QAAAAESABAALwzRXlQpJkmZjlnFWyNQYA==",
+      "remote_name": "invite.ics",
+      "remote_content_type": "application/ics",
+      "remote_size_bytes": 2796,
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-28/everett_weekly_call_cancellation_2026-11-27.ics",
+      "local_size_bytes": 2508,
+      "local_sha256": "fb7acb1d17cc29defe8571c7c9c85c46a9d542917133725cc6d5df9050f50f9a",
+      "local_type": "vCalendar calendar file",
+      "interpretation": "Calendar cancellation evidence; METHOD:CANCEL, STATUS:CANCELLED, and Ron Tobiasz attendee PARTSTAT=DECLINED."
+    }
+  ],
+  "safeguards": {
+    "mailbox_mutated": false,
+    "email_sent": false,
+    "payment_authorized": false,
+    "disbursement_confirmed": false,
+    "insurance_signed_bound_or_changed": false,
+    "calendar_mutated": false,
+    "prior_records_deleted": false
+  }
+}

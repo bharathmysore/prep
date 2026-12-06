@@ -1,0 +1,69 @@
+EMAIL REFRESH — DECEMBER 2, 2026
+Checked through: 8:37:35 AM PST (2026-12-02T16:37:35Z)
+Prior verified boundary: November 30, 2026 at 3:18:49 PM PST
+Discovery: 276 unique messages across 9 pages for received>=2026-12-01, plus overlap and a final boundary recheck.
+Selected as iSmash evidence: 28 messages.
+Mailbox actions: read-only. No email was sent, drafted, modified, moved, categorized, marked, or deleted.
+
+1. CARNEY FINAL ACCOUNT / HVAC — URGENT
+- December 1 at 11:09 AM: Bharath proposed a $16,650 reconciliation and asked for a counterproposal, complete change-order/payment ledger, revised invoice, closeout/warranty documents, and partial-payment/no-final-payment treatment.
+- 11:15 AM: Troy scheduled an HVAC balancing technician for December 2, 1:00–3:00 PM and said he would address the remaining open items.
+- After Bharath asked to defer balancing while the landlord serviced the equipment, Troy disputed responsibility and said Carney could not wait for payment.
+- 1:56 PM: Troy stated that the requested HVAC work was outside Carney's scope, said Carney owed nothing further regarding HVAC, and threatened to lien the property for unpaid contract values. His message is a threat, not evidence that a lien has been recorded.
+- No later email confirms that the December 2 balancing visit occurred.
+- No revised invoice, complete CO/payment ledger, counterproposal, closeout package, warranty/manual package, subcontractor final-release package, or itemized response to the other requested open items was found.
+
+2. HVAC / FIRE-SAFETY COORDINATION
+- JH Kelly first said it was waiting for the GP-4 repair part, then confirmed at 12:31 PM on December 1 that the part had arrived and that it was ready Thursday for both services.
+- Bay Alarm, JH Kelly, property management, and iSmash confirmed an onsite meeting at iSmash Suite 1 for Thursday, December 3 at 11:00 AM PST.
+- The meeting is for evaluation/coordination. No completed repair report, post-repair test, balancing report, fresh-air finding, written fire-safety finding, or approved smoke-effect protocol was found.
+- The property manager reiterated that smoke bombs should not be used pending the evaluation; ordinary fan operation and the separate heating repair were not stated to be stopped.
+
+3. SBA / TAX EVIDENCE
+- IFS wrote on December 2 at 5:41 AM PST: it received the escrow statement and updated its records.
+- This is affirmative acceptance of the submitted document for the record update, but it does not expressly waive every possible tax-compliance or technical-default issue.
+- The submitted mortgage/escrow evidence is preserved as 06152026_CCMORT.pdf.
+
+4. RENT / NNN / UTILITIES
+- ManageBuilding confirmed a December 1 bank payment of $12,307.08 and reported a $499 remaining balance.
+- The receipt reflects base rent $8,698.90, NNN $3,605.18, and an EFT fee of $3.00; the remaining $499 is the disputed/queried utility charge.
+- Katie said utilities had been billed at an estimated $100 per month before opening and are now billed at an estimated $499 per month during full operation, with NNN/utilities reconciled after year end.
+- Bharath asked for the detailed NNN and utility breakdown. No later breakdown was found.
+
+5. QUAINT OAK BANK ALERTS
+- Three alerts at 7:47 PM PST on November 30/received December 1 refer to one transaction: a $3,773.84 debit/loan-payment entry on account ending 1461, transaction date November 30.
+- Treat these as three alerts for the same transaction, not three separate debits.
+
+6. INSURANCE — ASHLEY MICHALSON RESPONSE
+- Ashley confirmed proposed limits of $500,000 tenant improvements/building, $50,000 BPP/stock, and $100,000 business income/extra expense.
+- Business income is a stated $100,000 limit, not actual-loss-sustained. Ashley relayed that there is no waiting period, but whether Extra Expense is inside or additional to the $100,000 limit remains unanswered.
+- Flood and flood-related business-income loss are excluded; a separate flood quote can be requested.
+- Signs are limited to $25,000, with an increase to $32,000 available.
+- Plate glass and equipment breakdown were not confirmed in the base proposal; Ashley said they can be added.
+- Ashley corrected the earlier summary: Sexual Misconduct is excluded unless a sublimit is added. Assault and Battery is also excluded unless a sublimit is added.
+- Workers' Compensation/Employers Liability is not included and needs a separate quote.
+- Ashley said additional-insured, primary/noncontributory, waiver-of-subrogation, and lender-protection requirements can be addressed, but no operative endorsements were supplied.
+- The $2 million excess is described as follow-form, while detailed defense, non-drop-down, and exclusion terms remain unconfirmed.
+- The quoted $13,890.29 includes taxes and fees, is subject to a 25% minimum-earned premium and annual audit, and financing terms remain to be supplied.
+- The three saved PDFs are specimen policies, not a binder or issued policy.
+
+7. FRANCHISE TERRITORY
+- Steven Shortino again asked for an update and said the territory issue needs to be resolved soon.
+- No new settlement proposal, release, or territorial amendment was found.
+
+8. OTHER EXPLICIT NON-FINDINGS
+- No new authored email from Alex Jo, Onesta LLC, the City of Everett, or UCS shipment.
+- No lender authorization to release Carney funds and no bank disbursement confirmation.
+- No insurer binder, issued policy, effective-date confirmation, binding instruction, premium-finance agreement, or revised premium.
+- No new settlement terms from iSmash corporate.
+
+EVIDENCE PATHS
+- Full message archive:
+  /Users/bmysoren/prep/ismash/evidence/emails/2026-12-02_refresh.json
+- Email attachments:
+  /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-02/
+- Insurance specimen policies:
+  /Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/
+- Integrity manifest:
+  /Users/bmysoren/prep/ismash/evidence/emails/2026-12-02_refresh_integrity.json
+

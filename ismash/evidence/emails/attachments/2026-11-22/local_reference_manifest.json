@@ -1,0 +1,21 @@
+[
+  {
+    "source_path": "/Users/bmysoren/Desktop/2026/iSmash/Insurance/L and I certificate.pdf",
+    "reference_copy_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-22/local_reference_copies/L and I certificate.pdf",
+    "size_bytes": 97333,
+    "sha256": "edb38bd87dc11c39b5b819ec5aef873071f3475ef62da1b8a9e5c0d17318e6a4",
+    "provenance": "User local file, not downloaded email attachment; identity with new Outlook attachment unverified"
+  },
+  {
+    "source_path": "/Users/bmysoren/Desktop/2026/iSmash/Finances/Invoice #23496.pdf",
+    "reference_copy_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-22/local_reference_copies/Invoice #23496.pdf",
+    "size_bytes": 163175,
+    "sha256": "25022d281dc4857d4f872ee8200f7a37dd72b6a9334902b97fc5bae1df52922c",
+    "provenance": "User local file, not downloaded email attachment; identity with new Outlook attachment unverified"
+  },
+  {
+    "existing_reference_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-17/iSMASH_Everett_Closeout_Revised_Final.pdf",
+    "sha256": "daaf7a4c8119309c9d37bd48e57091ff0ad11dfe3dda09966922bd35ad55bd25",
+    "provenance": "Prior preserved local closeout; identity with new Outlook attachment unverified"
+  }
+]

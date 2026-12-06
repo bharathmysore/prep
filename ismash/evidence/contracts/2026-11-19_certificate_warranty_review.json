@@ -1,0 +1,21 @@
+{
+  "review_date": "2026-11-19",
+  "review_path": "/Users/bmysoren/prep/ismash/evidence/contracts/2026-11-19_certificate_warranty_review.txt",
+  "sources": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/contracts/Substantial Completion Certificate 11.18.2026.pdf",
+      "sha256": "088a73bbef375c6ce0d00522221c390fa9cf43017ee749330723576f736ec168",
+      "page_count": 1,
+      "visually_reviewed": true
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/contracts/Warranty Letter 11.18.2026.pdf",
+      "sha256": "0281fa9faa09e3c7feafa0729a6e3c4a43ec913d956d9146bb3002ca76acebf2",
+      "page_count": 1,
+      "visually_reviewed": true
+    }
+  ],
+  "originals_unchanged": true,
+  "email_sent": false,
+  "draft_v3_unchanged": true
+}

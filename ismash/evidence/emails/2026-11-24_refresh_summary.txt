@@ -1,0 +1,42 @@
+EMAIL REFRESH — November 24, 2026, checked through approximately 11:40 PM PST
+Previous comprehensive cutoff: November 23, 2026, 7:26 AM PST.
+Scanned 328 unique mailbox messages with overlap from November 23 and rechecked the latest November 24 boundary. Saved 18 new relevant full connector messages, one project-operations record, five contextual records, and 16 non-inline attachments. Prior evidence was preserved.
+
+IMMEDIATE OPERATIONAL ISSUE — HVAC / SMOKE ALARMS
+- November 24, 9:22 AM PST: Katie/Motion reported that Friday's HVAC repair did not resolve the problem. Another part requires repair; she was waiting for an ETA and said she would report back that day.
+- November 24, 4:11 PM PST: Bharath escalated that, with HVAC off, powder use was triggering smoke alarms and multiple customer sessions since Sunday had to stop. Alex was copied.
+- No later Katie or Alex reply, repair ETA, or completion confirmation was found.
+- The thread preserves Carney's November 6 diagnosis: RTU #1 had delayed ignition, gas odor and low temperature differential; RTU #2 was inoperable due to a faulty control board.
+
+FIRE MONITORING
+- Katie forwarded Bay Alarm invoices and credits. Bay Alarm says monitoring is temporarily disconnected from October 14, 2026 through January 14, 2027.
+- Katie says $484.64 is due for service from August 28 through October 14 and asks that the fire vendor be paid directly.
+- She also asks whether monitoring should now be reinstated because the store is open.
+- Four invoice/credit PDFs were downloaded and hashed.
+
+QUAINT OAK / FINAL CARNEY DRAW
+- Rose says the closeout package contains what the bank needs to clear lien-waiver requirements.
+- Rose asks when she may process the $52,184.44 final payment to Carney. No later owner authorization was found; the November 18 instruction not to release payment remains the last explicit payment direction located.
+- Rose says the Washington L&I certificate must be updated for employee count and how premiums will be paid, referring to Chapter 3, page 11 of the attached guide.
+- Rose will review receipts, prepare an equipment list, and send it for signature by DocuSign.
+- No Carney payment or disbursement confirmation was found.
+
+ASHLEY MICHALSON / LEAVITT INSURANCE
+- Ashley sent a detailed underwriting recap and an attached supplemental application. She is targeting options early next week, with Wednesday as the outside target subject to carrier turnaround.
+- Premium financing was discussed as approximately 25% down with the balance potentially spread over up to 10 monthly payments.
+- Owner supplied the workers' compensation certificate and spouse contact information.
+- Still open: confirm whether any employees other than Divya have first-aid training, review/correct the recap, and review the supplemental application.
+- Facts that merit confirmation before submission include approximately $100,000 first-year revenue versus the earlier $355,000 estimate, the “not sprinklered” description, room capacity/age statements, flood/earthquake treatment, and exact in-force coverage dates.
+- The fallback email to Brett at Insurance Allies and AxeThrowingInsurance also bounced; no successful revised request or acceptance was found.
+
+OTHER PARTY STATUS
+No new direct response was found from Carney, Onesta LLC, iSmash corporate, the City of Everett, or Alex/NW Prime. Alex was copied on the HVAC escalation and fire-monitoring invoice. A project-operations email records coordination for four Gaylords with PC Recycle and Repair.
+
+FILES
+Raw connector export: 2026-11-24_refresh.json
+Attachment manifest: attachments/2026-11-24/download_manifest.json
+Downloaded attachments: 16 files under attachments/2026-11-24/
+Integrity manifest: 2026-11-24_refresh_integrity.json
+
+No email was sent, no payment was authorized, no insurance was bound or changed, and no mailbox item or prior evidence was deleted.
+

@@ -1,0 +1,36 @@
+iSmash Outlook refresh — reconciled handoff
+Checked through December 5, 2026, 11:01:28 PM PST
+
+Coverage
+- Authoritative prior boundary: December 3, 2026, 4:19:32 PM PST.
+- Broad scan: 235 unique/provider messages across 8 pages; 234 strictly after the boundary.
+- Selected project/business messages: 14.
+- Final recheck found no message after 10:20:36 PM PST and no newer relevant message.
+- This handoff reconciles and preserves the 10:55 PM and 10:57 PM intermediate snapshots.
+
+Key developments
+1. Quaint Oak set December 10 as the target to finish insurance and Carney-payment matters. The bank requires actual binders, not the proposal. No binder, issued policy, COI, lender acceptance or Carney disbursement approval appeared.
+2. Bharath selected Leavitt's terrorism-excluded option. Leavitt says binding follows payment selection/payment and signed paperwork. Third-party financing totals $15,140.87; direct bill is approximately $15,584.38, about $443.51 more.
+3. Bay Alarm requested its Emergency Notification List. The blank one-page form was downloaded, visually inspected and SHA-256 hashed. No completed form or confirmed monitoring-account transfer was found.
+4. The full owner/Quaint Oak ACH exchange is preserved. Bharath confirmed that the Wells Fargo micro-ACHs were for setting up transfers; Laura acknowledged. A separate $0.93 debit alert was received. Nothing in this ACH thread authorizes the Carney payment.
+5. The December 4 Read.ai email is a limited automated summary/link, not a full transcript. Visible action items concern party-room signage and updated additional-guest wording.
+6. ROLLER documented two mistaken $91.23 refunds that could not be reversed, leaving a $95.57 booking balance, and gave payment-link/in-person recovery instructions.
+
+No-change findings
+- No new Carney/Troy/Ron/Jeff/Michael response or closeout resolution.
+- No Carney final-payment authorization, unconditional lien release, JH Kelly/Bay Alarm technical report, landlord/Motion response, Onesta update, iSmash-corporate update or City update.
+- No project-relevant email arrived on December 5 local time.
+- No mailbox state was changed.
+
+Attachments
+- Saved: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-05/2026-12-04_Bay_Alarm_Emergency_Notification_List.pdf
+  SHA-256: a4ca21f0413fc8b2d7019bd18a0cae081b752796b27ab72ea135682c46cf0546
+- The forwarded Leavitt proposal was verified byte-identical to the December 3 preserved copy:
+  /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Leavitt_Smash_District_LLC_Proposal.pdf
+  SHA-256: cb0c246d738503124d35317c27956e69e0233fef28dae1f88513508934aad995
+
+Authoritative evidence
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2301_refresh.json
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2301_refresh_summary.txt
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2301_refresh_integrity.json
+

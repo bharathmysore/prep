@@ -1,0 +1,39 @@
+INSURANCE COST REDUCTION OPTIONS — November 23, 2026
+User question: “How to reduce the insurance cost ?”
+
+Baseline from the preserved five-document review:
+Cash total $15,303.20. Financed total $15,917.74, including $614.54 finance charge.
+GL total $5,104.01 plus excess $4,803.50 = $9,907.51.
+Property total $5,395.69.
+Base carrier premiums total $12,876; agency service fees $750, wholesale fees $800, insurance-company fees $550; taxes/stamping total $327.20.
+Property base premium components: BPP $350; TI $1,470; business income $728; signs $800; plate glass $1,250; equipment breakdown $182. These sum to $4,780 before property fees/taxes.
+
+Recommended order:
+1. Request comparable quotes for the whole package and the GL/excess combination from brokers experienced with rage rooms, axe throwing and amusement operations. Ask iSmash about a franchise insurance program or other eligible markets. Ask Lilly to identify carriers approached and whether alternative package/admitted options are available. No particular insurer's eligibility, price or savings is established. Require all actual operations, lease/lender endorsements, coverage corrections, occurrence/aggregate limits and exclusions to be comparable.
+2. Request reduction or waiver of the $750 agency service fees ($300 GL/$250 property/$200 excess), and an explanation of the other $1,350 wholesale/carrier fees. Negotiability and actual reductions are unconfirmed; taxes are not discretionary broker fees. If already bound, fully earned fees may not be refundable.
+3. Obtain replacement estimates for all covered signs and applicable plate/exterior glass. Quoted signs limit $32,000 costs $800 base premium; glass limit $50,000 costs $1,250. These $2,050 combined premiums are worth reviewing. If supported full replacement values are lower, have broker re-rate. Include installation and associated replacement costs as required by the policy. Do not arbitrarily reduce limits or drop glass required by the lease. No dollar savings can be guaranteed; minimum premiums may apply.
+4. Ask for deductible alternatives: GL $2,500 and $5,000 versus current $1,500; property $2,500 and $5,000 versus current $1,000. Lease12.1 permits a GL deductible up to $5,000 without special landlord consent; that specific clause does not establish a property deductible cap or waive lender requirements. Ask broker/bank to confirm property options. Higher deductibles shift costs to owner and can reduce premium; actual discount must be quoted. GL deductible applies to damages and expenses, so compare defense-related exposure too. Keep sufficient cash to meet deductible.
+5. Pay cash only if working capital can support it; this avoids the quoted $614.54 financing charge if chosen before entering that finance agreement. Ask about less costly direct-billing/installment options. If already financed, obtain actual payoff/refund calculation; do not assume the entire original charge will be refunded.
+6. Verify the full twelve-month sales projection and activity breakdown. Quote uses $350,000 rage/splatter plus $5,000 gift sales. Include all actual operations, including axe throwing if offered. Correct overestimates with a defensible forecast, not an artificial low number or only the remainder of calendar2026. Audit/minimum-deposit premiums may prevent downward savings or produce extra charges if sales rise.
+7. Give underwriter accurate evidence of safety controls, participant supervision/training/protective equipment, outside-object screening, alarms/sprinklers and completed inspections where applicable. Ask whether credits apply. No existing control or discount is assumed.
+
+Coverage floors:
+Lease requires $1M occurrence/$2M aggregate GL and $2M excess, plus property at full replacement value, glass and specified interruption protection, statutory WC and $1M/$1M/$1M employers liability. Do not remove these to obtain a cheaper noncompliant quote. BPP $41,652 is the bank minimum, not permission to underinsure actual replacement value. Current non-admitted insurer and other coverage/endorsement gaps must be resolved in competing quotes. Added corrections could offset cost savings.
+
+If already bound:
+Obtain net savings after minimum-earned premium, fully earned fees, finance payoff and replacement start date. Do not cancel existing insurance before replacement binding. This review does not establish whether policies have already been bound.
+
+Suggested request to Lilly (draft only, not sent):
+“Please re-market and reprice the package while retaining the coverage required by our lease and Quaint Oak. Please provide alternatives for the GL/excess package, reduce or explain the agency and other fees, and quote $2,500 and $5,000 deductible options with the annual savings shown separately. Please also validate the $32,000 signs and $50,000 glass limits against full replacement estimates, confirm the revenue assumptions and all operating activities, and identify any available safety credits or lower-cost payment options. Please show all exclusions, coverage differences, endorsements and total annual costs for each option.”
+
+Sources:
+- Preserved Insurance Proposal.PDF, PDF5 (premium and fees), PDF4 (coverage/deductibles).
+- Preserved Property Quote SPG.PDF, PDF5 (line premiums/limits).
+- Preserved Finance Agreement.PDF, PDF1–2 (finance, payment, cancellation and refund terms).
+- Executed lease PDF18–19, §§12.1–12.8.
+- Detailed comparison: 2026-11-22_operational_review/insurance_lease_lender_review.txt.
+- NAIC Small Business guidance: https://content.naic.org/consumer/small-business.htm — package eligibility, underwriting exposure estimates, documented safety practices and property-value assessment.
+- FDIC Money Smart for Small Business, Insurance participant guide: https://www.fdic.gov/consumer-resource-center/mssb-m11-pg.pdf — higher deductible can lower premium and increases owner's out-of-pocket cost (search extract retrieved; direct PDF fetch403).
+
+No competing quotes obtained; no percentage premium reduction estimated or guaranteed. No email, policy change, cancellation, signing or payment performed. Prior evidence preserved.
+

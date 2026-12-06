@@ -1,0 +1,43 @@
+December 5, 2026, 10:57 PM PST — iSmash email refresh
+
+Scope and boundary
+- Read-only, fully paginated Outlook scan after the verified December 3, 2026 4:19:32 PM PST checkpoint.
+- Scanned 235 unique messages across eight pages and checked through December 5, 2026 10:57:26 PM PST.
+- Selected 12 project-relevant messages; saved one new material PDF and recorded one exact-duplicate proposal without copying it again.
+- No mailbox state was changed and no prior evidence was deleted.
+
+Material developments
+1. Quaint Oak deadline and binder requirement
+   - Steven Willard said insurance and Carney payment matters must be wrapped up by December 10.
+   - Quaint Oak said the proposal is not enough; it requires actual binders showing coverage is in place.
+   - Bharath told the bank actual binding was expected by Friday EOD or Monday. Steven's latest reply was that he would review and respond. No lender acceptance or disbursement approval was found.
+
+2. Leavitt insurance decision path
+   - Bharath selected the terrorism-excluded option and asked for a binder and lower-cost financing.
+   - Third-party financing: $3,688.17 down; 10 x $1,145.27; $838.20 finance charge; 16.875% APR; $15,140.87 total.
+   - Direct bill: approximately $5,528.41 initially; 9 x approximately $1,117.33; approximately $15,584.38 total.
+   - Ashley says third-party financing is about $443.51 less overall.
+   - A binder can be requested only after payment choice/payment and signed paperwork. No binder, COI, issued policy, completed payment or signed paperwork was found.
+
+3. Bay Alarm contact update
+   - Bay Alarm asked Bharath to complete and return its emergency-notification list.
+   - The blank one-page form was saved at /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-05/2026-12-04_Bay_Alarm_Emergency_Notification_List.pdf.
+   - No completed form or confirmed monitoring-account/contact transfer was found.
+
+4. December 4 weekly-call report
+   - Read.ai says the meeting covered party-room readiness, pricing/offerings, a safety-related product change, advertising performance and unresolved payment discrepancies.
+   - Visible actions include Jacquie Shortino arranging party-room signage and Scott Laviano providing updated additional-guest wording.
+   - The email contains a report link; this refresh did not download a full Read.ai transcript.
+
+5. Other account activity
+   - Quaint Oak reported a separate $0.93 debit.
+   - An ACH thread confirms only an account-to-account transfer setup; it does not authorize Carney payment.
+
+Still not found
+- No new Carney response or resolution of closeout/punch-list/warranty/release/final-payment issues.
+- No Carney final-payment authorization/disbursement or unconditional final lien release.
+- No direct JH Kelly/Bay Alarm technical report, photos, proposal, code approval or remediation schedule.
+- No new Onesta, landlord/Motion, City, PUD or PC Recycle update.
+- No insurance binder/COI/issued policy, completed Leavitt signature/payment, lender acceptance or lender disbursement approval.
+- No completed Bay Alarm emergency-contact form/transfer.
+

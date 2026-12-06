@@ -1,0 +1,55 @@
+CARNEY FINAL-ACCOUNT FOLLOW-UP — REVIEW AND UNSENT DRAFT
+Prepared November 30, 2026 (America/Los_Angeles)
+
+Recommendation
+
+Do not send the owner's figures as fixed contractual deductions unless Carney expressly agreed to them or they are supported by completion estimates/quotes. The six proposed figures total $16,650. The written evidence supports the unresolved issues but does not presently establish $5,000 for door/graffiti, $6,000 for HVAC, $4,000 for the fan switch, or $200 for paint-room hardware. The strongest exact-price item is the $450 push-bar line in signed CO-iSmash-0017. The potential CO payment difference is $998.64 but remains unreconciled. Carney proposed a $300 fan-switch credit, which the owner did not accept.
+
+The agreement's Sections 9.1.7 and 9.1.12 describe payment at Substantial Completion less 150% of Carney's estimated cost of agreed unfinished items. Section 3.8.4 separately requires written warranties and equipment manuals. Missing warranty information should remain an unresolved closeout obligation; it should not be converted into an unsupported estimate of future warranty expense.
+
+Copy-ready recommended draft
+
+Subject: Final Invoice Reconciliation and Remaining Closeout Items
+
+Hi Troy,
+
+Following up on our discussion last week, I want to resolve the remaining work and reconcile the final account by Friday, December 4.
+
+The following matters remain open:
+
+1. Smash Room 3 door and any graffiti/touch-up work made necessary by correcting the door.
+
+2. Completion of the original tenant-improvement HVAC testing, adjustment and balancing. Please identify separately any repair to an existing rooftop unit that Carney contends is outside its scope.
+
+3. A complete reconciliation of the signed change orders against all payments received, including the allocation of each payment and any unapplied or excess amount that should be credited.
+
+4. Resolution of the fan-switch location. I have not accepted the proposed $300 credit as full resolution.
+
+5. Push-bar hardware. Please identify the exact opening covered by the $450 line in signed CO-iSmash-0017 and confirm whether the hardware was installed. If it was not installed and Carney will not complete it, please credit the $450 line together with the corresponding overhead/profit and applicable tax adjustment.
+
+6. Paint-room hardware. Please identify the exact doors involved and confirm the required correction and completion date.
+
+For each agreed unfinished item within Carney's scope, please provide a firm completion date and Carney's itemized estimated cost to complete it so that any applicable unfinished-work holdback can be calculated under Sections 9.1.7 and 9.1.12. If Carney will not complete an in-scope item, please identify the specific local vendor proposed to complete it and provide the vendor's written scope, price, quote-expiration date and earliest completion date.
+
+The warranty and closeout package also remains incomplete. Please provide:
+
+- the email address and telephone number for submitting a warranty request;
+- the designated Carney and local service contacts;
+- the acknowledgment, inspection and repair process, including escalation for urgent issues;
+- the warranty start and end dates; and
+- all remaining written manufacturer/subcontractor warranties, equipment and appliance manuals, and applicable inspection and testing records.
+
+Please send by Wednesday, December 2, a revised invoice that separately shows all agreed credits, any confirmed change-order payment credit, any agreed unfinished-work holdback and the amount presently undisputed.
+
+Before payment is released, please also confirm in writing that payment of the reconciled undisputed amount will be treated as a partial payment and not as Final Payment or as a release, settlement or waiver of the unresolved items identified above. Once we have the written reconciliation and confirmation, I am prepared to arrange payment of the agreed undisputed amount so that we can close this by Friday, December 4.
+
+Regards,
+Bharath
+
+Optional settlement-proposal paragraph
+
+Use this only if the six dollar figures were expressly agreed during the call or the owner intentionally wants to make a new compromise proposal. Insert after the numbered list:
+
+"For purposes of resolving the account promptly, my proposed reconciliation is: $5,000 for the Room 3 door and directly related graffiti/touch-up; $6,000 for unresolved in-scope HVAC balancing; a provisional $1,000 pending the change-order/payment ledger; $4,000 for the fan-switch issue; $450 for the uninstalled push-bar line, plus the corresponding overhead/profit and tax adjustment; and $200 for the paint-room hardware. These proposed amounts total $16,650 before the push-bar markup/tax adjustment. They are proposed for written agreement and are not represented as Carney's contractually established completion-cost estimates. If Carney disagrees, please provide the itemized estimate, completion date and proposed credit for each item by December 2."
+
+No email was sent, no amount was agreed, and no payment was authorized by preparing this draft.

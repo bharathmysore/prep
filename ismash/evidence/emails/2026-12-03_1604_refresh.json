@@ -1,0 +1,1157 @@
+{
+  "schema_version": "1.0",
+  "archive_type": "incremental_outlook_refresh",
+  "generated_at_utc": "2026-12-04T00:04:32Z",
+  "generated_at_local": "2026-12-03T16:04:32-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-02_1259_refresh.json",
+    "checked_through_utc": "2026-12-02T21:01:49Z",
+    "sha256": "f6d1f1d4bfd079d44f439cdc8886676bc48ec1405e953f74b2a26c3126eba847"
+  },
+  "discovery": {
+    "query": "received>=2026-12-02",
+    "pages_scanned": 6,
+    "unique_messages_scanned": 186,
+    "messages_after_baseline_boundary": 158,
+    "stop_reason": "reached prior verified boundary",
+    "prearchive_recheck_through_utc": "2026-12-04T00:04:32Z",
+    "newest_mailbox_message_at_recheck": "2026-12-03T23:44:26Z",
+    "final_boundary_recheck": {
+      "performed_at_utc": "2026-12-04T00:07:10Z",
+      "performed_at_local": "2026-12-03T16:07:10-08:00",
+      "newer_mailbox_message_count": 1,
+      "newer_relevant_message_count": 0,
+      "newest_message": {
+        "receivedDateTime": "2026-12-04T00:06:27Z",
+        "subject": "Bharath, you can save on car rental coverage with Premium Car Rental Protection",
+        "sender": "americanexpress@member.americanexpress.com"
+      },
+      "note": "The only message newer than the prearchive check was unrelated American Express marketing."
+    },
+    "targeted_domain_audit": [
+      {
+        "domain": "carneycontracting.com",
+        "isError": false,
+        "after": [
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sKwAAAA==",
+            "receivedDateTime": "2026-12-02T22:25:21Z",
+            "subject": "Final Invoice and Billing  (REVISED  INVOICE 11.5.2026)",
+            "from": "jeff@carneycontracting.com"
+          }
+        ],
+        "has_more": false
+      },
+      {
+        "domain": "onestallc.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "ismashfranchise.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "nwprime.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "motionpg.com",
+        "isError": false,
+        "after": [
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdigAAAA==",
+            "receivedDateTime": "2026-12-03T23:40:01Z",
+            "subject": "RE: [EXTERNAL] RE: 607 Building - Suite 1, Onsite Meeting 12/3 @ 11 AM",
+            "from": "katie@motionpg.com"
+          },
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGABQAAAA==",
+            "receivedDateTime": "2026-12-03T20:18:54Z",
+            "subject": "Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+            "from": "katie@motionpg.com"
+          }
+        ],
+        "has_more": false
+      },
+      {
+        "domain": "everettwa.gov",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "quaintoak.com",
+        "isError": false,
+        "after": [
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAA==",
+            "receivedDateTime": "2026-12-03T13:22:31Z",
+            "subject": "RE: Smash District Compliance and Final Payment Update",
+            "from": "RMoran@quaintoak.com"
+          }
+        ],
+        "has_more": false
+      },
+      {
+        "domain": "innovfs.net",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "leavitt.com",
+        "isError": false,
+        "after": [
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+            "receivedDateTime": "2026-12-03T22:55:13Z",
+            "subject": "26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26",
+            "from": "ashley-michalson@leavitt.com"
+          },
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sJAAAAA==",
+            "receivedDateTime": "2026-12-02T21:35:48Z",
+            "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+            "from": "ashley-michalson@leavitt.com"
+          }
+        ],
+        "has_more": false
+      },
+      {
+        "domain": "insuranceallies.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "firstinsurancefunding.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "bayalarm.com",
+        "isError": false,
+        "after": [
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAAwAAAA==",
+            "receivedDateTime": "2026-12-03T19:57:16Z",
+            "subject": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA ",
+            "from": "Dianna.Williams@bayalarm.com"
+          }
+        ],
+        "has_more": false
+      },
+      {
+        "domain": "jhkelly.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "ucs-corp.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "firstwesternproperties.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "managebuilding.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      },
+      {
+        "domain": "email.wunderite.com",
+        "isError": false,
+        "after": [
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFQAAAA==",
+            "receivedDateTime": "2026-12-03T22:52:07Z",
+            "subject": "Smash District LLC - Signature Requested: Smash District LLC Financing Option",
+            "from": "support@email.wunderite.com"
+          },
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFAAAAA==",
+            "receivedDateTime": "2026-12-03T22:50:52Z",
+            "subject": "Smash District LLC - Signature Requested: Smash District LLC Proposal",
+            "from": "support@email.wunderite.com"
+          }
+        ],
+        "has_more": false
+      },
+      {
+        "domain": "docusign.net",
+        "isError": false,
+        "after": [
+          {
+            "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-3wAAAA==",
+            "receivedDateTime": "2026-12-03T14:14:42Z",
+            "subject": "Reminder: Complete with Docusign: 2026-2027 Docs to Bind",
+            "from": "dse_na2@docusign.net"
+          }
+        ],
+        "has_more": false
+      },
+      {
+        "domain": "snopud.com",
+        "isError": false,
+        "after": [],
+        "has_more": false
+      }
+    ]
+  },
+  "selection": {
+    "received_after_utc": "2026-12-02T21:01:49Z",
+    "newest_selected_utc": "2026-12-03T23:40:01Z",
+    "oldest_selected_utc": "2026-12-02T21:27:23Z",
+    "selected_message_count": 19,
+    "attachment_metadata_count": 9,
+    "non_inline_attachment_count": 4,
+    "scope": "iSmash construction/Carney, landlord/HVAC/fire-alarm, SBA/lender, insurance and binding alternatives, utilities, owner business invoices, and owner-authored messages in those project threads.",
+    "excluded_from_selected": "Unrelated personal, school, job, retail, investment, health, spam and marketing mail."
+  },
+  "findings": [
+    "Carney sent a revised final invoice applying a $1,000 change-order overpayment. Jeff states the updated balance is $51,184.44 and total paid is $469,842.25. This addresses the $1,000 accounting difference but does not document completion of the remaining disputed closeout work.",
+    "The owner told Quaint Oak that open Carney items remain and payment will wait until those are addressed. Rose Moran supplied lender insurance-clause requirements and specified Quaint Oak Bank ISAOA/ATIMA as Certificate Holder and Lender's Loss Payee for Business Interruption insurance.",
+    "Ashley’s post-call email kept BPP at $50,000, requested BI/EE at $177,500, kept signs at $25,000, added $50,000 plate glass, removed Equipment Breakdown, and declined Sexual Misconduct and Assault-and-Battery additions for now.",
+    "Leavitt then issued a revised formal proposal effective December 7. Ashley says the current proposal actually includes only $2,500 outdoor-sign coverage, not $25,000; increasing it requires a binding-stage request and additional premium. Quoted pay-in-full totals are $14,302.67 excluding terrorism or $14,440.67 including terrorism; the financing down payment is $3,688.17.",
+    "The Leavitt proposal and financing forms were sent for signature. Email states signed documents plus payment are required before the carrier will be asked to issue the policy and binder. No binder or bound coverage is shown.",
+    "Katie’s post-meeting summary says no immediate fire hazard was identified and the fire-alarm system is operating as intended. Bay Alarm is to evaluate heat detectors in the smoke rooms, subject to code and approvals.",
+    "Katie reports smoke particles in filters for two HVAC units, pink film in ductwork, and October 30 filters already saturated. Discussed options were dedicated exhaust/duct relocation or room-level filtration. Written contractor reports and proposals remain requested; no work is authorized.",
+    "Katie characterizes the tenant as acknowledging smoke particles are entering the HVAC and assigns smoke-related cleaning, repair and modification costs to the tenant. This is the landlord’s summary, not an independent JH Kelly/Bay Alarm report or a determination separating pre-existing HVAC defects from operational effects.",
+    "Bay Alarm asked to activate monitoring. Katie directed monitoring invoices to the tenant, and the owner requested the procedure to update contact and billing information. No Bay Alarm response to that request is present.",
+    "PC Recycle invoice #000335 for $170 is overdue; it covers two appliance recycling items ($90) and eight pounds of batteries ($80). A Snohomish County PUD payment receipt confirms $115.84 paid.",
+    "Quaint Oak generated one $5 debit alert and three notifications describing the same $445 Zelle withdrawal; these are two underlying transactions, not four separate debits.",
+    "Insurance Allies sent a DocuSign reminder for its earlier bind-document package. The reminder does not establish signature, payment, binding, or a policy."
+  ],
+  "explicit_non_findings": [
+    "No new authored message from Onesta, iSmash corporate, Alex Jo/NW Prime directly, the City of Everett, JH Kelly, UCS, First Western or ManageBuilding.",
+    "No independent written JH Kelly or Bay Alarm service report, photos, heat-detector proposal, ventilation/filtration proposal, duct-cleaning proposal, or approved smoke-effects operating protocol.",
+    "No Carney completion confirmation for the door, paint-room hardware, push bar, HVAC balancing, warranties/manuals, final releases or other remaining closeout items.",
+    "No confirmation that the $51,184.44 Carney balance was released or paid.",
+    "No insurance binder, issued policy, premium payment receipt or confirmed lender acceptance of the revised Leavitt proposal.",
+    "No signed completion evidence for either the Insurance Allies DocuSign package or the Leavitt/Wunderite proposal and financing forms."
+  ],
+  "attachment_metadata": [
+    {
+      "source_key": "jeff",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sKwAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sKwAAAAESABAAYYXoAwKicUmmtAvs34LFig==",
+      "filename": "CCS Invoice #5 iSmash Seattle  $ 51,184.44 R.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 1131028,
+      "is_inline": false,
+      "content_id": "D3B704CEEB24D14C9997799BFDFA278E@NAMP220.PROD.OUTLOOK.COM",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    },
+    {
+      "source_key": "rose",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAAESABAAswEZyEfBikKrwM14nccgyA==",
+      "filename": "image001.png",
+      "mime_type": "image/png",
+      "size_bytes": 9905,
+      "is_inline": true,
+      "content_id": "image001.png@01DD82FE.B857AA80",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    },
+    {
+      "source_key": "rose",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAAESABAAzITOumcBx0i5r-GyxK646w==",
+      "filename": "image002.png",
+      "mime_type": "image/png",
+      "size_bytes": 8892,
+      "is_inline": true,
+      "content_id": "image002.png@01DD82FE.B857AA80",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    },
+    {
+      "source_key": "rose",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAAESABAAqco_zjV7x0uouNvQRccKug==",
+      "filename": "Insurance Clauses.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 50367,
+      "is_inline": false,
+      "content_id": "AF535B281756E44E94F517D71C0FB44D@NAMP220.PROD.OUTLOOK.COM",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    },
+    {
+      "source_key": "ashley",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAAESABAABIt7bKNc2UKIzsTxJW4ZCg==",
+      "filename": "image001.png",
+      "mime_type": "image/png",
+      "size_bytes": 30601,
+      "is_inline": true,
+      "content_id": "image001.png@01DD833D.513F0070",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    },
+    {
+      "source_key": "ashley",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAAESABAA0pX7m_9TI0yftQl2cf7GwQ==",
+      "filename": "image002.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 16979,
+      "is_inline": true,
+      "content_id": "image002.jpg@01DD833D.513F0070",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    },
+    {
+      "source_key": "ashley",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAAESABAAXEYJ6-6UAUCWHqRGtCYShQ==",
+      "filename": "image003.png",
+      "mime_type": "image/png",
+      "size_bytes": 79411,
+      "is_inline": true,
+      "content_id": "image003.png@01DD833D.513F0070",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    },
+    {
+      "source_key": "ashley",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAAESABAAA7NAvcR4NEKYQ-FRsMzEuQ==",
+      "filename": "Smash District LLC Proposal.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 2135455,
+      "is_inline": false,
+      "content_id": "16427810413792449434176B50FD89C7@NAMP220.PROD.OUTLOOK.COM",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    },
+    {
+      "source_key": "ashley",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAAESABAA8kr_LfmWW02MasaSnOMSzw==",
+      "filename": "Smash District LLC Financing Option.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 934566,
+      "is_inline": false,
+      "content_id": "54555581A3C1B540866B36FB13057ACC@NAMP220.PROD.OUTLOOK.COM",
+      "attachment_type": "fileAttachment",
+      "payload_fetch_supported": true
+    }
+  ],
+  "materialized_attachment_references": [
+    {
+      "source_key": "carney_revised_invoice",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sKwAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sKwAAAAESABAAYYXoAwKicUmmtAvs34LFig==",
+      "filename": "CCS Invoice #5 iSmash Seattle  $ 51,184.44 R.pdf",
+      "mime_type": "application/pdf",
+      "outlook_size_bytes": 1131028,
+      "payload_status": "materialized",
+      "file_id": "file_00000000ec98820faf4f923f3cc0f6ae",
+      "local_copy_status": "not_persisted_in_this_refresh"
+    },
+    {
+      "source_key": "quaint_oak_insurance_clauses",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAAESABAAqco_zjV7x0uouNvQRccKug==",
+      "filename": "Insurance Clauses.pdf",
+      "mime_type": "application/pdf",
+      "outlook_size_bytes": 50367,
+      "payload_status": "materialized",
+      "file_id": "file_000000000c78820f96450553efaa1d0a",
+      "local_copy_status": "not_persisted_in_this_refresh"
+    },
+    {
+      "source_key": "leavitt_proposal",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAAESABAAA7NAvcR4NEKYQ-FRsMzEuQ==",
+      "filename": "Smash District LLC Proposal.pdf",
+      "mime_type": "application/pdf",
+      "outlook_size_bytes": 2135455,
+      "payload_status": "materialized",
+      "file_id": "file_000000006120820fb7137b1e0380e6f1",
+      "local_copy_status": "not_persisted_in_this_refresh"
+    },
+    {
+      "source_key": "leavitt_financing",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAAESABAA8kr_LfmWW02MasaSnOMSzw==",
+      "filename": "Smash District LLC Financing Option.pdf",
+      "mime_type": "application/pdf",
+      "outlook_size_bytes": 934566,
+      "payload_status": "materialized",
+      "file_id": "file_0000000045d8820fb58346d29ad9b4c4",
+      "local_copy_status": "not_persisted_in_this_refresh"
+    }
+  ],
+  "attachment_note": "Four non-inline PDFs were materialized by the Outlook connector and are referenced by file_id. Local binary copies were not persisted because the required elevated download was not authorized in this refresh. Expiring download URLs are intentionally omitted.",
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJi59bRwAAAA==",
+      "subject": "Re: iSMASH - Onsite Meeting and Follow-Up",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Katie,\n\nThank you for confirming tomorrow’s evaluation. Before the meeting, I would\nlike to clarify the HVAC history and request that the contractors evaluate the\npre-existing equipment condition separately from the later smoke-alarm\nconcern.\n\nBefore we opened to the public, Carney documented in writing on November 6\nthat RTU #2 was inoperable because of a faulty PCB and that RTU #1 required\nfurther evaluation. Carney also stated that the landlord should deliver a\nworking unit. Property management subsequently arranged for JH Kelly to\ninspect and repair the system. Later updates confirmed that an attempted\nrepair did not resolve the problem and that an ignition/control-board\nreplacement was required.\n\nThe smoke-alarm and accumulation concern was observed while the HVAC system\nalready had a known unresolved unit failure and loss of fan operation. That\nsequence does not, by itself, establish causation in either direction. JH\nKelly’s and Bay Alarm’s written findings should distinguish the pre-existing\nHVAC failure from any separate effect they attribute to our operations.\n\nOur Lease requires the Landlord to provide HVAC at one ton per 300 square\nfeet, including any necessary fresh-air intake, in good working order, and\nguarantees the HVAC’s good working condition and system performance throughout\nthe Lease term. Also assigns latent defects in the Building, Premises, and\nmechanical systems to the Landlord at its sole cost.\n\nWe recognize that the Lease separately addresses routine HVAC maintenance and\nrepair costs. That is why the condition, timing, and cause of this failure\nmust be documented before responsibility for any repair cost is assigned.\n\nPlease provide the available delivery-condition, inspection, preventive-\nmaintenance, and service records for all HVAC units serving our suite,\nincluding:\n\n  * Unit identification, capacity, and area served;\n  * Condition and operating status at delivery and before opening;\n  * All pre-opening inspection or testing results;\n  * Previously identified deficiencies and repair recommendations;\n  * Maintenance and repair history;\n  * Outside-air/economizer settings and measured fresh-air supply; and\n  * Any known operating limitations or restrictions.\n\nIf no delivery-condition report exists, please confirm that in writing and\nprovide the records used to determine that the HVAC system satisfied our lease\nagreement when the Premises were delivered.\n\nThe nature of the iSmash recreation and entertainment business was disclosed\nbefore the Lease was signed, and Rider 1 reflects the approved permitted use.\nWe will cooperate fully with the contractor evaluation and reasonable\ntemporary precautions. However, pending written technical findings, we cannot\nagree that our operations caused the HVAC failure or accept responsibility for\ncosts associated with a pre-existing or latent condition.\n\nPlease have JH Kelly and Bay Alarm provide their written findings after the\nmeeting, including the operating condition of every unit, the cause and likely\ntiming of the failed board, fresh-air and ventilation performance, and any\nproposed operating restrictions or modifications.\n\nThank you,  \nBharath\n\n  \n\n* * *\n\n**From:** katie@motionpg.com <katie@motionpg.com>  \n**Sent:** Wednesday, December 2, 2026 12:34 PM  \n**To:** 'Bharath Mysore' <bharathkumarmn@hotmail.com>  \n**Subject:** iSMASH - Onsite Meeting and Follow-Up\n\n\n\nGood afternoon.\n\n\n\nWe look forward to meeting with you tomorrow, Thursday, December 3rd, at 11:00\nAM, along with JH Kelly and Bay Alarm, to review the HVAC and fire alarm\nsystems and discuss potential solutions.\n\n\n\nPrior to the meeting, the Landlord would like to clarify a few expectations\nregarding the use of smoke bombs within your suite moving forward.\n\n\n\n  * Any inspection, cleaning, repair, or replacement costs associated with contamination or damage to the HVAC equipment, filters, fire alarm system, or other building systems resulting from the use of smoke bombs will be the Tenant’s responsibility.\n\n\n\n  * Should additional ventilation, exhaust systems, or modifications be recommended to accommodate your specific business activities, these would be at the Tenant’s expense and subject to the Landlord’s prior written approval.\n\n\n\n  * We ask that the use of smoke bombs remain suspended until the contractors have completed their evaluations, any safety concerns have been addressed, and written approval has been provided by the Landlord.\n\n\n\nPlease note that the space has accommodated several different types of\nbusinesses over the years without similar ventilation concerns.\n\n\n\nWe understand the importance of the smoke effects to your customer experience.\nOur goal tomorrow is to gain a better understanding of how the existing\nbuilding systems are impacted by these activities and explore potential\nsolutions. We will be requesting written findings and recommendations from\nboth contractors to assist in determining the appropriate next steps.\n\n\n\nWe appreciate your cooperation and willingness to work through this together.\n\n\n\nBest regards,\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n"
+      },
+      "bodyPreview": "Hi Katie,\r\nThank you for confirming tomorrow’s evaluation. Before the meeting, I would like to clarify the HVAC history and request that the contractors evaluate the pre-existing equipment condition separately from the later smoke-alarm concern.\r\nBefore w",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJi59bRwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "katie@motionpg.com",
+            "name": "katie@motionpg.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-02T21:27:23Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJi59bRwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: iSMASH - Onsite Meeting and Follow-Up"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sJAAAAA==",
+      "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath-\n\n\n\nBased on our call:\n\n\n\n  * We will keep Business Personal Property/Stock at $50,000.\n  * We are requesting Business Income/Extra Expense be increased to $177,500.\n  * Outdoor Signs will remain at $25,000.\n  * We are proceeding with the additional $50,000 of building/plate glass coverage. I have asked the carrier to confirm the actual additional premium.\n  * We are removing Equipment Breakdown from the request.\n  * We will not add the Sexual Misconduct coverage at this time.\n  * We will not add the Assault & Battery buyback at this time. We can revisit this later if you would like.\n\n\n\nI also went back to the carrier for clarification on the Business Income/Extra\nExpense coverage, specifically the 72-hour waiting period and the additional\nBI enhancements we discussed. I will confirm those details once I have the\ncarrier's response rather than make any assumptions on the coverage.\n\n\n\nI let them know we are working toward having the revised/formal proposal\navailable by Friday morning so you can review it with the SBA bank. Based on\nour discussion, the anticipated timeline would be to make a binding decision\nMonday following their review.\n\n\n\nI also requested both the monthly payment option and pay-in-full option so you\ncan compare the two.\n\n\n\nIf I missed anything from our conversation, please let me know. Otherwise, I\nwill follow up as soon as I have the revised information back from the\ncarrier.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD826A.64D07430)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD826A.64D07430)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image003.png@01DD826A.64D07430)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n| | | | | | | | |   \n  \n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n\n\n\n\n**From:** Ashley Michalson  \n**Sent:** Wednesday, December 2, 2026 11:50 AM  \n**To:** 'Bharath Mysore' <bharathkumarmn@hotmail.com>  \n**Cc:** Staysha Wilson <staysha-wilson@leavitt.com>  \n**Subject:** RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of\nEverett\n\n\n\nBharath-\n\n\n\nSounds good. I have us down for 2:00 PM MST/4:00 PM EST.\n\n\n\nWhile your email was lengthy, I was able to decipher what you are ultimately\nlooking for and have simplified the request back to the carrier.\n\nI have asked them to focus on the following:\n\n  * Increase BPP/Stock to $100,000\n  * Increase Business Income/Extra Expense to $177,500\n  * Increase outdoor signs to $32,000\n  * Add $50,000 building/plate glass\n  * Add Equipment Breakdown, including BI/EE if available\n  * Quote $100,000 Assault & Battery\n  * Quote $100,000 Sexual Misconduct\n  * Reduce the GL deductible to $1,500 or less, if available\n  * Provide the requested Business Income enhancements, including 1/6 Monthly Limit, Agreed Value, 180-day Extended BI, utility-services coverage, and reduction/removal of the waiting period\n  * Clarify the discrepancies regarding the BI waiting period and Sexual Misconduct coverage\n\n\n\nI also asked them to let me know what is available, what will require\nadditional premium, and what may not be available.\n\n\n\nThat should allow us to keep our conversation today much simpler. I may not\nhave the revised terms back from the carrier by our call, but we can discuss\nanything else in the meantime and make sure I am headed in the right direction\non the revisions.\n\n\n\nTalk to you at 2:00 PM MST/4:00 PM EST.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD826A.64D07430)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD826A.64D07430)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image003.png@01DD826A.64D07430)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n| | | | | | | | |   \n  \n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, December 2, 2026 11:44 AM  \n**To:** Ashley Michalson <[ashley-michalson@leavitt.com](mailto:ashley-\nmichalson@leavitt.com)>  \n**Cc:** Staysha Wilson <[staysha-wilson@leavitt.com](mailto:staysha-\nwilson@leavitt.com)>  \n**Subject:** Re: 26/27 Insurance Offer-Smash District LLC DBA iSmash of\nEverett\n\n\n\nAshley, thanks. let talk at 2:00 PM MST/4:00 PM EST. The email seemed long and\nwant to keep them simple during our conversation.\n\n\n\nThanks\n\nBharath\n\n* * *\n\n**From:** Ashley Michalson <[ashley-michalson@leavitt.com](mailto:ashley-\nmichalson@leavitt.com)>  \n**Sent:** Wednesday, December 2, 2026 10:29 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Staysha Wilson <[staysha-wilson@leavitt.com](mailto:staysha-\nwilson@leavitt.com)>  \n**Subject:** RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of\nEverett\n\n\n\nBharath-\n\n\n\nI am available to speak today at 2:00 PM MST/4:00 PM EST.\n\n\n\nI do want to set expectations that the additional revisions and coverage\nrequests you sent this morning require me to go back to the carrier, and\nunfortunately the turnaround for a call today does not give them much time to\nreview everything and get revised terms back to me.\n\n\n\nI am still happy to speak with you at 2:00 PM MST today and discuss anything I\ncan answer in the meantime. Alternatively, if you would prefer to have the\nrevised carrier information available for our discussion, we can schedule the\ncall as soon as I hear back from them.\n\n\n\nLet me know which you prefer.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD826A.64D07430)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD826A.64D07430)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image003.png@01DD826A.64D07430)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n| | | | | | | | |   \n  \n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, December 2, 2026 10:59 AM  \n**To:** Ashley Michalson <[ashley-michalson@leavitt.com](mailto:ashley-\nmichalson@leavitt.com)>  \n**Subject:** Re: 26/27 Insurance Offer-Smash District LLC DBA iSmash of\nEverett\n\n\n\nAshley, can we get on a call to discuss this today ? Want to close on this by\nFriday. Are you available at 2-2:30 PM ET, or between 3:30 thru 5 PM ET\n\nRegards\n\nBharath\n\n* * *\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Wednesday, December 2, 2026 9:35 AM  \n**To:** Ashley Michalson <[ashley-michalson@leavitt.com](mailto:ashley-\nmichalson@leavitt.com)>  \n**Cc:** Staysha Wilson <[staysha-wilson@leavitt.com](mailto:staysha-\nwilson@leavitt.com)>  \n**Subject:** Re: 26/27 Insurance Offer-Smash District LLC DBA iSmash of\nEverett\n\n\n\nHi Ashley,\n\nThank you for providing the specimen policies. Before we make a binding\ndecision, please revise the proposal to address the coverage requirements and\ndocument discrepancies below.\n\nOur objective is to obtain comprehensive coverage using the limits and\nendorsements stated below while retaining any Leavitt terms that are already\nbroader or higher.\n\nBecause this is a newly operating business, we do not yet have sufficient\noperating history to confirm a reliable annual gross-sales figure. Any\nprovisional GL rating estimate must be developed and documented with us, and\nit must not be used to reduce the requested coverage limits.\n\n**Requested coverage**\n\n**At minimum, please quote the following:**\n\n  * Tenant Improvements and Betterments: $500,000\n  * Business Personal Property/Stock: $100,000\n  * Business Income/Extra Expense: At least $177,500 with a 1/6 Monthly Limit of Indemnity and Business Income Agreed Value, increased if the completed worksheet requires more\n  * Property deductible: $1,000 or better, with its application to each coverage clearly identified\n  * Outdoor signs: $32,000\n  * Plate glass/building glass: $50,000 of specifically scheduled coverage\n  * Equipment Breakdown: Including resulting Business Income/Extra Expense where available\n  * Valuation: Replacement-cost valuation for BPP and Tenant Improvements\n  * Primary General Liability: $1 million each occurrence, $2 million general aggregate, $2 million products/completed operations, and $100,000 damage to rented premises\n  * GL deductible: No greater than $1,500 per occurrence, with the treatment of damages and defense/claim expenses clearly stated\n  * Assault and Battery: $100,000 each event/$100,000 aggregate, with defense-cost treatment clearly stated\n  * Contractual endorsements: Written-contract and required-party Additional Insured coverage, blanket Primary and Noncontributory wording, and blanket Waiver of Subrogation, including the endorsements required for NW Prime, Quaint Oak and iSmash Franchising\n  * Excess Liability: $2 million each occurrence/$2 million aggregate, with no gaps caused by an incomplete underlying schedule and with defense treatment clearly stated\n\nIn particular, please retain theft coverage if available and retain Sexual\nMisconduct coverage if it is intended to be included, subject to resolving the\nform conflicts below.\n\nDifferences between the email and specimen documents\n\nPlease provide written reconciliation of the following material differences:\n\n1\\. Business Income waiting period - Your email states that the underwriter\nadvised there is no waiting period. The attached Business Income form states\nthat the period of restoration for Business Income begins 72 hours after the\ndirect physical loss or damage.\n\n2\\. Outdoor signs - Your email states that signs are currently included up to\n$25,000. The attached property specimen shows only the standard extension of\n$2,500 per sign, and I did not find an endorsement increasing that amount to\n$25,000.\n\n3\\. Sexual Misconduct - Your email states that Sexual Misconduct Liability is\nexcluded under the current quote and can be added subject to a sublimit. The\nattached GL specimen schedules form CSIA405-A, shows a $750 premium for that\ncoverage, and includes a $100,000 each-claim/$100,000 aggregate endorsement\nwith a $2,500 deductible and defense expenses within the limit.\n\nThe specimen also contains a broad Assault-or-Battery exclusion that expressly\nincludes sexual assault. Please confirm whether Sexual Misconduct coverage is\nincluded or excluded and explain how these forms are intended to coordinate.\n\n4\\. Extra Expense - Your email states that the underwriter did not separately\nclarify whether Extra Expense is within or in addition to the $100,000 limit.\nThe attached specimen appears to make Business Income and Extra Expense share\nthe same $100,000 limit.\n\n5\\. Annual audit - Your email states generally that the carrier is subject to\nan annual audit. The specimens mark GL as auditable but mark the property and\nexcess coverage parts as not auditable.\n\n6\\. Plate glass - Your email states that glass coverage can be added\nspecifically, but the attached property specimen does not show a separately\nscheduled plate-glass or building-glass limit. Please add $50,000 of specific\nplate-glass/building-glass coverage and provide the applicable endorsement.\nPlease confirm whether it covers the glass for which we are responsible under\nthe lease, including exterior and interior building glass as applicable, and\nidentify:\n\n  * The valuation basis\n  * The deductible\n  * Covered causes of loss\n  * Any exclusions or sublimits\n\n\n\nGL gross-sales rating\n\nThe GL premium schedule currently uses only $100,000 of auditable gross sales.\nWe do not yet have sufficient operating history to confirm a reliable annual\ngross-sales figure, so please do not treat $100,000—or any other estimate—as\nan agreed final representation without documenting the basis with us.\n\nPlease:\n\n  * Explain how the current $100,000 figure was developed\n  * Confirm the definition of auditable gross sales\n  * Work with us to establish a reasonable provisional estimate using the business plan and available operating information\n  * Identify the classifications and sales categories applicable to each operation, including smash/rage rooms, paint/splatter rooms, parties, merchandise/gift sales, food or beverage, axe throwing if applicable, and any other covered activity\n  * Provide premium illustrations at $100,000, $200,000 and $300,000 of annual auditable sales\n  * Explain how the annual audit and any additional or return premium will be calculated\n\nWe will update the estimate as reliable operating results become available.\n\nBusiness Income and Extra Expense\n\nOur objective is protection for a conservatively calculated interruption\nperiod. Because we do not yet have reliable annual operating history, please\ndo not reduce this coverage based solely on the provisional GL gross-sales\nestimate.\n\nPlease use at least $177,500 as the requested BI/EE limit.\n\nPlease complete a Business Income worksheet using projected net income and all\ncontinuing operating expenses, including:\n\n  * Rent - 9000 - 10000\n\n  * NNN/tax obligations - 4000\n\n  * Utilities - 500\n\n  * Retained payroll\n  * Other continuing expenses\n\nPlease ensure that the quoted limit and structure avoid an 80% coinsurance\npenalty.\n\nPlease quote at least $177,500 of Business Income/Extra Expense with:\n\n  * A 1/6 Monthly Limit of Indemnity\n  * Business Income Agreed Value based on the completed worksheet\n  * A separate/additional Extra Expense limit, or an increased combined limit if Extra Expense shares the BI limit\n  * A higher limit if required by the completed worksheet\n\nPlease confirm that the Agreed Value provision suspends the 80% Business\nIncome coinsurance condition for the applicable policy period.\n\nPlease also show the costs and applicable forms for:\n\n  * A 180-day Extended Business Income period\n  * Removal or reduction of the 72-hour waiting period\n  * Utility-services time-element coverage\n  * Equipment-breakdown BI/EE\n  * $50,000 plate-glass/building-glass coverage, with its premium separately itemized\n\nPlease provide the revised limits, classifications, forms, endorsements and\nitemized premium.\n\nThank you,  \nBharath\n\n\n\n\n\n* * *\n\n**From:** Ashley Michalson <[ashley-michalson@leavitt.com](mailto:ashley-\nmichalson@leavitt.com)>  \n**Sent:** Wednesday, December 2, 2026 7:17 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** [wa01@ismashusa.com](mailto:wa01@ismashusa.com)\n<[wa01@ismashusa.com](mailto:wa01@ismashusa.com)>; Staysha Wilson <[staysha-\nwilson@leavitt.com](mailto:staysha-wilson@leavitt.com)>  \n**Subject:** RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of\nEverett\n\n\n\nBharath & Divya-\n\n\n\nI have kept the responses below in the same format as your original questions.\nWhere the underwriter referred us back to the specimen policy for the detailed\nterms, I have noted that rather than making assumptions beyond what the\ncarrier confirmed.\n\n\n\n**Property coverage**\n\n\n\n  1. The proposal provides $500,000 for Tenant Improvements and Betterments, $50,000 for Business Personal Property/Stock, and $100,000 for Business Income and Extra Expense. Please confirm the applicable valuation, coinsurance provisions, and any sublimits.\n\nCarrier response: Please refer to page 16 of the specimen policy (attached)\nfor the valuation and 80% coinsurance provisions applicable to these limits.\n\n\n\n  2. For Business Income and Extra Expense, please confirm:\n\n  * Whether the $100,000 is stated-limit or actual-loss-sustained coverage.\n    * Carrier response: Stated limit. Actual Loss Sustained coverage is not offered.\n  * The waiting period, period of restoration, extended-business-income period, and any monthly limitation.\n    * Carrier response: The underwriter advised there is no waiting period and referred us to the specimen policy for the applicable terms.\n  * Whether Extra Expense is included within or in addition to the $100,000 limit.\n    * Carrier response: The underwriter did not separately clarify this point. We will rely on the specimen policy language rather than assume.\n  * Coverage for flood-related business interruption.\n    * Carrier response: Flood coverage is not provided.\n  * Coverage for on-premises and off-premises utility interruption, including power, water, gas, communications, and HVAC-related service interruption.\n    * Carrier response: The underwriter did not separately itemize these provisions and referred us to the specimen policy for the applicable terms.\n  * Civil-authority, ingress/egress, and dependent-property coverage.\n    * Carrier response: The underwriter referred us to the specimen policy for the applicable terms.\n\nYour lease requirement: The underwriter advised that Business Income coverage\ncan respond to the required expenses as long as the selected limit is\nsufficient. However, flood coverage is not included, so the proposed policy\ndoes not provide flood-related Business Income coverage.\n\nFlood coverage can be obtained on a separate policy if requested but will\nrequire additional information.\n\n\n\n  3. The other proposal separately included the following property items. Please confirm whether the Leavitt proposal includes them and provide the applicable limits, deductibles, valuation, and covered causes of loss:\n\n  * Outdoor signs: $32,000.\n    * Carrier response: Signs are currently included up to $25,000. Additional sign coverage can be added to address the requested amount.\n  * Building/plate glass: $50,000.\n    * Carrier response: Glass coverage can be added specifically.\n  * Equipment-breakdown coverage, including whether it includes resulting Business Income/Extra Expense and HVAC or landlord-owned equipment serving our premises.\n    * Carrier response: Equipment Breakdown can be added. The underwriter did not separately confirm the requested BI/EE and landlord-owned HVAC details, so we should rely on the applicable endorsement/form before representing those items as covered.\n\n  4. Please confirm the treatment of theft, water damage, sprinkler leakage, flood, equipment breakdown, utility-service interruption, terrorism, and ordinance-or-law/code-upgrade expenses under the Special Cause of Loss coverage.\n\nCarrier response: The underwriter directed us to the specimen policy for the\nspecific treatment of these causes of loss and provisions. Flood is not\ncovered. Equipment Breakdown is available to be added. I do not want to\noverstate any of the remaining items beyond the actual policy language.\n\n\n\n**General liability**\n\n\n\n  5. The proposal states that Sexual Misconduct Liability is included. Please provide its per-claim and aggregate limits, deductible, defense-cost treatment, exclusions, and whether it is also covered by the $2 million excess policy.\n\nCarrier response: I need to correct our original summary. Sexual Misconduct\nLiability is excluded under the current quote. The carrier can add coverage\nsubject to a sublimit. The excess is follow-form, but we would need the\nrevised terms to confirm how any added Sexual Misconduct coverage would be\ntreated by the excess.\n\n\n\n  6. Please confirm whether assault-and-battery coverage is included. If so, please provide the per-event and aggregate sublimits and state whether defense expenses are inside or outside those limits.\n\nCarrier response: Assault and Battery is excluded under the current quote. The\ncarrier can add coverage subject to a sublimit.\n\n\n\n  7. The GL deductible is listed as $2,500 per claim. Please confirm whether it applies to damages, defense expenses, or both, and whether defense costs reduce the $1 million occurrence and $2 million aggregate limits.\n\nCarrier response: The underwriter referred us to the specimen policy for the\ndeductible and defense-cost provisions. I do not want to characterize those\nprovisions differently from the operative policy language.\n\n\n\n  8. Please provide the operative endorsements for:\n\n  * Additional Insured status for NW Prime Properties, its mortgagees, Quaint Oak Bank, and iSmash Franchising, as required by the applicable agreements.\n  * Primary and noncontributory coverage.\n  * Waiver of subrogation.\n  * Lender loss-payable/mortgagee protection under the property coverage.\n  * Required cancellation or material-change notice and nonvitiation/separation-of-insureds protection.\n\nCarrier response: The underwriter confirmed these requirements can be\naddressed. We will need the applicable endorsements/forms included with the\nfinal policy documentation to verify the exact wording applicable to each\nparty and requirement.\n\n\n\n**Excess liability**\n\n\n\n  9. Please confirm whether the $2 million excess is follow-form, whether defense costs are inside or outside its limits, whether it contains a non-drop-down provision, and provide its complete exclusion schedule and underlying-policy schedule.\n\nCarrier response: The underwriter confirmed the $2 million excess is follow-\nform. The remaining detailed terms should be reviewed against the\nspecimen/excess forms rather than assumed.\n\n\n\n**Other terms**\n\n\n\n  10. Please confirm the proposed effective and expiration dates, whether the $13,890.29 total includes all taxes and fees, minimum-earned and audit provisions, cancellation terms, and available payment-plan or financing costs.\n\nCarrier response: Yes, the total includes all taxes & fees. 25% Minimum Earned\nPremium. Financing options will be laid out in formal proposal.  Carrier is\nsubject to an annual audit.\n\n\n\n  11. Please identify whether Workers’ Compensation and Employers’ Liability are included or must be arranged separately and provide the available limits if quoted.\n\nCarrier response: Work Comp coverage is not included.  Additional information\nwill be needed to obtain a Work Comp quote.\n\n\n\nI appreciate the detailed review. I also recognize that AI can make it easy to\ngenerate a _very_ comprehensive list of coverage questions and requests. I am\nhappy to work through them with you, but I do want to make sure we separate\nthe items you _truly need_ from items that may be optional enhancements. Some\nof the requested coverages and increased limits can add meaningful premium, so\nbefore I ask the carrier to revise the proposal, I want to make sure we are\ntargeting coverage that makes sense for your operation and stays within the\ninsurance budget you have in mind.\n\n\n\nI also want to be mindful of your timing. Last week, you indicated you were\nworking toward a quick decision and were concerned that waiting for our quote\nmight be too late. We were able to get the proposal to you within that\ntimeframe and at a lower premium, so before we go back to the carrier for\nadditional coverage options and revisions, can you let me know when you are\nplanning to make your final insurance decision?\n\n\n\nIf you can also let me know which of the optional additions or increased\nlimits are priorities for you, along with the approximate annual insurance\nbudget you are working within, I can focus the carrier on the options that are\nmost relevant rather than adding cost for coverage you may not actually need.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD826A.64D07430)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD826A.64D07430)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image003.png@01DD826A.64D07430)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n| | | | | | | | |   \n  \n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n\n\n\n\n**From:** Ashley Michalson  \n**Sent:** Monday, November 30, 2026 11:03 AM  \n**To:** 'Bharath Mysore'\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** [wa01@ismashusa.com](mailto:wa01@ismashusa.com); Staysha Wilson\n<[staysha-wilson@leavitt.com](mailto:staysha-wilson@leavitt.com)>  \n**Subject:** RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of\nEverett\n\n\n\nBharath & Divya-\n\n\n\nThank you for taking the time to outline your questions and concerns so\nthoroughly. I understand that you want to make sure you are comparing the\noptions on an equivalent basis before making a decision.\n\n\n\nI am reviewing each of the items you raised with the underwriter so that I can\ngive you accurate answers rather than make assumptions based only on the quote\ndocuments.\n\n\n\nI also want to ask one favor as you complete your review: please give us the\nlast look before you make your final insurance decision. We would really like\nthe opportunity to earn your business, and if there are differences in\ncoverage, terms, or pricing that are driving your decision, I would appreciate\nthe chance to address those with our carrier.\n\n\n\nWe have been working closely with iSMASH locations and recently placed\ncoverage for Dave with iSMASH Tampa. Dave recommended that we connect with\nother iSMASH franchisees, and we would very much like the opportunity to work\nwith you as well.\n\n\n\nI will follow up once I have the carrier’s responses to your coverage\nquestions.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD826A.64D07430)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD826A.64D07430)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image003.png@01DD826A.64D07430)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n| | | | | | | | |   \n  \nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Saturday, November 28, 2026 9:57 PM  \n**To:** Ashley Michalson <[ashley-michalson@leavitt.com](mailto:ashley-\nmichalson@leavitt.com)>  \n**Cc:** [wa01@ismashusa.com](mailto:wa01@ismashusa.com); Staysha Wilson\n<[staysha-wilson@leavitt.com](mailto:staysha-wilson@leavitt.com)>  \n**Subject:** Re: 26/27 Insurance Offer-Smash District LLC DBA iSmash of\nEverett\n\n\n\nHi Ashley,\n\nThank you for sending the insurance offer and coverage summary. The lower\nannual premium and increased tenant-improvements limit are helpful. Before we\nmake a decision, I would like to compare the proposed coverage on an\nequivalent basis with the other option we received.\n\nCould you please provide the complete carrier quotes, declarations, form and\nendorsement schedules, exclusions, and an itemized premium, tax, and fee\nbreakdown? Please also identify the carrier for each coverage, its A.M. Best\nrating, and whether it is admitted in Washington.\n\nFor each item below, please indicate whether it is included, excluded,\navailable for an additional premium, or unavailable.\n\nProperty coverage\n\n  1. The proposal provides $500,000 for Tenant Improvements and Betterments, $50,000 for Business Personal Property/Stock, and $100,000 for Business Income and Extra Expense. Please confirm the applicable valuation, coinsurance provisions, and any sublimits.\n\n  2. For Business Income and Extra Expense, please confirm:\n\n     * Whether the $100,000 is stated-limit or actual-loss-sustained coverage.\n     * The waiting period, period of restoration, extended-business-income period, and any monthly limitation.\n     * Whether Extra Expense is included within or in addition to the $100,000 limit.\n     * Coverage for flood-related business interruption.\n     * Coverage for on-premises and off-premises utility interruption, including power, water, gas, communications, and HVAC-related service interruption.\n     * Civil-authority, ingress/egress, and dependent-property coverage.\n\nOur lease requires business-interruption coverage sufficient for Base Rent,\nutilities, and Tenant’s Tax Payment, including interruption caused by flooding\nand interruption of utility services on or off the premises. Please confirm\nhow the proposed policy addresses these requirements.\n\n  3. The other proposal separately included the following property items. Please confirm whether the Leavitt proposal includes them and provide the applicable limits, deductibles, valuation, and covered causes of loss:\n     * Outdoor signs: $32,000.\n     * Building/plate glass: $50,000.\n     * Equipment-breakdown coverage, including whether it includes resulting Business Income/Extra Expense and HVAC or landlord-owned equipment serving our premises.\n  4. Please confirm the treatment of theft, water damage, sprinkler leakage, flood, equipment breakdown, utility-service interruption, terrorism, and ordinance-or-law/code-upgrade expenses under the Special Cause of Loss coverage.\n\nGeneral liability\n\n  5. The proposal states that Sexual Misconduct Liability is included. Please provide its per-claim and aggregate limits, deductible, defense-cost treatment, exclusions, and whether it is also covered by the $2 million excess policy.\n\n  6. Please confirm whether assault-and-battery coverage is included. If so, please provide the per-event and aggregate sublimits and state whether defense expenses are inside or outside those limits.\n\n  7. The GL deductible is listed as $2,500 per claim. Please confirm whether it applies to damages, defense expenses, or both, and whether defense costs reduce the $1 million occurrence and $2 million aggregate limits.\n\n  8. Please provide the operative endorsements for:\n\n     * Additional Insured status for NW Prime Properties, its mortgagees, Quaint Oak Bank, and iSmash Franchising, as required by the applicable agreements.\n     * Primary and noncontributory coverage.\n     * Waiver of subrogation.\n     * Lender loss-payable/mortgagee protection under the property coverage.\n     * Required cancellation or material-change notice and nonvitiation/separation-of-insureds protection.\n\nExcess liability\n\n  9. Please confirm whether the $2 million excess is follow-form, whether defense costs are inside or outside its limits, whether it contains a non-drop-down provision, and provide its complete exclusion schedule and underlying-policy schedule.\n\nOther terms\n\n  10. Please confirm the proposed effective and expiration dates, whether the $13,890.29 total includes all taxes and fees, minimum-earned and audit provisions, cancellation terms, and available payment-plan or financing costs.\n\n  11. Please identify whether Workers’ Compensation and Employers’ Liability are included or must be arranged separately, and provide the available limits if quoted.\n\nIf possible, please provide a side-by-side coverage matrix identifying each\nitem as included, excluded, optional, or subject to a sublimit. That will help\nus complete our review promptly.\n\nThis email is a request for clarification and a complete or revised quote\nonly. It is not authorization to bind, modify, or cancel any insurance\ncoverage.\n\nThank you,  \nBharath\n\n* * *\n\n**From:** Ashley Michalson <[ashley-michalson@leavitt.com](mailto:ashley-\nmichalson@leavitt.com)>  \n**Sent:** Wednesday, November 25, 2026 9:37 AM  \n**To:** [bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** [wa01@ismashusa.com](mailto:wa01@ismashusa.com)\n<[wa01@ismashusa.com](mailto:wa01@ismashusa.com)>; Staysha Wilson <[staysha-\nwilson@leavitt.com](mailto:staysha-wilson@leavitt.com)>  \n**Subject:** 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett\n\n\n\nBharath & Divya-\n\n\n\nThank you for the opportunity to provide insurance options for your Everett\nlocation. Below is a summary of the proposed coverage.\n\n** **\n\n**Total Annual Premium**\n\n**$13,890.29**\n\n**Payment Options Available**\n\n** **\n\n**_Property Coverage_**\n\n**607 SE Everett Mall Way, Suite 1, Everett, WA 98208**\n\n  * Tenant Improvements & Betterments: **$500,000**\n  * Business Personal Property/Stock: **$50,000**\n  * Business Income & Extra Expense: **$100,000**\n  * Property coverage is written on a Special Cause of Loss basis\n  * Replacement Cost coverage applies to the Business Personal Property/Stock and Tenant Improvements & Betterments\n  * **Deductible: $1,000**\n\n** **\n\n**_General Liability_**\n\n  * Each Occurrence: **$1,000,000**\n  * General Aggregate: **$2,000,000**\n  * Products/Completed Operations Aggregate: **$2,000,000**\n  * Personal & Advertising Injury: **$1,000,000**\n  * Damage to Premises Rented to You: **$100,000**\n  * Medical Payments: **Excluded**\n  * **Deductible: $2,500 per claim**\n\n** **\n\n**_Excess Liability_**\n\n  * Each Occurrence: **$2,000,000**\n  * Annual Aggregate: **$2,000,000**\n\n** **\n\n**Key Coverage Highlights**\n\n  * **$500,000** in coverage for tenant improvements and betterments\n  * **$100,000** in Business Income and Extra Expense coverage\n  * Replacement Cost coverage on Business Personal Property/Stock and Tenant Improvements & Betterments\n  * **$2,000,000 Excess Liability** layer above the underlying liability coverage\n  * Automatic Additional Insured coverage when required by qualifying non-construction contracts or agreements\n  * Sexual Misconduct Liability is included in the General Liability program\n\n\n\nPlease review the coverage and let me know if you have any questions or would\nlike to discuss the payment options. We would be happy to walk through\neverything with you.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD826A.64D07430)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-\nmichalson@leavitt.com](mailto:ashley-michalson@leavitt.com)|\n![](cid:image002.jpg@01DD826A.64D07430)|  \n---|---|---|---  \n  \n** **\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n"
+      },
+      "bodyPreview": "Bharath-\r\n\r\nBased on our call:\r\n\r\n\r\n  *   We will keep Business Personal Property/Stock at $50,000.\r\n  *   We are requesting Business Income/Extra Expense be increased to $177,500.\r\n  *   Outdoor Signs will remain at $25,000.\r\n  *   We are proceeding with",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJi57sJAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "ashley-michalson@leavitt.com",
+          "name": "Ashley Michalson"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "staysha-wilson@leavitt.com",
+            "name": "Staysha Wilson"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-02T21:35:48Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJi57sJAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sKwAAAA==",
+      "subject": "Final Invoice and Billing  (REVISED  INVOICE 11.5.2026)",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Bharath,  \n  \nAttached is a revised invoice to apply the $1000 over payment for the Change\nOrders. (Invoice amount was: $26,967.00)  It will now show on all invoices\nmoving forward.  \n  \nThis is the Invoice due as of today 12/2/2026  \n  \nNOTES:  \ntwo payments:  \n$15,000.00\n\n$12,967.00  \n  \nPayment was: $27,967.00  \n  \nTotal paid $469,842.25\n\nAnd updated balance:  $51,184.44\n\n\n\n\n\n**Jeffrey Jordan Howe  \n****Carney Contracting Services******\n\n405 Estates Court,  \nNewtown, PA.   18940\n\n**Office: 215-267-6906****  \n****Email:   [Jeff@Carneycontracting.Com](mailto:Jeff@Carneycontracting.Com)**\n\n\n\n"
+      },
+      "bodyPreview": "Hi Bharath,\r\n\r\nAttached is a revised invoice to apply the $1000 over payment for the Change Orders. (Invoice amount was: $26,967.00)  It will now show on all invoices moving forward.\r\n\r\nThis is the Invoice due as of today 12/2/2026\r\n\r\nNOTES:\r\ntwo payments",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJi57sKwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "jeff@carneycontracting.com",
+          "name": "Jeff Howe"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "troy@carneycontracting.com",
+            "name": "Troy Fink"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "mcarney@carneycontracting.com",
+            "name": "Michael Carney"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "ron@carneycontracting.com",
+            "name": "Ron Tobiasz"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-02T22:25:21Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": true,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJi57sKwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Final Invoice and Billing  (REVISED  INVOICE 11.5.2026)"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJi59bSAAAAA==",
+      "subject": "Re: Smash District Compliance and Final Payment Update",
+      "body": {
+        "contentType": "html",
+        "content": "Ro,\n\nFinal Lien Release - Carney has provided the updated invoice for 51,184.44 -\nthis is to account for my overpayment to them. Do we need any more update in\nany other document from Carney ? There are still open items from Carney which\nshould be addressed by end of this week. Waiting on those before releasing the\npayment.\n\n  \n\nBusiness Interruption and BPP insurance documents - will send it by Friday.\nAnything specific need to added related to bank ?\n\n  \n\nWorker Comp insurance - this will be updated by state once we file the next\nquarter report.\n\n  \n\nEquipment purchase - I have approved the docusign. I have couple more items\nand will upload them in a couple of days.\n\n  \n\nThanks\n\nBharath\n\n  \n\n* * *\n\n**From:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Sent:** Monday, November 30, 2026 11:32 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Cc:** Steven Willard <swillard@quaintoak.com>  \n**Subject:** Smash District Compliance and Final Payment Update\n\n\n\nHi Bharath,\n\nBelow are the compliance items needed to close out the project and release the\nremaining loan funds. At this time, **$73,179.91** remains available, with\n**$52,184.44** still owed to Carney Construction.\n\nPlease let me know how much you would like released to Carney Construction.\nAny remaining funds will be placed into an escrow account and disbursed once\nthe final amount has been determined.\n\nAs discussed, principal and interest payments begin with the **January 1, 2027\npayment**. Your loan is set up for automatic debit from your Quaint Oak\nchecking account. Please make sure sufficient funds are in the account when\nthe payment is due. If you are transferring funds from another bank, please\nallow enough time for the transfer to be processed and posted before the\npayment is withdrawn.\n\nFor the outstanding compliance items below, I have noted the items we\ndiscussed:\n\n  1. **Evidence of Business Interruption Insurance**\n  2. **Evidence of Business Personal Property Insurance**\n  3. **Evidence of Worker’s Compensation Insurance**  \nPlease provide the quarterly reporting record reflecting the number of\nemployees and the amount being paid.\n\n  4. **Complete listing of all equipment purchased with the Use of Proceeds**  \nFor all equipment valued at **$5,000 or more** , please include the make,\nmodel, and serial number. The equipment list was sent via DocuSign and needs\nto be reviewed and signed.\n\n  5. **Final Lien Release**  \nLien releases have been received for the final payment of **$52,184.44**. If\nthe amount to be paid to Carney Construction differs from $52,184.44, an\nupdated invoice will be required.\n\nPlease let me know if you have any questions.\n\n\n\n**Rose Moran******\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image001.png@01DD80CF.42812B50)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** _ _**\n\n**_ _**\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n  \n  \n__\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C60baff4651c4416cb79508df4f18ad75%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639316639567034275%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=RCcoE9bh647QdOLmYI6gKi77rmuBtsCcEoeeXExu2k4%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C60baff4651c4416cb79508df4f18ad75%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639316639567059101%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=23k6PB2gzxEZnY3%2FEL%2FH9z%2BtAg7RYnqY7h5FfCpKVkE%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD80CF.42812B50)**__\n\n\n\n"
+      },
+      "bodyPreview": "Ro,\r\nFinal Lien Release - Carney has provided the updated invoice for 51,184.44 - this is to account for my overpayment to them. Do we need any more update in any other document from Carney ? There are still open items from Carney which should be addresse",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJi59bSAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-03T03:28:41Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJi59bSAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Smash District Compliance and Final Payment Update"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-2QAAAA==",
+      "subject": "RE: Smash District Compliance and Final Payment Update",
+      "body": {
+        "contentType": "html",
+        "content": "Good morning Bharath\n\n\n\n\n\nAttached are the insurance clauses for each type of insurances and how they\nshould be listed\n\n\n\nBusiness Interruption Insurance - Certificate Holder Lenders Loss Payee\n\n\n\nQuaint Oak Bank ISAOA/ATIMA\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\n\n\nThank you\n\n\n\nRo\n\n** **\n\n** **\n\n**Rose Moran******\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image001.png@01DD82FE.B857AA80)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** _ _**\n\n**_ _**\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n  \n  \n__\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C3d14bc63ed1543dfbd7608df514069c5%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319009512787900%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ASa%2F155EvkqKUeEKyHV5cr4tqrcirwJaIbtaGB0cMPM%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C3d14bc63ed1543dfbd7608df514069c5%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319009512807295%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Ur8sAbAPxCebJVP8Qw0Mzx1Tn3CQPdEnsMkXTILpRmo%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD82FE.B857AA80)**__\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Wednesday, December 2, 2026 10:29 PM  \n**To:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Cc:** Steven Willard <swillard@quaintoak.com>  \n**Subject:** Re: Smash District Compliance and Final Payment Update\n\n\n\nRo,\n\nFinal Lien Release - Carney has provided the updated invoice for 51,184.44 -\nthis is to account for my overpayment to them. Do we need any more update in\nany other document from Carney ? There are still open items from Carney which\nshould be addressed by end of this week. Waiting on those before releasing the\npayment.\n\n\n\nBusiness Interruption and BPP insurance documents - will send it by Friday.\nAnything specific need to added related to bank ?\n\n\n\nWorker Comp insurance - this will be updated by state once we file the next\nquarter report.\n\n\n\nEquipment purchase - I have approved the docusign. I have couple more items\nand will upload them in a couple of days.\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Sent:** Monday, November 30, 2026 11:32 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Subject:** Smash District Compliance and Final Payment Update\n\n\n\nHi Bharath,\n\nBelow are the compliance items needed to close out the project and release the\nremaining loan funds. At this time, **$73,179.91** remains available, with\n**$52,184.44** still owed to Carney Construction.\n\nPlease let me know how much you would like released to Carney Construction.\nAny remaining funds will be placed into an escrow account and disbursed once\nthe final amount has been determined.\n\nAs discussed, principal and interest payments begin with the **January 1, 2027\npayment**. Your loan is set up for automatic debit from your Quaint Oak\nchecking account. Please make sure sufficient funds are in the account when\nthe payment is due. If you are transferring funds from another bank, please\nallow enough time for the transfer to be processed and posted before the\npayment is withdrawn.\n\nFor the outstanding compliance items below, I have noted the items we\ndiscussed:\n\n  1. **Evidence of Business Interruption Insurance**\n  2. **Evidence of Business Personal Property Insurance**\n  3. **Evidence of Worker’s Compensation Insurance**  \nPlease provide the quarterly reporting record reflecting the number of\nemployees and the amount being paid.\n\n  4. **Complete listing of all equipment purchased with the Use of Proceeds**  \nFor all equipment valued at **$5,000 or more** , please include the make,\nmodel, and serial number. The equipment list was sent via DocuSign and needs\nto be reviewed and signed.\n\n  5. **Final Lien Release**  \nLien releases have been received for the final payment of **$52,184.44**. If\nthe amount to be paid to Carney Construction differs from $52,184.44, an\nupdated invoice will be required.\n\nPlease let me know if you have any questions.\n\n\n\n**Rose Moran**\n\nCommercial Relationship Administrator\n\n![quaint oak bank logo](cid:image001.png@01DD82FE.B857AA80)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966\n\nNMLS 815841  \nO: 267 504-4398\n\n[rmoran@quaintoak.com](mailto:rmoran@quaintoak.com)\n\n\n\n**_Upcoming Out-Of Office_**\n\n** **\n\n** **\n\n**Your financial security is our top priority**. Be cautious of unsolicited\nrequests for personal information. If you receive any unexpected or suspicious\ncommunication claiming to be from Quaint Oak Bank, do not provide any\ninformation to the requester. Instead, contact us immediately at\n**866.795.4499**.\n\n\n\n\n\n**Visit Us Online\nat******[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C3d14bc63ed1543dfbd7608df514069c5%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319009512818360%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=sJ9WJeO6rjFAanmM1JMWCgPOGGtYTGj9cKI4B9GBCSg%3D&reserved=0)\n\n\n\n[Please Click here to transfer Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrb90815687dbe48219e1527ff3700f1ad&data=05%7C02%7C%7C3d14bc63ed1543dfbd7608df514069c5%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319009512840686%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=AjNAKLBaf5Kx9wyz9gNZ%2BkPgTbGQfDlXRpCCjYT2fkU%3D&reserved=0)\n\n\n\n**![](cid:image002.png@01DD82FE.B857AA80)**\n\n\n\n"
+      },
+      "bodyPreview": "Good morning Bharath\r\n\r\n\r\nAttached are the insurance clauses for each type of insurances and how they should be listed\r\n\r\nBusiness Interruption Insurance - Certificate Holder Lenders Loss Payee\r\n\r\nQuaint Oak Bank ISAOA/ATIMA\r\n501 Knowles Avenue\r\nSouthampt",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFF%2F2QAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "RMoran@quaintoak.com",
+          "name": "Rosemarie Moran"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T13:22:31Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": true,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFF%2F2QAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Smash District Compliance and Final Payment Update"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFF-3wAAAA==",
+      "subject": "Reminder: Complete with Docusign: 2026-2027 Docs to Bind",
+      "body": {
+        "contentType": "html",
+        "content": "| | ![](https://na2.docusign.net/Member/Image.aspx?i=logo&l=dd774b84-f96d-484e-8d13-8bae208890fb)  \n---  \n| ![](https://docucdn-a.akamaihd.net/olive/images/2.98.0/email/iconSign.png)|\n\n# Insurance Allies Service sent you a document to review and sign.  \n  \n---  \n| [Review Documents\n](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fna2.docusign.net%2FSigning%2FEmailStart.aspx%3Fa%3D4fc5d855-b393-8154-8232-dad18b18464f%26etti%3D33%26acct%3D4dff11be-8d84-488e-bd90-a2ad4cd8e0ff%26er%3D00feea4e-b9fd-8879-8248-344a17123e04%26ensd%3DOlmiHSbJ0eI9ZkG%25252fXULDapMoUSgOznxOVQP4qPtV4bNTG4IDc%25252fa8rMsFEfcIvkvLS1mDdEIfT3%25252f55JgHQSG2SXEnGNQUwSmpLD%25252fZ0VLO%25252fVOyGeIbP1ZD1A1Eouys2amWa%25252fvrXzE9P8yKG8EA0Q60tZzRBMpt1VDVndLP5uw5HLtdqeBFBRqrWU6O%25252fhFDKsHh&data=05%7C02%7C%7Cb68741cc59b94729e7d708df5147c5b7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319040826960881%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=BcKUuCjqCH0BLM8%2Bb0xPY6za8NBYB2RClT8tabrX9r4%3D&reserved=0)  \n---  \n  \n|\n\n## Insurance Allies Service\n\nService@insuranceallies.com  \n---  \nBharath Mysore,  \n  \nComplete with Docusign: 2026-2027 ACORD 125 (Operational).pdf, 2026-2027 ACORD\n126 (Operational).pdf, 2026-2027 ACORD 131 (Operational).pdf, 2026-2027 ACORD\n140 (Operational).pdf, Excess Diligence Forms.pdf, Prop Diligence Forms.pdf,\nKinsale NKL.pdf  \n  \nThank You, Insurance Allies Service  \n  \n  \n| Powered by | ![Docusign](https://docucdn-a.akamaihd.net/olive/images/2.98.0/email/emailLogo.png)  \n---|---  \n  \n## Do Not Share This Email\n\n  \nThis email contains a secure link to Docusign. Please do not share this email,\nlink, or access code with others.  \n\n## Alternate Signing Method\n\n  \nVisit Docusign.com, click 'Access Documents', and enter the security code:  \n4FC5D855B39381548232DAD18B18464F2 Copyright © 2026 Docusign, Inc. All rights\nreserved. 221 Main Street, Suite 1550 San Francisco, CA 94105This message was\nsent to you by Insurance Allies Service who is using the Docusign Electronic\nSignature Service. If you would rather not receive email from this sender you\nmay contact the sender with your request.[Contact\nUs](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsupport.docusign.com%2Fs%2FcontactSupport%3Flanguage%3Den_US&data=05%7C02%7C%7Cb68741cc59b94729e7d708df5147c5b7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319040826980162%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=qTUpRA%2BxHAt4gPCF3frvDKF4gXiq%2BAKgo%2FJ8B1ngOZI%3D&reserved=0)\n[Terms of\nUse](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.docusign.com%2Flegal%2Fterms-\nand-\nconditions&data=05%7C02%7C%7Cb68741cc59b94729e7d708df5147c5b7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319040826991257%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=VsN8CV%2BedV1ypciKwtbxua3uU3qGf6O1GH5bvy1L3uo%3D&reserved=0)\n[Privacy](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.docusign.com%2Fprivacy&data=05%7C02%7C%7Cb68741cc59b94729e7d708df5147c5b7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319040827002121%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2F0s2nNOy%2BFd6EDprvKF4wM0xK0cNXaZXGO%2Fjt1PuS%2FE%3D&reserved=0)\n[Support](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsupport.docusign.com%2F&data=05%7C02%7C%7Cb68741cc59b94729e7d708df5147c5b7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319040827012831%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=wGIRlqH1K6GVxkmgUIN0w01Y8yRKk1cbpicUTkfalDI%3D&reserved=0)\n[Report\nEmail](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fprotect.docusign.net%2Freport-\nabuse%3Fe%3DAUtomjpFak9GlbPL0zFFi13eRoJEOdpegmDID3bcDMj77y7EOQf7pPckiCGpQ0PiFAECe-\nRgvWX8mvPCcyjfAxIsps4DaCPR7OxaY2Mnb44AmY1BZI_PQVSk3WuH1gXLcaRZZLLRFjrA4NGVazDC0Bh7YAF3yCO4x7HCHWSsPX95z3VPT0MgmyZr641rIOsc8IND6DuYZ9UlCI_piXAfabU4CPE9CrREQEmYaaghYuRAxVvUspYBauaLEK84_5LKgkL8vlp9O4HgMknJ0Xhi4UYMmuxflBDnGIEAiHSykauuaOUzgmDujj7i_Ni4aUIsR8eYTVVjG9RrBhwUbXNtu59-2OiZZgRbaBvO-\nyG1smqoYEijpyiooZ2m4n9ohoK8Hxj8g-loASK4sg-2NtkGVSy1uWDHQAcHTR13_ECZQEKowiOhUs5EcPx6rbWk4sAt4eMmOb9RadzFt17c4rysluEtXOJTjjvMLFxPtOHfkcLD%26lang%3Den&data=05%7C02%7C%7Cb68741cc59b94729e7d708df5147c5b7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319040827024426%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=oK3YVpC%2Bt9f2D%2BiPXzafmcW4tsz%2F%2BgVsMCSAW2y%2Bilc%3D&reserved=0)[Download\nthe Docusign\nApp](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.docusign.com%2Ffeatures-\nand-\nbenefits%2Fmobile%3Futm_campaign%3DGBL_XX_DBU_UPS_2211_SignNotificationEmailFooter%26utm_medium%3Dproduct%26utm_source%3Dpostsend&data=05%7C02%7C%7Cb68741cc59b94729e7d708df5147c5b7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319040827036191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=sMWks3zTD4kpc7w4vMlIZPja%2FswMT10GUJYsTe4%2BIaM%3D&reserved=0)  \n![](https://2jxqrkdd.r.us-\neast-2.awstrack.me/I0/010f01a23c41df2c-31e442d8-4144-4274-91c4-488ebe3171f9-000000/-8etRQ6B3trFovjFVe210c3WMkA=258)\n\n"
+      },
+      "bodyPreview": "Insurance Allies Service sent you a document to review and sign.\r\nReview Documents\r\nInsurance Allies Service\r\nService@insuranceallies.com\r\nBharath Mysore,\r\n\r\nComplete with Docusign: 2026-2027 ACORD 125 (Operational).pdf, 2026-2027 ACORD 126 (Operational).",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFF%2F3wAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "dse_na2@docusign.net",
+          "name": "Insurance Allies Service via Docusign"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T14:14:42Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFF%2F3wAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Reminder: Complete with Docusign: 2026-2027 Docs to Bind"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjFGfcQAAAA==",
+      "subject": "Snohomish County PUD Payment Receipt",
+      "body": {
+        "contentType": "html",
+        "content": "![](https://www.snopud.com/wp-\ncontent/uploads/2022/05/email_paymentlogo_1121.jpg)  \n\n* * *\n\nDear Valued Customer,Thank you for your payment.| Account Number|\nConfirmation| Payment Time| Amount  \n---|---|---|---  \n222970568| 40885309120326| 12/3/2026 10:19:06 AM| $115.84  \n  \nPaid via ******6645\n\nFor more information, please log in to\n[my.snopud.com](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fkgheng35.r.us-\nwest-2.awstrack.me%2FL0%2Fhttps%3A%252F%252Fmy.snopud.com%2F1%2F010101a23d21abe6-7e91f357-a5e8-47dc-8257-f05808913671-000000%2FMpjoBZZgjel0li5GvsROt6GxTu0%3D474&data=05%7C02%7C%7Cf26676ce7fcc4df9b22208df5169eb69%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319187488944029%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=G0lmGJkBjBn%2FRJVMSGXhKCeFM3w8ZIbG1hTAQIOlfEw%3D&reserved=0)\n\n* * *\n\nThis email is from an unmonitored mailbox, please do not reply as it will not\nbe seen.  \nFor questions:\n\n  * **Residential Customers:** Please email [customerservice@snopud.com](mailto:customerservice@snopud.com \"Email customerservice@snopud.com\") or call us at (425) 783-1000. \n  * **Business/Commercial Customers:** Please email [bsr@snopud.com](mailto:bsr@snopud.com \"Email bsr@snopud.com\") or call us at (425) 783-1012. \n\n  \n  \n  \nClick\n[here](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fkgheng35.r.us-\nwest-2.awstrack.me%2FL0%2Fhttps%3A%252F%252Fmy.snopud.com%252FTcpa%252FUnsubscribe%253Ftoken%3DNGtqmO2AesR7DExL2ve%25252BeCtyqbKt8LAsIRoWZ8qTdg8%25253D%2526sent%3D202612031206%2F1%2F010101a23d21abe6-7e91f357-a5e8-47dc-8257-f05808913671-000000%2FLTjOqmKDKyL0VhOMCEK-\nGg8kVec%3D474&data=05%7C02%7C%7Cf26676ce7fcc4df9b22208df5169eb69%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319187488970124%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=7nTfRFa0JVTXM4JN5dq094s%2B9ddvTh6T5qWLi1KS908%3D&reserved=0)\nto update or unsubscribe from communications.![](https://kgheng35.r.us-\nwest-2.awstrack.me/I0/010101a23d21abe6-7e91f357-a5e8-47dc-8257-f05808913671-000000/8N6yVLqfXPekv-B4kLFy1Z3YSTE=474)\n\n"
+      },
+      "bodyPreview": "________________________________\r\n\r\nDear Valued Customer,\r\n\r\nThank you for your payment.\r\n\r\nAccount Number  Confirmation    Payment Time    Amount\r\n222970568       40885309120326  12/3/2026 10:19:06 AM   $115.84\r\n\r\nPaid via ******6645\r\n\r\nFor more inform",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfcQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "myaccount@snopud.com",
+          "name": "myaccount@snopud.com"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-12-03T18:19:09Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfcQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Snohomish County PUD Payment Receipt"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAAgAAAA==",
+      "subject": "Fw: You have an invoice waiting (#000335)",
+      "body": {
+        "contentType": "html",
+        "content": "  \n\n  \n\nSent via the Samsung Galaxy S26 Ultra, an AT&T 5G smartphone  \nGet [Outlook for\nAndroid](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FAAb9ysg&data=05%7C02%7C%7Cef095b6f391647303ebb08df5176e60a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319243238856258%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=KuR8wOYO9WDj1VRH9bgCz8jzBvQdWIb%2FjtHtoEL%2FZyI%3D&reserved=0)\n\n* * *\n\n**From:** PC RECYCLE <messenger@messaging.squareup.com>  \n**Sent:** Thursday, 03 December 2026 10:03:53  \n**To:** divya83bkmn@outlook.com <divya83bkmn@outlook.com>  \n**Subject:** You have an invoice waiting (#000335)\n\n\n\nPC RECYCLE sent a reminder for invoice #000335 November 25, 2026 to you.\n\n| | | | | ![Image](https://clinton-production-f.squarecdn.com/default-merchant-logo.png)  \n---  \n| PC RECYCLE  \n---  \n| | | Invoice Reminder  \n---  \n  \n* * *\n\n| | | $170.00  \n---  \n| Overdue since November 30, 2026  \n---  \n| [Pay\nInvoice](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fa.squareupmessaging.com%2FCL0%2Fhttps%3A%252F%252Fapp.squareup.com%252Fpay-\ninvoice%252Finvtmp%3A6a89af31-1fea-4e3a-a2c3-34b218529833%2F1%2F010101a23d13bc85-04746f39-e6a4-4abe-99d2-effda09bd5f5-000000%2FUGQvLq_Knl2XPlD0oaNYQizJJv_BnD0crsGyARRcrPI%3D452&data=05%7C02%7C%7Cef095b6f391647303ebb08df5176e60a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319243238877392%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=gETQeNdCNLIzSUMWi18d%2F02rZT52OQetFK4CjZyMjEU%3D&reserved=0)  \n---  \n| November 25, 2026  \n---  \n| Invoice #000335  \n---  \n| November 30, 2026  \n---  \n| Customer  \n---  \n| Divya Mahalingaiah  \n---  \n| iSMASH  \n---  \n| [divya83bkmn@outlook.com](mailto:divya83bkmn@outlook.com)  \n---  \n| (425) 922-6029  \n---  \n| 607 SE Everett Mall Way  \n---  \n| Suite #1  \n---  \n| Everett, WA 98208  \n---  \n|  \n---  \n| Date of service  \n---  \n| November 25, 2026  \n---  \n| [Download Invoice\nPDF](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fa.squareupmessaging.com%2FCL0%2Fhttps%3A%252F%252Fsquareup.com%252Finvoices%252Fattachments%252Fdownload%252Fpdf%252Finvoice%253Ftoken%3DeyJhbGciOiJIUzI1NiJ9.eyJpbnZvaWNlX3Rva2VuIjoiaW52OjAtQ2hDMmhZTUdteHJwWHZhSUZHRkx1NWNjRUpZTyIsInNlZWQiOiIyMDI2LTEyLTAzIDE4OjAzOjUwICswMDAwIn0.QX78ZowucSd2-eAIZn_pdIZfC-\nwWDt1tT4ULWu6ioIc%2526inline%3Dtrue%2F1%2F010101a23d13bc85-04746f39-e6a4-4abe-99d2-effda09bd5f5-000000%2FFSAMToSKgC00CzaUgKnvjnwMFuIaMIatR5fgvxBFw1w%3D452&data=05%7C02%7C%7Cef095b6f391647303ebb08df5176e60a%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319243238888982%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YEfE50TUuoI77xjT2Qq0L3sDlcXy55G9PWk43iQOHHs%3D&reserved=0)  \n---  \n| Message  \n---  \n| We appreciate your business.  \n---  \n| | | Invoice summary  \n---  \n| **Recycling Fridge/Freezer or A/C**|  $90.00  \n---|---  \n($45.00 ea.) x 2|  \n|  \n|  \n**Recycling Batteries**|  $80.00  \n($10.00/lb) x 8.000 lb|  \nAlkaline, Li-ion, NiMH, Nicad, etc.|  \n|  \n|  \n|  \nSubtotal| $170.00  \n|  \nTotal Due| $170.00  \n|  \n---  \n| | | PC RECYCLE  \n---  \n| [info@pcrecycle.net](mailto:info@pcrecycle.net)  \n---  \n| (425) 881-4444  \n---  \n| Please contact PC RECYCLE about its privacy practices.  \n---  \n![](https://d1g145x70srn7h.cloudfront.net/images/email/jewel-grey-22.png)  \n  \n![](http://a.squareupmessaging.com/CI0/010101a23d13bc85-04746f39-e6a4-4abe-99d2-effda09bd5f5-000000/OHNFptA_8KcKGJWqFiFID5OVtoI11b8WXrrHn1xYQIQ=452)\n\n"
+      },
+      "bodyPreview": "Sent via the Samsung Galaxy S26 Ultra, an AT&T 5G smartphone\r\nGet Outlook for Android\r\n________________________________\r\nFrom: PC RECYCLE <messenger@messaging.squareup.com>\r\nSent: Thursday, 03 December 2026 10:03:53\r\nTo: divya83bkmn@outlook.com <divya",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAAgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "Divya83bkmn@outlook.com",
+          "name": "Divya Mahalingaiah"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T19:52:04Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAAgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Fw: You have an invoice waiting (#000335)"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAAwAAAA==",
+      "subject": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA ",
+      "body": {
+        "contentType": "html",
+        "content": "Good morning Katie.\n\n\n\nMarius just confirmed with me that you are ready to have your fire alarm\nsystem monitored.\n\n\n\nCan you please confirm to me via email that you would like this account\nactive.\n\n\n\nThank you and please let me know if you have any questions.\n\n\n\n____\n\n**![Logo\n\nDescription automatically generated](cid:image001.png@01DD831D.68E37410)**|\n**Dianna Williams  \n** Office Manager  \n  \n**Bay Alarm Company  \n** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n(425) 595-3953  \n  \n  \n****** **  \n---|---  \n  \n\n\n\n\n**From:** katie@motionpg.com <katie@motionpg.com>  \n**Sent:** Monday, October 12, 2026 1:00 PM  \n**To:** Williams, Dianna <Dianna.Williams@bayalarm.com>  \n**Cc:** 'ALEX JO' <ALEX@nwprime.com>; 'Bharath Mysore'\n<bharathkumarmn@hotmail.com>  \n**Subject:** [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA\n\n\n\n| This email originated from **outside** of the organization. If this email\nappears to be from a Bay Alarm employee it is likely a phishing attempt. Do\nnot click links or open attachments unless you recognize the sender and know\nthe content is safe. You can forward this email to\n[bass@bayalarm.com](mailto:bass@bayalarm.com) to have us check if it is safe.|  \n---|---|---  \n  \n\n\nThe tenant has requested that the monitoring service be delayed until they\nopen for business.\n\n\n\nThey will reach out once the monitoring shall commence. Please hold billing\nfor the account at this time.\n\n\n\nThank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** Williams, Dianna\n<[Dianna.Williams@bayalarm.com](mailto:Dianna.Williams@bayalarm.com)>  \n**Sent:** Monday, October 5, 2026 4:58 PM  \n**To:** [katie@motionpg.com](mailto:katie@motionpg.com)  \n**Subject:** 607 SE Everett Mall Way #1, Everett, WA\n\n\n\nGood afternoon Katie.\n\n\n\nThank you for reaching out and notifying us with your request regarding\nmonitoring at this location.\n\n\n\nI would like to express my concerns with suspending monitoring as this is your\n_Fire Alarm System._ Cancelling the monitoring would remove all notifications\nin the event of a fire. Without notifications we will not know to contact the\nfire department if an alarm should occur.  I would recommend that you inquire\nwith your insurance company as well, as previous experience has shown that it\nmight be a requirement of coverage.\n\n\n\nThank you Katie, and please let me know how I can further assist you.  \n\n\n\n\n\n\n\n_ _\n\n**![Logo\n\nDescription automatically\ngenerated](cid:image001.png@01DD831D.68E37410)******| **Dianna Williams  \n** Office Manager  \n  \n**Bay Alarm Company  \n** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n(425) 595-3953****** **  \n---|---  \n  \n\n\n\n\n"
+      },
+      "bodyPreview": "Good morning Katie.\r\n\r\nMarius just confirmed with me that you are ready to have your fire alarm system monitored.\r\n\r\nCan you please confirm to me via email that you would like this account active.\r\n\r\nThank you and please let me know if you have any questi",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAAwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "Dianna.Williams@bayalarm.com",
+          "name": "Williams, Dianna"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "katie@motionpg.com",
+            "name": "katie@motionpg.com"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "ALEX@nwprime.com",
+            "name": "'ALEX JO'"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "'Bharath Mysore'"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T19:57:16Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAAwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA "
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGABQAAAA==",
+      "subject": "Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "body": {
+        "contentType": "html",
+        "content": "That is correct.  The invoices for monitoring should go directly to the tenant\nThey are copied on this email and will be reaching out to update the contact\ninformation and billing information.\n\n  \n\nThank you.\n\n  \n\nKatie Kalamakis\n\n  \n\n> On Dec 3, 2026, at 11:57 AM, Williams, Dianna <Dianna.Williams@bayalarm.com>\n> wrote:  \n>  \n>\n\n> ﻿\n>\n> Good morning Katie.\n>\n>  \n>\n> Marius just confirmed with me that you are ready to have your fire alarm\n> system monitored.\n>\n>  \n>\n> Can you please confirm to me via email that you would like this account\n> active.\n>\n>  \n>\n> Thank you and please let me know if you have any questions.\n>\n>  \n>\n> ____\n>\n> **< image001.png>**| **Dianna Williams  \n> ** Office Manager  \n>  \n> **Bay Alarm Company  \n> ** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n> (425) 595-3953  \n>  \n>  \n> ****** **  \n> ---|---  \n>  \n>  \n>\n>  \n>\n> **From:** katie@motionpg.com <katie@motionpg.com>  \n> **Sent:** Monday, October 12, 2026 1:00 PM  \n> **To:** Williams, Dianna <Dianna.Williams@bayalarm.com>  \n> **Cc:** 'ALEX JO' <ALEX@nwprime.com>; 'Bharath Mysore'\n> <bharathkumarmn@hotmail.com>  \n> **Subject:** [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA\n>\n>  \n>\n> | This email originated from **outside** of the organization. If this email appears to be from a Bay Alarm employee it is likely a phishing attempt. Do not click links or open attachments unless you recognize the sender and know the content is safe. You can forward this email to [bass@bayalarm.com](mailto:bass@bayalarm.com) to have us check if it is safe.|   \n> ---|---|---  \n>  \n>  \n>\n> The tenant has requested that the monitoring service be delayed until they\n> open for business.\n>\n>  \n>\n> They will reach out once the monitoring shall commence. Please hold billing\n> for the account at this time.\n>\n>  \n>\n> Thank you.\n>\n>  \n>\n> Katie Kalamakis\n>\n> **Motion Property Group**\n>\n> 425-890-4682\n>\n> [katie@motionpg.com](mailto:katie@motionpg.com)\n>\n>  \n>\n> **From:** Williams, Dianna\n> <[Dianna.Williams@bayalarm.com](mailto:Dianna.Williams@bayalarm.com)>  \n> **Sent:** Monday, October 5, 2026 4:58 PM  \n> **To:** [katie@motionpg.com](mailto:katie@motionpg.com)  \n> **Subject:** 607 SE Everett Mall Way #1, Everett, WA\n>\n>  \n>\n> Good afternoon Katie.\n>\n>  \n>\n> Thank you for reaching out and notifying us with your request regarding\n> monitoring at this location.\n>\n>  \n>\n> I would like to express my concerns with suspending monitoring as this is\n> your _Fire Alarm System._ Cancelling the monitoring would remove all\n> notifications in the event of a fire. Without notifications we will not know\n> to contact the fire department if an alarm should occur.  I would recommend\n> that you inquire with your insurance company as well, as previous experience\n> has shown that it might be a requirement of coverage.\n>\n>  \n>\n> Thank you Katie, and please let me know how I can further assist you.  \n>\n>  \n>\n>  \n>\n>  \n>\n> _ _\n>\n> **< image001.png>******| **Dianna Williams  \n> ** Office Manager  \n>  \n> **Bay Alarm Company  \n> ** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n> (425) 595-3953****** **  \n> ---|---  \n>  \n>  \n>\n>  \n\n"
+      },
+      "bodyPreview": "That is correct.  The invoices for monitoring should go directly to the tenant  They are copied on this email and will be reaching out to update the contact information and billing information.\r\n\r\nThank you.\r\n\r\nKatie Kalamakis\r\n\r\nOn Dec 3, 2026, at 11:57 ",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGABQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "katie@motionpg.com",
+          "name": "Katie Kalamakis"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "Dianna.Williams@bayalarm.com",
+            "name": "Dianna Williams"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "alex@nwprime.com",
+            "name": "ALEX JO"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T20:18:54Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGABQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjFHmTAAAAA==",
+      "subject": "Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Dianna,\n\nNeed to update contact details for active monitoring. Can you let me know the\nprocedure.\n\n  \n\nThanks\n\nBharath\n\n* * *\n\n**From:** Katie Kalamakis <katie@motionpg.com>  \n**Sent:** Thursday, December 3, 2026 12:18 PM  \n**To:** Dianna Williams <Dianna.Williams@bayalarm.com>  \n**Cc:** ALEX JO <alex@nwprime.com>; Bharath Mysore\n<bharathkumarmn@hotmail.com>  \n**Subject:** Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA\n\n\n\nThat is correct.  The invoices for monitoring should go directly to the tenant\nThey are copied on this email and will be reaching out to update the contact\ninformation and billing information.\n\n  \n\nThank you.\n\n  \n\nKatie Kalamakis\n\n  \n\n> On Dec 3, 2026, at 11:57 AM, Williams, Dianna <Dianna.Williams@bayalarm.com>\n> wrote:  \n>  \n>\n\n> ﻿\n>\n> Good morning Katie.\n>\n>  \n>\n> Marius just confirmed with me that you are ready to have your fire alarm\n> system monitored.\n>\n>  \n>\n> Can you please confirm to me via email that you would like this account\n> active.\n>\n>  \n>\n> Thank you and please let me know if you have any questions.\n>\n>  \n>\n> ____\n>\n> **< image001.png>**| **Dianna Williams  \n> ** Office Manager  \n>  \n> **Bay Alarm Company  \n> ** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n> (425) 595-3953  \n>  \n>  \n> ****** **  \n> ---|---  \n>  \n>  \n>\n>  \n>\n> **From:** katie@motionpg.com <katie@motionpg.com>  \n> **Sent:** Monday, October 12, 2026 1:00 PM  \n> **To:** Williams, Dianna <Dianna.Williams@bayalarm.com>  \n> **Cc:** 'ALEX JO' <ALEX@nwprime.com>; 'Bharath Mysore'\n> <bharathkumarmn@hotmail.com>  \n> **Subject:** [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA\n>\n>  \n>\n> | This email originated from **outside** of the organization. If this email appears to be from a Bay Alarm employee it is likely a phishing attempt. Do not click links or open attachments unless you recognize the sender and know the content is safe. You can forward this email to [bass@bayalarm.com](mailto:bass@bayalarm.com) to have us check if it is safe.|   \n> ---|---|---  \n>  \n>  \n>\n> The tenant has requested that the monitoring service be delayed until they\n> open for business.\n>\n>  \n>\n> They will reach out once the monitoring shall commence. Please hold billing\n> for the account at this time.\n>\n>  \n>\n> Thank you.\n>\n>  \n>\n> Katie Kalamakis\n>\n> **Motion Property Group**\n>\n> 425-890-4682\n>\n> [katie@motionpg.com](mailto:katie@motionpg.com)\n>\n>  \n>\n> **From:** Williams, Dianna\n> <[Dianna.Williams@bayalarm.com](mailto:Dianna.Williams@bayalarm.com)>  \n> **Sent:** Monday, October 5, 2026 4:58 PM  \n> **To:** [katie@motionpg.com](mailto:katie@motionpg.com)  \n> **Subject:** 607 SE Everett Mall Way #1, Everett, WA\n>\n>  \n>\n> Good afternoon Katie.\n>\n>  \n>\n> Thank you for reaching out and notifying us with your request regarding\n> monitoring at this location.\n>\n>  \n>\n> I would like to express my concerns with suspending monitoring as this is\n> your _Fire Alarm System._ Cancelling the monitoring would remove all\n> notifications in the event of a fire. Without notifications we will not know\n> to contact the fire department if an alarm should occur.  I would recommend\n> that you inquire with your insurance company as well, as previous experience\n> has shown that it might be a requirement of coverage.\n>\n>  \n>\n> Thank you Katie, and please let me know how I can further assist you.  \n>\n>  \n>\n>  \n>\n>  \n>\n> _ _\n>\n> **< image001.png>******| **Dianna Williams  \n> ** Office Manager  \n>  \n> **Bay Alarm Company  \n> ** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n> (425) 595-3953****** **  \n> ---|---  \n>  \n>  \n>\n>  \n\n"
+      },
+      "bodyPreview": "Hi Dianna,\r\nNeed to update contact details for active monitoring. Can you let me know the procedure.\r\n\r\nThanks\r\nBharath\r\n________________________________\r\nFrom: Katie Kalamakis <katie@motionpg.com>\r\nSent: Thursday, December 3, 2026 12:18 PM\r\nTo: Dianna Wi",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFHmTAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "katie@motionpg.com",
+            "name": "Katie Kalamakis"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "Dianna.Williams@bayalarm.com",
+            "name": "Dianna Williams"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-03T21:27:41Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFHmTAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjFGfeAAAAA==",
+      "subject": "A debit was posted to your account",
+      "body": {
+        "contentType": "html",
+        "content": "| | ![Quaint Oak Bank](https://urldefense.com/v3/__https://23586174.fs1.hubspotusercontent-na1.net/hubfs/23586174/Branding*20Assets/QO-Bank-MemberFDIC-FullColor-Logo.png__;JQ!!P9vvK-4S!lASAwfX3UW1kmLRl_wjIdTCeYQrFoBbjX4r053U6ubzTENCurjjI_HBAuTNTljjhcXVJOXfA9ZBrhy-80ggO5lp4$)  \n---  \n|  \n---  \n| Account Number ending *1461  \n  \nTransaction Date - Dec 03, 2026  \nTransaction Amount - $5.00  \n  \nA debit transaction on your account *1461 was posted on Dec 03, 2026.  \nThank you for your business!  \nSincerely,  \nYour Quaint Oak Bank Team  \n  \n---  \n---  \n| Need to get in touch? Visit our contact us page for multiple ways to\nconnect. Please do not reply to this email, as email replies are not\nmonitored.©2024 Quaint Oak Bank. All rights reserved.Quaint Oak Bank will\nnever send unsolicited emails asking customers to provide, update or verify\ntheir personal or account information, such as passwords, Tax IDs, PINs, card\nnumbers, or other confidential information. As always, Quaint Oak Bank\nrespects your privacy. To learn more, visit\n[https://www.quaintoak.com/privacy/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2Fprivacy%2F&data=05%7C02%7C%7Cd12b500ef4624dbdda3e08df518509ff%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319303983828254%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=iZ613kdtR3ffQOOf4VAbMNbcminLQ0f7ydF4hywmH9Y%3D&reserved=0).  \n---\n\n"
+      },
+      "bodyPreview": "Account Number ending *1461\r\n\r\nTransaction Date - Dec 03, 2026\r\nTransaction Amount - $5.00\r\n\r\nA debit transaction on your account *1461 was posted on Dec 03, 2026.\r\nThank you for your business!\r\nSincerely,\r\nYour Quaint Oak Bank Team\r\nNeed to get in touch?",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfeAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "alerts@quaintoak.com",
+          "name": "Quaint Oak Bank"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-12-03T21:33:18Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfeAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "A debit was posted to your account"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjFGfegAAAA==",
+      "subject": "Transaction occurred above the set threshold",
+      "body": {
+        "contentType": "html",
+        "content": "| | ![Quaint Oak Bank](https://urldefense.com/v3/__https://23586174.fs1.hubspotusercontent-na1.net/hubfs/23586174/Branding*20Assets/QO-Bank-MemberFDIC-FullColor-Logo.png__;JQ!!P9vvK-4S!lASAwfX3UW1kmLRl_wjIdTCeYQrFoBbjX4r053U6ubzTENCurjjI_HBAuTNTljjhcXVJOXfA9ZBrhy-80ggO5lp4$)  \n---  \n|  \n---  \n| Account Number ending *1461  \n  \nTransaction Date - Dec 03, 2026  \nTransaction Amount - $445.00  \nTransaction Description - Zelle Siarhei Kirylka 844-776-9594  \n  \nA transaction was posted to account *1461 that exceeded the set threshold of\n$10.00 on Dec 03, 2026.  \nThank you for your business!  \nSincerely,  \nYour Quaint Oak Bank Team  \n  \n---  \n---  \n| Need to get in touch? Visit our contact us page for multiple ways to\nconnect. Please do not reply to this email, as email replies are not\nmonitored.©2024 Quaint Oak Bank. All rights reserved.Quaint Oak Bank will\nnever send unsolicited emails asking customers to provide, update or verify\ntheir personal or account information, such as passwords, Tax IDs, PINs, card\nnumbers, or other confidential information. As always, Quaint Oak Bank\nrespects your privacy. To learn more, visit\n[https://www.quaintoak.com/privacy/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2Fprivacy%2F&data=05%7C02%7C%7Cae77cd13c59e459eebef08df5185bbaf%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319306955077827%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ua7nkCSjBzF8s5hm8DRKi80L1wAh8Dq7U27eEIebHw8%3D&reserved=0).  \n---\n\n"
+      },
+      "bodyPreview": "Account Number ending *1461\r\n\r\nTransaction Date - Dec 03, 2026\r\nTransaction Amount - $445.00\r\nTransaction Description - Zelle Siarhei Kirylka 844-776-9594\r\n\r\nA transaction was posted to account *1461 that exceeded the set threshold of $10.00 on Dec 03, 20",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfegAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "alerts@quaintoak.com",
+          "name": "Quaint Oak Bank"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-12-03T21:38:15Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfegAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Transaction occurred above the set threshold"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjFGfeQAAAA==",
+      "subject": "A debit was posted to your account",
+      "body": {
+        "contentType": "html",
+        "content": "| | ![Quaint Oak Bank](https://urldefense.com/v3/__https://23586174.fs1.hubspotusercontent-na1.net/hubfs/23586174/Branding*20Assets/QO-Bank-MemberFDIC-FullColor-Logo.png__;JQ!!P9vvK-4S!lASAwfX3UW1kmLRl_wjIdTCeYQrFoBbjX4r053U6ubzTENCurjjI_HBAuTNTljjhcXVJOXfA9ZBrhy-80ggO5lp4$)  \n---  \n|  \n---  \n| Account Number ending *1461  \n  \nTransaction Date - Dec 03, 2026  \nTransaction Amount - $445.00  \n  \nA debit transaction on your account *1461 was posted on Dec 03, 2026.  \nThank you for your business!  \nSincerely,  \nYour Quaint Oak Bank Team  \n  \n---  \n---  \n| Need to get in touch? Visit our contact us page for multiple ways to\nconnect. Please do not reply to this email, as email replies are not\nmonitored.©2024 Quaint Oak Bank. All rights reserved.Quaint Oak Bank will\nnever send unsolicited emails asking customers to provide, update or verify\ntheir personal or account information, such as passwords, Tax IDs, PINs, card\nnumbers, or other confidential information. As always, Quaint Oak Bank\nrespects your privacy. To learn more, visit\n[https://www.quaintoak.com/privacy/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2Fprivacy%2F&data=05%7C02%7C%7Ca89f29d371c049501cc408df5185bc02%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319306955315079%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=p3KI7aebgnCgz8xux5oiCaPr%2FBUNJMFhO2XhE1yV7wg%3D&reserved=0).  \n---\n\n"
+      },
+      "bodyPreview": "Account Number ending *1461\r\n\r\nTransaction Date - Dec 03, 2026\r\nTransaction Amount - $445.00\r\n\r\nA debit transaction on your account *1461 was posted on Dec 03, 2026.\r\nThank you for your business!\r\nSincerely,\r\nYour Quaint Oak Bank Team\r\nNeed to get in touc",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfeQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "alerts@quaintoak.com",
+          "name": "Quaint Oak Bank"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-12-03T21:38:15Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfeQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "A debit was posted to your account"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjFGfewAAAA==",
+      "subject": "A withdrawal above your threshold posted to your account",
+      "body": {
+        "contentType": "html",
+        "content": "| | ![Quaint Oak Bank](https://urldefense.com/v3/__https://23586174.fs1.hubspotusercontent-na1.net/hubfs/23586174/Branding*20Assets/QO-Bank-MemberFDIC-FullColor-Logo.png__;JQ!!P9vvK-4S!lASAwfX3UW1kmLRl_wjIdTCeYQrFoBbjX4r053U6ubzTENCurjjI_HBAuTNTljjhcXVJOXfA9ZBrhy-80ggO5lp4$)  \n---  \n|  \n---  \n| Account Number ending *1461  \n  \nTransaction Date - Dec 03, 2026  \nTransaction Amount - $445.00  \n  \nA withdrawal over your set threshold of $10.00 occurred on account *1461.  \nThank you for your business!  \nSincerely,  \nYour Quaint Oak Bank Team  \n  \n---  \n---  \n| Need to get in touch? Visit our contact us page for multiple ways to\nconnect. Please do not reply to this email, as email replies are not\nmonitored.©2024 Quaint Oak Bank. All rights reserved.Quaint Oak Bank will\nnever send unsolicited emails asking customers to provide, update or verify\ntheir personal or account information, such as passwords, Tax IDs, PINs, card\nnumbers, or other confidential information. As always, Quaint Oak Bank\nrespects your privacy. To learn more, visit\n[https://www.quaintoak.com/privacy/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2Fprivacy%2F&data=05%7C02%7C%7Cda91a9143722471f3e5b08df5185bad9%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319306975919649%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jQOZGAkNrq%2F2uRcXeEXiiJPXGCi7GYYIPUHnsDOH4X8%3D&reserved=0).  \n---\n\n"
+      },
+      "bodyPreview": "Account Number ending *1461\r\n\r\nTransaction Date - Dec 03, 2026\r\nTransaction Amount - $445.00\r\n\r\nA withdrawal over your set threshold of $10.00 occurred on account *1461.\r\nThank you for your business!\r\nSincerely,\r\nYour Quaint Oak Bank Team\r\nNeed to get in ",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfewAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "alerts@quaintoak.com",
+          "name": "Quaint Oak Bank"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-12-03T21:38:17Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGfewAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "A withdrawal above your threshold posted to your account"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFAAAAA==",
+      "subject": "Smash District LLC - Signature Requested: Smash District LLC Proposal",
+      "body": {
+        "contentType": "html",
+        "content": "| | | [![Leavitt Recreation & Hospitality Insurance Logo](https://app.wunderite.com/proxy/media/logo/team/ea158441-1dc8-424c-8d28-f31b10cdd889) ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Femail.email.wunderite.com%2Fc%2FeJxczD1uxCAQQOHTQGnx5wEKijS-xzAMwoqxLYKT60e75dbv6SsJAZir5KR9BGuDcVG2pEIFsNEZ1jp7l12Jfi3FEmVLCrLcE6--KhOoolUaVkRHnFWMGgoFDySc4o77sfw9Z-GxT17o6vJIbc77R9gvYTZhNrzvj2Ok3HDgbN9Px9FP4VS75pt65d9k_gMAAP__6bY46A&data=05%7C02%7C%7Cbba3dc10d2fa431c3f0c08df518fe0a1%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319350518915998%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=kBxXQem2jFAUw5TnnwRG7fME9mwNpH2ahtTz4Z9oShY%3D&reserved=0)| \n\n## [Leavitt Recreation & Hospitality Insurance\n](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Femail.email.wunderite.com%2Fc%2FeJxczD1uxCAQQOHTQGnx5wEKijS-\nxzAMwoqxLYKT60e75dbv6SsJAZir5KR9BGuDcVG2pEIFsNEZ1jp7l12Jfi3FEmVLCrLcE6--\nKhOoolUaVkRHnFWMGgoFDySc4o77sfw9Z-GxT17o6vJIbc77R9gvYTZhNrzvj2Ok3HDgbN9Px9FP4VS75pt65d9k_gMAAP__6bY46A&data=05%7C02%7C%7Cbba3dc10d2fa431c3f0c08df518fe0a1%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319350519194740%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=K8gcrQwV%2BRp%2BpuSek84gsQ0ZyEpUO4drGaNUtzr9KzM%3D&reserved=0)\n\n|  \n---|---|---  \n| Hi Bharath,A signature was requested for you to review and sign on **Smash District LLC Proposal** for **Smash District LLC**. This was initiated by **Ashley** at **Leavitt Recreation & Hospitality Insurance**.Bharath- Attached is the revised formal insurance proposal. I know you're working on a tight timeline to get this information to the bank, so I wanted to get it over to you as soon as possible. This is the best quote option we have available based on the coverage changes you've requested. The revised proposal reflects those changes, with one item I want to clarify. I previously misread the outdoor signage coverage form. The quote currently includes $2,500 in outdoor sign coverage, rather than the $25,000 requested. If you would like to increase this limit to $25,000, we can request that adjustment at binding. However, it will result in additional premium, which we would need the carrier to confirm. I did not want to delay getting the proposal to you for the bank while we work through this remaining item. To proceed with binding coverage, we will need the following: Payment Options: • $14,302.67 paid in full (excluding terrorism) • $14,440.67 paid in full (including terrorism) • $3,688.17 down payment (if financing) Required Signed Documents: • Named Insured & Locations • General Liability • Property • Premium Summary / Rejecting Optional Coverages • ACORD 125 & 131 • Terrorism Rejection Forms (3), if applicable • Premium Finance Agreement (if financing) Payment Instructions Payment is required to secure coverage. Please use our secure payment portal: https://leavittrecreation.epaypolicy.com/ 1. Click the payment link above. 2. Enter your business name exactly as it should appear on the payment. 3. Enter your email address. 4. When asked \"Do you have an account number?\", select No. 5. In the Account Number field, enter: 50038 6. Enter your billing ZIP code: 98021 7. Click the blue Add button to manually enter your payment amount. 8. Enter the applicable payment amount. 9. In the Comments/Description box, enter \"Premium Payment\" or \"Down Payment.\" 10\\. Select ACH (bank account) or Credit Card. 11. Enter your payment information and click Complete Payment. A receipt will be emailed to the email address provided. Payment Processing Fees: • ACH: $3.25 • Credit Card: 3.75% Once we receive the required signed documents and payment, we will request that the insurance company issue the policy and provide a binder. Please let me know if you would like to proceed with increasing the outdoor signage coverage to $25,000 so we can address that adjustment at binding. If you have any questions, please feel free to call me. Thank you for allowing Leavitt Recreation & Hospitality Insurance to assist with your insurance needs.| | | [**Review & Sign**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Femail.email.wunderite.com%2Fc%2FeJyUUsuO5CoM_ZrUjhYYY2CRxZVa-Y0rx5gJ6q5UlKJ65vNHST80vZvZHYzPQ0cuIxOp1ouOLmbyPgHmyzJ6hSpF2Bb1qjkXx9GB2AhC4DFf2qghVgtJKnvrKDCj6GxzdlQkRZIBrV65vT79fKxF99b1SW7Xy-u49L7dB__fANMAE2_b941j9ujLAJMsKi_bra39eAiFUFM20cVoUERMdgimiqUkKam4eFBFdOumrW-t6-CnovfeVu7ttg7-eYDwqR5g-lg64N-pB5j2dn85AWQtFtEaoLkYlFRNtgmN9a6U6Kwneme8Jxog-El_bW3X-4Gfj7qDcxbzsUW7lrar9P_77fw-hh92Zttvtb2evH9xDjDd24-V-2P_4h6DD8gePatFozGSQYjBZEU1TryWOpdI1Z3RvkTOYJFj9KKEARVmCTbaHGrBQGqLugySAifiOUnIVuZkoVpk9ay5KtMA9FnD9xL-8PHPBWpiRXYRMwSviYXy7B3T7NkmV5NHl4L6JAETaaykYU4UszD5ki_7OC-8c19eHlfer-uAdrn18x6PK3wb4XcAAAD__ylL3QA&data=05%7C02%7C%7Cbba3dc10d2fa431c3f0c08df518fe0a1%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319350519210477%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=C3aopyRh6si%2FOn6HDx%2B2gINBgxVBBcEIPT01rKgDXMg%3D&reserved=0)  \n---  \nThank you, Ashley Michalson, CISR | Insurance Agent 942 14th St, Sturgis, SD 57785 CA License#4272865 Call/Text/Fax: 605-423-4344 ashley-michalson@leavitt.com BINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail message without knowledge and consent from the insuring carrier. CONFIDENTIALITY NOTICE: The information contained in this communication, including attachments, is privileged and confidential. It is intended only for the exclusive use of the addressee. If the reader of this message is not the intended recipient, or the employee or agent responsible for delivering it to the intended recipient, you are hereby notified that any dissemination, distribution, or copying of this communication is strictly prohibited. If you have received this communication in error, please notify us by telephone immediately.  \n---  \n| Powered by\n[Wunderite](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Femail.email.wunderite.com%2Fc%2FeJxczD1uxCAQQOHTQGnx5wEKijS-\nxzAMwoqxLYKT60e75dbv6SsJAZir5KR9BGuDcVG2pEIFsNEZ1jp7l12Jfi3FEmVLCrLcE6--\nKhOoolUaVkRHnFWMGgoFDySc4o77sfw9Z-GxT17o6vJIbc77R9gvYTZhNrzvj2Ok3HDgbN9Px9FP4VS75pt65d9k_gMAAP__6bY46A&data=05%7C02%7C%7Cbba3dc10d2fa431c3f0c08df518fe0a1%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319350519222047%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=4%2BlIcVmvDVfKmP4K%2FzT5WbZj96WShyB2gkEVqLOqklc%3D&reserved=0)  \n© 2026 Wunderite. All rights reserved.  \n---  \n![](https://email.email.wunderite.com/o/eJwcykGuhCAMANDTyNIUipUuOEyhJZj_0YTozPUnM-v3NAuRWXOW_c6EmEJk1zMiN89eUlATH6CAEsayaeOAiOSObNveIKTaBMHTJhKrFWD2pDXtVJcINuT4X9_PqTaP29Z6DTdz6TLl7n_PkDnOJUK_7l_88iuHTwAAAP__GSEs9g)\n\n"
+      },
+      "bodyPreview": "Leavitt Recreation & Hospitality Insurance\r\n\r\nHi Bharath,\r\n\r\nA signature was requested for you to review and sign on Smash District LLC Proposal for Smash District LLC. This was initiated by Ashley at Leavitt Recreation & Hospitality Insurance.\r\n\r\nBharath",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAFAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "support@email.wunderite.com",
+          "name": "Leavitt Recreation & Hospitality Insurance via Wunderite"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T22:50:52Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAFAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Smash District LLC - Signature Requested: Smash District LLC Proposal"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFQAAAA==",
+      "subject": "Smash District LLC - Signature Requested: Smash District LLC Financing Option",
+      "body": {
+        "contentType": "html",
+        "content": "| | | [![Leavitt Recreation & Hospitality Insurance Logo](https://app.wunderite.com/proxy/media/logo/team/ea158441-1dc8-424c-8d28-f31b10cdd889) ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Femail.email.wunderite.com%2Fc%2FeJxczDGygyAQgOHTQOnggqwUFK_xHiu7DM4TdQgm188kZer_n48jeS-StcQRg7d2tuB0iewR15zAOWNmSU7IT95MOBqPwhT0FokyBwcwBzQT8MrCFoEQ8hhssqCckUrbPrzug6VtXYZ0Vr3H0vv1UPZPwaJgoev6OVpcCzXq5f-u1OqhnCln_1Kf_IzwDgAA___HKziF&data=05%7C02%7C%7C4dac96c0375b48c1be0708df51900d62%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319351270507532%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=pYp%2FXZjmfUev8Elf%2BkGhdV0PhE34ZOzePP%2BBNtCenf4%3D&reserved=0)| \n\n## [Leavitt Recreation & Hospitality Insurance\n](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Femail.email.wunderite.com%2Fc%2FeJxczDGygyAQgOHTQOnggqwUFK_xHiu7DM4TdQgm188kZer_n48jeS-\nStcQRg7d2tuB0iewR15zAOWNmSU7IT95MOBqPwhT0FokyBwcwBzQT8MrCFoEQ8hhssqCckUrbPrzug6VtXYZ0Vr3H0vv1UPZPwaJgoev6OVpcCzXq5f-u1OqhnCln_1Kf_IzwDgAA___HKziF&data=05%7C02%7C%7C4dac96c0375b48c1be0708df51900d62%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319351270531419%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=1uiJzmjixPV8oinQ1WdPu%2BZSUMky1nEqJbzdhdn%2BVXI%3D&reserved=0)\n\n|  \n---|---|---  \n| Hi Bharath,A signature was requested for you to review and sign on **Smash District LLC Financing Option** for **Smash District LLC**. This was initiated by **Ashley** at **Leavitt Recreation & Hospitality Insurance**.Please sign and complete if you would like to finance.| | | [**Review & Sign**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Femail.email.wunderite.com%2Fc%2FeJyUUstu3DoM_RrPToFIiXosvLhA4N-4kEmqFpLxGB5N2s8v7DzQ7NrdEcXzwAFlLCGo1ouOEHNwLjn0l2WsIYs4ZQAVnMUmhWSVFAIwAuqljaVUyR4x5WgJZRYVF7FErJAdOxy81Wtpr08_H6vo3ro-8e16eR2X3rf74P4bcBpwKtv2feOYPfoy4MSL8st2a2s_HhyIasomQozGM7PJ4NFUtiFxSsoQDyqzbt209a11Hdwkeu9tLb3d1sE9D0if6oTTx9IB_06dcNrb_eUEmFWs99ZgmMV4TtVkm7yxDkQiWBfCO-M90YDkJv21tV3vB34-6iYAQH9shV2l7cr9_347v4_hh53Z9lttryfvX5wJp3v7sZb-2L-4x-ADguWoQmiqOjDeWTFJMhmZKUWnpUDEM9qXyBnMEhWAmiIJ1YRzAEmoQcBXLuhrycVzqJWZM-aQvVXHmaDwbFOwMGD4rOF7CX_4uGeJ7GsKgTGiEgVQjUkse_U21gDe-0R-pmIzUxUSK8jkAs8Azie-7OO8lL305eVxLft1Hbxdbv28x-MK30b8HQAA__8rZ9wt&data=05%7C02%7C%7C4dac96c0375b48c1be0708df51900d62%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319351270547294%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0XHvCCe3IZa6uzmz1h%2FMje6193M7sgdhJ%2FtS8ju0VVQ%3D&reserved=0)  \n---  \nThank you, Ashley Michalson, CISR | Insurance Agent 942 14th St, Sturgis, SD 57785 CA License#4272865 Call/Text/Fax: 605-423-4344 ashley-michalson@leavitt.com BINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail message without knowledge and consent from the insuring carrier. CONFIDENTIALITY NOTICE: The information contained in this communication, including attachments, is privileged and confidential. It is intended only for the exclusive use of the addressee. If the reader of this message is not the intended recipient, or the employee or agent responsible for delivering it to the intended recipient, you are hereby notified that any dissemination, distribution, or copying of this communication is strictly prohibited. If you have received this communication in error, please notify us by telephone immediately.  \n---  \n| Powered by\n[Wunderite](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Femail.email.wunderite.com%2Fc%2FeJxczDGygyAQgOHTQOnggqwUFK_xHiu7DM4TdQgm188kZer_n48jeS-\nStcQRg7d2tuB0iewR15zAOWNmSU7IT95MOBqPwhT0FokyBwcwBzQT8MrCFoEQ8hhssqCckUrbPrzug6VtXYZ0Vr3H0vv1UPZPwaJgoev6OVpcCzXq5f-u1OqhnCln_1Kf_IzwDgAA___HKziF&data=05%7C02%7C%7C4dac96c0375b48c1be0708df51900d62%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319351270560989%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=mRxP%2FGdjNwmggVhiJbGerstrtxEZM%2Fb%2FuzS98ztqQ6E%3D&reserved=0)  \n© 2026 Wunderite. All rights reserved.  \n---  \n![](https://email.email.wunderite.com/o/eJwcylEOwiAMANDTjM-\nFtVjgo4cptIRF2RKy6fWNfr-\nnLERmzRlvMRNiQgius9Xos3mCkhL52GogaZVSKSi6qbidRZrmAJBy9A_QoqYYQSK0LWNFWIK3Iftr_dyH2twvW-s53OTSZcrVn_eQOY4l-H5e__jjN8M3AAD__279Lbk)\n\n"
+      },
+      "bodyPreview": "Leavitt Recreation & Hospitality Insurance\r\n\r\nHi Bharath,\r\n\r\nA signature was requested for you to review and sign on Smash District LLC Financing Option for Smash District LLC. This was initiated by Ashley at Leavitt Recreation & Hospitality Insurance.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAFQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "support@email.wunderite.com",
+          "name": "Leavitt Recreation & Hospitality Insurance via Wunderite"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T22:52:07Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAFQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Smash District LLC - Signature Requested: Smash District LLC Financing Option"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjFGAFgAAAA==",
+      "subject": "26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath-\n\n\n\nAttached is the revised formal insurance proposal. I know you're working on a\ntight timeline to get this information to the bank, so I wanted to get it over\nto you as soon as possible.\n\n\n\n**This is the best quote option we have available based on the coverage\nchanges you've requested.** The revised proposal reflects those changes, with\none item I want to clarify.\n\n\n\nI previously misread the outdoor signage coverage form. The quote currently\nincludes **$2,500 in outdoor sign coverage, rather than the $25,000\nrequested.** If you would like to increase this limit to $25,000, we can\nrequest that adjustment at binding. However, it will result in additional\npremium, which we would need the carrier to confirm.\n\n\n\nI did not want to delay getting the proposal to you for the bank while we work\nthrough this remaining item.\n\n\n\nTo proceed with binding coverage, we will need the following:\n\n**Payment Options:**\n\n  * $14,302.67 paid in full (excluding terrorism)\n  * $14,440.67 paid in full (including terrorism)\n  * $3,688.17 down payment (if financing)\n\n** **\n\n**Required Signed Documents:**\n\n[https://app.wunderite.com/auth/invite/cc655f89-7177-4ccc-9142-fc068c88ec17/accept](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fapp.wunderite.com%2Fauth%2Finvite%2Fcc655f89-7177-4ccc-9142-fc068c88ec17%2Faccept&data=05%7C02%7C%7C28ecfd9daabb4fe82ebe08df51902db2%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319353133094339%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XJe3rOZS%2B1EOlWWjMQiOMXfg03R84hbEZV7P86tbvoI%3D&reserved=0)\n\n  * Named Insured & Locations\n  * General Liability\n  * Property\n  * Premium Summary / Rejecting Optional Coverages\n  * ACORD 125 & 131\n  * Terrorism Rejection Forms (3), if applicable\n  * Premium Finance Agreement (if financing)\n\n** **\n\n**Payment Instructions**\n\n _Payment is required to secure coverage.___\n\nPlease use our secure payment portal:\n\n[https://leavittrecreation.epaypolicy.com/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fleavittrecreation.epaypolicy.com%2F&data=05%7C02%7C%7C28ecfd9daabb4fe82ebe08df51902db2%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319353133119690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=S8VekLl13s6HPv9jWNcYV5Hq2GT5RQxXupcnvyYLckg%3D&reserved=0)\n\n  1. Click the payment link above.\n  2. Enter your business name exactly as it should appear on the payment.\n  3. Enter your email address.\n  4. When asked \"Do you have an account number?\", select No.\n  5. In the Account Number field, enter: **50038**\n  6. Enter your billing ZIP code: **98021**\n  7. Click the blue Add button to manually enter your payment amount.\n  8. Enter the applicable payment amount.\n  9. In the Comments/Description box, enter \"Premium Payment\" or \"Down Payment.\"\n  10. Select ACH (bank account) or Credit Card.\n  11. Enter your payment information and click Complete Payment.\n\nA receipt will be emailed to the email address provided.\n\n** **\n\n**Payment Processing Fees:**\n\n  * ACH: $3.25\n  * Credit Card: 3.75%\n\n\n\nOnce we receive the required signed documents and payment, we will request\nthat the insurance company issue the policy and provide a binder.\n\n\n\nPlease let me know if you would like to proceed with increasing the outdoor\nsignage coverage to $25,000 so we can address that adjustment at binding.\n\nIf you have any questions, please feel free to call me.\n\n\n\nThank you for allowing Leavitt Recreation & Hospitality Insurance to assist\nwith your insurance needs.\n\n  \n\n![Portrait](cid:image001.png@01DD833D.513F0070)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-michalson@leavitt.com](mailto:ashley-michalson@leavitt.com) | ![](cid:image002.jpg@01DD833D.513F0070)|    \n---|---|---|---  \n |    \n![A person with long brown hair\n\n\n\nAI-generated content may be incorrect.](cid:image003.png@01DD833D.513F0070)| | **Staysha Wilson** |**Executive  Account Manager**  \n---  \nCall/Text/Fax: 605-423-4343[Staysha-wilson@leavitt.com](mailto:Staysha-\nwilson@leavitt.com)  \n|  |    \n |  |    \n942 14th Street  |  Sturgis, SD, 57785  |  CA License #4272865** **|   |    \n| | | | | | |   \n  \n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n"
+      },
+      "bodyPreview": "Bharath-\r\n\r\nAttached is the revised formal insurance proposal. I know you're working on a tight timeline to get this information to the bank, so I wanted to get it over to you as soon as possible.\r\n\r\nThis is the best quote option we have available based o",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAFgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "ashley-michalson@leavitt.com",
+          "name": "Ashley Michalson"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "divya83bkmn@outlook.com",
+            "name": "divya83bkmn@outlook.com"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "staysha-wilson@leavitt.com",
+            "name": "Staysha Wilson"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T22:55:13Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": true,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjFGAFgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjLOdigAAAA==",
+      "subject": "RE: [EXTERNAL] RE: 607 Building - Suite 1, Onsite Meeting 12/3 @ 11 AM",
+      "body": {
+        "contentType": "html",
+        "content": "Good afternoon.\n\n\n\nThank you to everyone who took the time to meet onsite today at iSMASH.  I\nfeel we had a productive meeting and identified some good options to evaluate\nmoving forward.\n\n\n\nBelow is a summary of our discussions and next steps.\n\n** **\n\n**Fire Alarm System – Bay Alarm**\n\nWe reviewed the four rooms where smoke bombs are used, with the smaller rooms\nbeing where the smoke particles have primarily triggered the alarms.\n\n  * No immediate fire hazards were identified, and the existing fire alarm system is functioning properly and as intended.\n  * The building is equipped with a fire alarm system and does not have a fire sprinkler system.\n  * The concern is the accumulation of smoke particles within the detectors, resulting in unwanted alarm activations and potentially shortening the useful life of the detectors.\n  * Bay Alarm will evaluate the option of replacing the smoke detectors with heat detectors in the designated rooms, subject to applicable fire code requirements and necessary approvals.\n\n** **\n\n**HVAC System – JH Kelly**\n\nDuring today's inspection, it was observed that:\n\n  * Smoke particles are collecting in the filters of two HVAC units servicing the space, and a pink film is beginning to accumulate within the ductwork.\n  * The filters were replaced on October 30 and are already saturated and in need of replacement.\n  * Continued accumulation of these particles could eventually reach the coils, causing additional damage and impacting the performance and longevity of the equipment.\n\n\n\nTwo potential solutions were discussed:\n\n  * Installing dedicated exhaust ventilation in the designated smoke rooms and relocating the existing HVAC ductwork out of these rooms.\n  * Installing filtration at the duct openings within the rooms to prevent smoke particles from entering the ductwork.\n\n** **\n\n**Next Steps**\n\n\n\nWe would appreciate receiving the following:\n\n  * Written service reports from today's visit documenting current conditions, observations, photos and recommendations.\n  * A proposal from Bay Alarm for the potential heat detector conversion.\n  * Proposals from JH Kelly for the exhaust ventilation and room-level filtration options.\n  * A separate proposal for filter replacement, duct cleaning and assessment of the 3 HVAC units servicing this suite, to establish a documented baseline of current conditions.\n\n\n\nThe tenant acknowledged that the smoke particles are entering the HVAC system\nand has discontinued the use of smoke bombs at this time.\n\n\n\nPlease note that no work is being authorized at this time. All proposals will\nbe subject to review and prior written approval from the Landlord. Any work\nassociated with addressing the tenant's use of smoke bombs, including related\ncleaning, repairs and system modifications, will be at the tenant's expense\nand paid directly by the tenant.\n\n\n\nThank you again for everyone's time and collaboration today. I feel we have a\ngood plan moving forward to help accommodate the tenant's business activities\nwhile protecting the building systems and equipment.\n\n\n\nThank you!\n\n\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** Williams, Dianna <Dianna.Williams@bayalarm.com>  \n**Sent:** Tuesday, December 1, 2026 1:10 PM  \n**To:** katie@motionpg.com; 'Liz Drewlow' <ldrewlow@jhkelly.com>; 'Brett\nHutcheson' <bhutcheson@jhkelly.com>; Sudhakaran, Rajesh\n<Rajesh.Sudhakaran@bayalarm.com>  \n**Cc:** 'ALEX JO' <ALEX@nwprime.com>; 'Bharath Mysore'\n<bharathkumarmn@hotmail.com>  \n**Subject:** RE: [EXTERNAL] RE: 607 Building - Suite 1, Onsite Meeting 12/3 @\n11 AM\n\n\n\nYes, Thursday at 11:00 will work for us as well.\n\n\n\n_ _\n\n**![Logo\n\nDescription automatically\ngenerated](cid:image001.png@01DD833C.89D6B910)******| **Dianna Williams  \n** Office Manager  \n  \n**Bay Alarm Company  \n** 8223 44th Ave W, Suite A | Mukilteo, WA 98275  \n(425) 595-3953  \n  \n****** **  \n---|---  \n  \n\n\n\n\n**From:** [katie@motionpg.com](mailto:katie@motionpg.com)\n<[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Sent:** Tuesday, December 1, 2026 12:56 PM  \n**To:** 'Liz Drewlow' <[ldrewlow@jhkelly.com](mailto:ldrewlow@jhkelly.com)>;\n'Brett Hutcheson' <[bhutcheson@jhkelly.com](mailto:bhutcheson@jhkelly.com)>;\nWilliams, Dianna\n<[Dianna.Williams@bayalarm.com](mailto:Dianna.Williams@bayalarm.com)>;\nSudhakaran, Rajesh\n<[Rajesh.Sudhakaran@bayalarm.com](mailto:Rajesh.Sudhakaran@bayalarm.com)>  \n**Cc:** 'ALEX JO' <[ALEX@nwprime.com](mailto:ALEX@nwprime.com)>; 'Bharath\nMysore' <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** [EXTERNAL] RE: 607 Building - Suite 1, Onsite Meeting 12/3 @ 11\nAM\n\n\n\n| This email originated from **outside** of the organization. If this email\nappears to be from a Bay Alarm employee it is likely a phishing attempt. Do\nnot click links or open attachments unless you recognize the sender and know\nthe content is safe. You can forward this email to\n[bass@bayalarm.com](mailto:bass@bayalarm.com) to have us check if it is safe.|  \n---|---|---  \n  \n\n\nOk great. Thank you for confirming Thursday 12/3 @ 11am will work for JH Kelly\nto meet.\n\n\n\nBharath & Dianna, will that day and time work for your both as well?\n\n\n\nThank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** Liz Drewlow <[ldrewlow@jhkelly.com](mailto:ldrewlow@jhkelly.com)>  \n**Sent:** Tuesday, December 1, 2026 12:31 PM  \n**To:** [katie@motionpg.com](mailto:katie@motionpg.com); Brett Hutcheson\n<[bhutcheson@jhkelly.com](mailto:bhutcheson@jhkelly.com)>;\n[dianna.williams@bayalarm.com](mailto:dianna.williams@bayalarm.com);\n[rajesh.sudhakaran@bayalarm.com](mailto:rajesh.sudhakaran@bayalarm.com)  \n**Cc:** 'ALEX JO' <[ALEX@nwprime.com](mailto:ALEX@nwprime.com)>; 'Bharath\nMysore' <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** RE: 607 Building - Suite 1, Onsite Meeting 12/3 @ 11 AM\n\n\n\nHi again Katie,\n\n\n\nGood timing! The part for repairing GP-4 just arrived! We’re all set for\nThursday for both services.\n\n\n\n| | | | | | | | **Liz  Drewlow******| **​****​****​****​****​******  \n---|---  \n|  Dispatcher  \n---  \n| ![](cid:image002.png@01DD833C.89D6B910)  \n---  \n| ![](cid:image003.png@01DD833C.89D6B910)| 1.833.JHKELLY  \n---|---  \n![](cid:image004.png@01DD833C.89D6B910)|\n[ldrewlow@jhkelly.com](mailto:ldrewlow@jhkelly.com)  \n![](cid:image005.png@01DD833C.89D6B910)|\n[www.jhkelly.com](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fus-\neast-2.protection.sophos.com%2F%3Fd%3Djhkelly.com%26u%3DaHR0cDovL3d3dy5qaGtlbGx5LmNvbS8%3D%26i%3DNWI2YTFlNmZhNGYwMjgxNmFkOGE4ZDk4%26t%3DM2NHMHpmOFYzZFZna0x4SDhROXo0clpYejE2ekNvaDdUdjhlcU5JTUYrdz0%3D%26h%3D331c65d7c2474e6093b049bf31518644%26s%3DAVNPUEhUT0NFTkNSWVBUSVa6WP3OGRatHnKrElXTxHpokMFN7iN9Hr2U6HzLeVhfLg&data=05%7C02%7C%7Cda408ba8321e4ed4cf5e08df5196bd41%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639319380013477753%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=JzSqWpGARuPbQA9B0HW%2Fjbpfq2YY3eK%2BMR%2B9HbxgC%2FY%3D&reserved=0)  \n| Please remember, if emergency service is needed after 4pm M‑F, on weekends\nor holidays, please call 1.833.JHKELLY to be connected to our answering\nservice who will notify our on call technician. Emails are not monitored after\nhours  \n---  \n  \n\n\n**From:** [katie@motionpg.com](mailto:katie@motionpg.com)\n<[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Sent:** Tuesday, December 1, 2026 10:43 AM  \n**To:** Liz Drewlow <[ldrewlow@jhkelly.com](mailto:ldrewlow@jhkelly.com)>;\nBrett Hutcheson <[bhutcheson@jhkelly.com](mailto:bhutcheson@jhkelly.com)>;\n[dianna.williams@bayalarm.com](mailto:dianna.williams@bayalarm.com);\n[rajesh.sudhakaran@bayalarm.com](mailto:rajesh.sudhakaran@bayalarm.com)  \n**Cc:** 'ALEX JO' <[ALEX@nwprime.com](mailto:ALEX@nwprime.com)>; 'Bharath\nMysore' <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** 607 Building - Suite 1, Onsite Meeting 12/3 @ 11 AM\n\n\n\nHi All,\n\n\n\nWe would like to coordinate an onsite meeting with JH Kelly, Bay Alarm, iSmash\n(Tenant) and Property Management on Thursday, December 3rd, at 11:00 AM at the\n607 Building to review the concerns within Suite 1.\n\n\n\nThe purpose of this meeting is to evaluate the HVAC and fire protection\nsystems in relation to the tenant’s business activities and recent fire alarm\nactivations.\n\n\n\nWe are requesting to address the following:\n\n\n\n**_Bay Alarm:_** Assess the situation, confirm how the fire alarm and\nsprinkler systems operate, and identify any concerns or recommended\nprecautions related to the tenant’s use of smoke bombs.\n\n\n\n**_JH Kelly:_** Evaluate the HVAC operation, ventilation and airflow, and\ninspect the filters and equipment for any potential contamination or damage\nresulting from the tenant’s activities.\n\n\n\n**_iSmash_** : Provide an overview of the current use of smoke bombs,\nincluding the quantity, frequency and locations within the space.\n\n\n\nOur goal is to determine whether a safe operating protocol can be established,\nincluding any necessary HVAC operating requirements, limitations on smoke bomb\nuse, airflow monitoring or other precautions recommended by the vendors.\n\n\n\nWe would like both vendors to provide written findings and recommendations\nfollowing the site visit for owner’s review. In the interim, the fire\nprotection systems must remain fully operational, and the use of smoke bombs\nshould remain suspended pending further evaluation and approval.\n\n\n\nPlease confirm your availability to attend Thursday’s meeting and advise of\nany associated costs for the evaluation and written report.\n\n\n\nThank you!\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n"
+      },
+      "bodyPreview": "Good afternoon.\r\n\r\nThank you to everyone who took the time to meet onsite today at iSMASH.  I feel we had a productive meeting and identified some good options to evaluate moving forward.\r\n\r\nBelow is a summary of our discussions and next steps.\r\n\r\nFire Al",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdigAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "katie@motionpg.com",
+          "name": "katie@motionpg.com"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "Dianna.Williams@bayalarm.com",
+            "name": "'Williams, Dianna'"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "ldrewlow@jhkelly.com",
+            "name": "'Liz Drewlow'"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "bhutcheson@jhkelly.com",
+            "name": "'Brett Hutcheson'"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "Rajesh.Sudhakaran@bayalarm.com",
+            "name": "'Sudhakaran, Rajesh'"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "marius.artis@bayalarm.com",
+            "name": "marius.artis@bayalarm.com"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "ALEX@nwprime.com",
+            "name": "'ALEX JO'"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "'Bharath Mysore'"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-03T23:40:01Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjLOdigAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: [EXTERNAL] RE: 607 Building - Suite 1, Onsite Meeting 12/3 @ 11 AM"
+    }
+  ],
+  "mailbox_mutations": []
+}

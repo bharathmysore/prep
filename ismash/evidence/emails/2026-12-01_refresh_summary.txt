@@ -1,0 +1,44 @@
+EMAIL REFRESH — DECEMBER 1, 2026
+Checked through: 11:52:38 AM PST (2026-12-01T19:52:38Z)
+Prior verified boundary: November 30, 2026 at 3:01:46 PM PST
+
+SCOPE AND METHOD
+- Read-only Outlook refresh with a broad overlapping search beginning November 30 and targeted checks for Carney, Onesta LLC, iSmash, NW Prime/Motion, City of Everett, Quaint Oak/IFS, insurance parties, Bay Alarm, UCS, First Western and ManageBuilding.
+- Broad search reviewed 323 results across 11 pages; 161 fell after the prior boundary and 19 project-relevant messages were preserved.
+- A final December 1 mailbox-boundary search found no project message newer than the owner's 11:47:08 AM PST reply to Troy.
+- No email was sent, changed, moved, marked, or deleted. No payment, disbursement, or insurance action was authorized.
+
+1. CARNEY — ACTIVE FINAL-ACCOUNT AND HVAC DISPUTE
+- At 11:09 AM, Bharath sent Carney the proposed $16,650 reconciliation: door/graffiti $5,000; HVAC balancing $6,000; provisional change-order difference $1,000; fan-switch issue $4,000; push-bar hardware $450; and paint-room hardware $200. The email requested a revised invoice or item-by-item counterproposal, payment-allocation ledger, warranty/closeout information, and written partial-payment treatment.
+- At 11:15 AM, Troy stated an HVAC technician would be onsite December 2 between 1:00 and 3:00 PM and said he would respond to the remaining open items that day.
+- At 11:18 AM, Bharath requested that balancing be moved to later the following week or the week of December 14 because the landlord's HVAC units are being serviced this and next week.
+- At 11:23 AM, Troy refused to wait for payment, characterized roughly $2,000 as regular pricing for balancing, disputed that the return visit is within Carney's scope, and said that if the unit is not working when the technician attends December 2, the HVAC item must be removed from the punch list and the money released.
+- At 11:47 AM, Bharath clarified that the unit was fine through the prior week, that scheduled service is the reason for waiting, and that he did not blame Carney for the unit failure. He stated that Carney did not timely communicate the failure for landlord follow-up, that the landlord technician identified internal balancing as TI work, and that balancing remains on the punch list.
+- At the checked boundary, Carney had not confirmed a rescheduled balancing visit and had not supplied the promised response to the other open items, revised invoice, warranty process/manuals, push-bar resolution, door/paint-hardware completion, or change-order/payment ledger.
+- Troy's approximately $2,000 statement is a pricing assertion in a disputed-scope email; it is not an accepted credit, an agreed completion cost, or an admission of contractual responsibility.
+
+2. LANDLORD / HVAC / FIRE-SAFETY COORDINATION
+- Motion directed that smoke bombs remain discontinued pending a safety evaluation and written approval.
+- Katie scheduled an onsite meeting for Thursday, December 3 at 11:00 AM at the 607 Building with JH Kelly, Bay Alarm, iSmash and property management. The purpose is to evaluate HVAC/fire-system interaction with smoke bombs and recent alarms; written findings and recommendations were requested.
+- The ignition-board/heating repair remains separate from the smoke/ventilation evaluation. No message in this refresh confirms that parts arrived or that the repair was completed.
+- No owner reply confirming attendance at the December 3 meeting was found by the checked boundary.
+
+3. RENT, NNN AND UTILITIES
+- A ManageBuilding receipt confirms a $12,307.08 payment from the account ending 2407: base rent $8,698.90, estimated 2026 NNN $3,605.18, and a $3.00 EFT fee.
+- The portal still shows a $499 utility balance.
+- Katie explained that utilities had been estimated at $100 per month before opening and are now estimated at $499 per month during full operations. She said NNN and utilities are annual budget estimates reconciled at year end to actual suite costs.
+- Bharath requested a breakdown of NNN and utility charges at 11:03 AM. No response was found by the checked boundary.
+
+4. QUAINT OAK / IFS
+- Quaint Oak alerts show a November 30 debit of $3,773.84 from the account ending 1461, described as "LN PyXXXXXX0613 1." The alert does not further explain the transaction; this summary does not infer its purpose beyond the apparent loan-payment description.
+- Bharath forwarded IFS's tax-evidence request to Steven and Rose with the mortgage escrow statement attachment 06152026_CCMORT.pdf. Attachment metadata and the connector materialization reference were preserved; no reply confirming acceptance was found.
+- No new bank response was found concerning the Carney release, a reduced disbursement, or escrow of the disputed balance.
+
+5. OTHER TRACKED THREADS
+- No new authored operational response was found from Onesta, City of Everett, iSmash corporate, Ashley/Leavitt, Insurance Allies/FIRST Insurance Funding, Bay Alarm, or UCS beyond copied/automated notices described above.
+- ManageBuilding issued sign-in approval notices and a new-sign-in alert for Chrome 158 on Mac OS X from Seattle around the rent-payment activity. The approval-link bodies were intentionally redacted from the local archive. If this activity was not Bharath's, the account should be secured promptly.
+
+EVIDENCE FILES
+- Canonical archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-01_refresh.json
+- Readable summary: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-01_refresh_summary.txt
+- Integrity manifest: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-01_refresh_integrity.json

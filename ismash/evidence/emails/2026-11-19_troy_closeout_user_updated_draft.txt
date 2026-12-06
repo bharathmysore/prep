@@ -1,0 +1,58 @@
+Hi Troy,
+
+Thank you for your response. I want to complete the remaining work and resolve the final account promptly. Please address the following items with specific responses, firm dates and the supporting documentation.
+
+1. Punch list:
+	Smash Room 3 door
+		Our May 29 call records Ron saying a replacement for a wrong-swing door had been ordered. On June 5, he said the door was available and would be corrected the following week. Scott expressly identified the Room 3 door as installed backwards on November 2 during the final walkthrough process.
+		Tyson’s November 4 update then stated “ordered 11/4 approximately two weeks out,” and your latest email schedules installation for the week of November 30. Please reconcile the earlier wrong-swing-door commitments with the Room 3 correction, explain the continued delay and prioritize the earliest possible installation appointment.
+		Sections 3.8.1 and 3.9.1 address conforming workmanship and prompt correction of defective work for which Carney is responsible. Please provide an exact completion date and identify any interim measures needed pending correction.		
+	Fan switch credit
+		I acknowledge the proposed $300 credit, but have not accepted it as full resolution. Please explain its basis and confirm the proposed resolution of the switch-location issue.
+	Paint room door handle
+		Although the pins were removed, the doors can still be locked from inside. Please confirm installation of passage/nonlocking levers and the completion date.
+
+	Please identify Carney’s person responsible for coordinating and verifying completion, confirm the local contractor’s schedule, and notify us promptly of any anticipated delay with the revised plan and date. Please coordinate site access to minimize disruption to operations.
+
+2. HVAC — complete the TI balancing and heating verification
+	The first specific notice I received of the faulty/inoperable unit was during the first week of November. I have no record of an earlier notice during the HVAC work or June balancing that a unit could not operate and balancing would remain unfinished. Had this been communicated when identified, I would have promptly coordinated with the landlord to address it.
+	My position is that completing the original TI testing, adjustment and balancing remains within Carney’s scope under Section 3.8.5, Exhibit B’s mechanical internal-distribution scope, and specification 230593, including its deficiency-reporting and seasonal-testing provisions.
+	The June report records cooling-mode airflow readings; uneven heating remains unresolved. Please arrange a room-by-room heating/distribution review, complete the outstanding in-scope balancing and provide the results. Please also reconcile the report’s RTU-3/4/5 labels with your description of two units.
+	On November 6, I asked when the PCB issue had been identified after you said the repair had previously been declined. Please provide the original dated report, any earlier written notice, and identify who declined which repair and when. Repair by another vendor does not, by itself, establish that Carney’s original balancing obligations were completed or transferred.
+
+3. Substantial Completion, Warranties and Closeout Documentation
+	Thank you for the certificate, warranty letter and waivers supplied. Please address these corrections and remaining deliverables:
+		- Identify Carney as the Design-Builder rather than Subcontractor in both documents.
+		- Explain the basis and scope of the proposed November 5 Substantial Completion date, include both parties’ signature blocks, and use the complete Section 2.4.23 standard, including intended use without unscheduled disruption. Please attach the agreed outstanding-work schedule with firm dates and clarify that the certificate does not certify Final Completion, accept nonconforming work or approve the final account.
+		- Reconcile the warranty letter’s 60-day wording with Sections 3.9.1 and 3.9.3 and the applicable notice/correction procedures, so it does not impose a new minimum waiting period or limit existing contractual remedies.
+		- Confirm warranty start/end dates and preserve Sections 3.9.2 and 3.9.6, including the distinction between work first performed after Substantial Completion and corrective work.
+		- Provide the remaining written warranties and equipment manuals required by Section 3.8.4 and applicable inspection/testing records under Section 3.8.3, identifying any manufacturer coverage separately.
+		- Confirm current subcontractor/supplier balances and identify any final-release gaps not covered by the waivers already supplied, together with the arrangements and dates for resolving them. Please also confirm the process for providing Carney’s unconditional final release after final payment clears.
+
+	For warranty requests, please confirm the reporting email/phone number, designated Carney and local service contacts, urgent escalation process, and expected acknowledgment, attendance and repair timeframes.
+
+	Water fountain — written defect notice and service request
+		Please treat this email as written notice under Section 3.9.1 of the following problems:
+			- During short operation, including activations of less than one minute, we hear knocking and at times no water is dispensed.
+			- When water does dispense, the stream overshoots the basin and causes spillage.
+		Please arrange for the responsible technician to inspect, diagnose and correct the installation or equipment issue. If manufacturer warranty service applies, please identify the applicable process and coordinate it. We will provide reasonable access for inspection and correction.
+		Please acknowledge this report by Friday, November 20, and arrange an inspection by Monday, November 23. If that is not possible, explain the constraint and provide the earliest appointment. Please provide a repair plan and completion date following diagnosis.
+		Please also provide the fountain manual and instructions for operation, flow adjustment, maintenance and shutoff, identifying any adjustments that require a qualified technician.
+
+4. Latest change order — uninstalled push bar and supporting documentation
+	The signed Carney_Contracting_CO-iSmash-0017_Corrected.pdf includes $450 to “Install push bar door hardware on the left double door leading to the warehouse.” There is no push bar installed on the storage door.
+	Please identify the exact opening covered by this charge and confirm whether the work was performed. If it remains required, provide a firm completion date. If it has been removed from the approved scope, provide a credit for the omitted work and corresponding overhead/profit and applicable tax adjustments, with a revised invoice.
+	Please explain the calculation bases for the $343.93 overhead/profit and $261.04 sales-tax amounts, and reconcile this document’s CO-iSmash-0017 identifier with the invoice’s CO #10 reference.
+
+5. Payment discrepancy and final reconciliation
+	There is discrepancy in the paid versus approved COs. Please provide a complete change-order and payment reconciliation, supported by copies of the signed change orders. For each change order, please identify the approved amount, any revisions, payments received and their allocation, credits or adjustments, and the remaining balance. Please also identify any unapplied payments or excess amounts received and explain how these have been credited or will be resolved.
+	Please show how this reconciliation ties to the final invoice, identifying any credits for omitted work separately.
+	Please also provide Carney’s itemized estimated cost to complete the unfinished work, together with the scope and completion dates, so we can apply Sections 9.1.7 and 9.1.12 without double-counting credits and unfinished-work withholding.
+
+
+I remain ready to coordinate with Quaint Oak for amounts properly due, including undisputed amounts, in accordance with the agreement. This email does not authorize a payment release or accept unresolved work or proposed credits.
+
+Please respond point by point by Friday, November 20, with firm dates and the requested reconciliation, or a specific delivery date for anything still being prepared. Please also propose a time for the joint closeout review.
+
+
+

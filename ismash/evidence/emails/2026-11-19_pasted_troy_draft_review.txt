@@ -1,0 +1,20 @@
+Review of user-pasted closeout email
+November 19, 2026
+Source: /Users/bmysoren/.codex/attachments/96e34e0c-68e1-4c79-a1fc-3e877eb2ec92/Pasted text.txt
+
+Conclusion: Main work and payment issues covered, but not all recently discussed evidence and document corrections. Created draft_v4 for user review; nothing sent.
+
+Material changes:
+1. Added separate earlier-CO documentation section for August10 permit-receipt request/Troy response; drilling no-charge representation; and CO5 metal-wall heavier-gauge/deck-height/inspector/no-markup explanation. Requests specific appropriate support, not unrestricted invoice audit or automatic refund.
+2. Replaced deferred review wording with actual certificate/warranty corrections: Design-Builder role, both parties' signatures and proposed date/scope, complete intended-use standard, outstanding-work schedule, 60-day wording, 3.9.2/3.9.6 preservation and warranty dates.
+3. Restored warranties/manuals, inspection/testing records, current subcontractor/supplier balances and release-gap requests.
+4. Restored fountain manual/operation/adjustment/shutoff instructions, requested acknowledgment/inspection/repair plan and reasonable access. Requested dates are not represented as existing contractual SLAs.
+5. Fixed HVAC attribution: deficiency reporting and seasonal testing are specification230593 (PDF40/M-0.2), not ExhibitB itself.
+6. Replaced unclear paint-room and delay-coordination statements with actual condition, nonlocking hardware requirement, named coordinator, confirmed local schedule, delay notification and access arrangements.
+7. Described early wrong-swing-door calls without independently identifying the unlabeled May/June door as Room3; asks Carney to reconcile the earlier commitments.
+8. Replaced categorical payment-discrepancy assertion with reconciliation request. No owner-calculated difference figures included, consistent with user's preference.
+9. Added latest CO markup/tax calculation-basis and CO17/CO10 numbering reconciliation.
+10. Moved response deadline and joint-review request to the close, retained QuaintOak/undisputed-payment language, added signature.
+
+Limit: This is a fact/contract-based drafting review, not a guarantee against all contractual breach. Subsequent supplier invoices or City records may alter conclusions. Source PDFs, existing drafts and user text preserved.
+

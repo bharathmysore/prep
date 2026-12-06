@@ -1,0 +1,204 @@
+SMASH DISTRICT LLC / iSMASH EVERETT
+Operational insurance review against landlord and SBA-lender records
+Review date: November 22, 2026 (America/Los_Angeles)
+Prepared from five supplied proposal PDFs, executed lease, available loan records, existing email evidence and Washington official guidance.
+
+CONCLUSION
+
+The proposed package meets the lease's headline liability dollar limits and exceeds the lender's stated minimum business-contents limit. It is NOT yet demonstrably compliant as a complete package. The clearest mismatch is the lease's Washington-admitted-insurer requirement versus the quoted non-admitted insurers. Business-income coverage, workers' compensation/employers' liability, required party endorsements, replacement values and actual binding need further evidence or correction.
+
+“Not demonstrated” means the supplied documents do not establish the requirement; it does not prove the issued insurance lacks it. These are quotes/proposals, not a complete set of bound policies. No coverage was bound, no finance agreement accepted, and no email or payment sent during this review. Instructions in attached forms were treated as document contents, not authorization.
+
+SOURCE KEY — all page numbers below are PDF page numbers unless noted
+
+P = 2026-2027 Insurance Proposal.PDF (7 pages).
+G = 2026-2027 Refreshed GL Quote SPG.PDF (12 pages).
+X = 2026-2027 Refreshed Excess Quote SPG.PDF (10 pages).
+R = 2026-2027 Refresh Prop Quote SPG.PDF (7 pages).
+F = 2026-2027 Finance Agreement.PDF (3 pages).
+The five PDFs are preserved next to this report, with source paths and SHA-256 hashes in source_manifest.json.
+
+L = /Users/bmysoren/Desktop/2026/iSmash/Lease-2025-SmashDistrictLLC.pdf.
+Insurance provisions are PDF18–19, printed17–18. Execution verified at PDF31, printed30; landlord NW Prime Properties, Inc., a Washington corporation, tenant Smash District, LLC dba iSMASH. Riders PDF32–34 and56–58 reviewed; no insurance override found. Manual visual transcription preserved separately; do not mistake it for an original or OCR.
+
+C = /Users/bmysoren/Desktop/2026/iSmash/Startup-Loan/Complete_with_Docusign_QUAINT_-_7a_Loan_Comm.pdf.
+Schedule A PDF5; Schedule B PDF6; life insurance PDF2.
+M = /Users/bmysoren/Desktop/2026/iSmash/Smash District Closing Checklist/Mortgagee Clauses.pdf, p1.
+K = /Users/bmysoren/Desktop/2026/iSmash/Smash District Closing Checklist/!! Closing Checklist - Smash District LLC.docx.
+S = /Users/bmysoren/Desktop/2026/iSmash/Smash District Closing Checklist/Docs/SmashDistrictClosing-Doc-Signed-02262026.pdf.
+WC = /Users/bmysoren/Desktop/2026/iSmash/Insurance/L and I certificate.pdf, p1.
+Email context: evidence/emails/2026-11-19_refresh.json and 2026-11-22_refresh.json; broker search saved next to this report.
+
+IMPORTANT LOAN-DOCUMENT LIMITATION
+
+The signed closing packet S contains only the execution pages for the Loan Agreement (p9) and Security Agreement (p13), not their complete terms. Detailed comparison therefore uses the commitment, bank checklist, Mortgagee Clauses, signed standalone undertakings and recent bank emails. Obtain the complete executed loan/security agreements before treating this as an exhaustive covenant certification.
+
+A. PROPOSED COVERAGE AND PRICE
+
+General liability, Kinsale:
+- $1,000,000 each occurrence; $2,000,000 general aggregate; $2,000,000 products/completed-operations aggregate.
+- Damage to rented premises $100,000; medical payments excluded.
+- $1,500 deductible applies to damages and expenses.
+- Assault/battery $100,000 each event/aggregate, defense within sublimit.
+- Retail total $5,104.01. Sources P4–5, G5–8.
+
+Excess liability, Kinsale:
+- $2,000,000 each occurrence and annual aggregate over scheduled Kinsale GL.
+- Defense within limits; non-drop-down coverage.
+- Assault/battery/abuse/molestation excluded; other independent exclusions apply.
+- Retail total $4,803.50. Sources P4–5, X5–7.
+Do not describe the combined program as $3 million for every claim. An excluded or sublimited primary claim may have no excess protection.
+
+Property, Mesa Underwriters Specialty Insurance:
+- Business personal property (BPP): $100,000.
+- Tenant improvements: $420,000.
+- Business income with extra expense: $177,500; carrier schedule shows 1/6.
+- Signs: $32,000. Plate glass: $50,000.
+- All-other-perils deductible: $1,000. Equipment breakdown included.
+- BPP/TI shown at replacement cost with 90% coinsurance, special coverage excluding theft.
+- Retail total $5,395.69. Sources P4–5, R4–6.
+
+Cash package total = $15,303.20.
+Finance agreement = $4,740.64 down + 10 payments of $1,117.71 = $15,917.74.
+Amount financed $10,562.56; finance charge $614.54; APR12.5%.
+First scheduled payment December13,2026; monthly on the13th thereafter, if accepted unchanged. Sources F1, P5.
+Retail totals include $750 aggregate agency fees ($300 GL/$250 property/$200 excess) above wholesale totals; this reconciles the difference rather than identifying an unexplained charge.
+
+B. LEASE COMPARISON
+
+1. Liability limits — NUMERICAL MATCH; WORDING NEEDS VERIFICATION
+L12.1 requires $1M combined single/$2M aggregate, broad-form property damage and contractual liability, and deductible no more than $5,000 absent consent. Quoted $1M/$2M and $1,500 deductible satisfy the numbers.
+L12.2 additionally requires $2M occurrence/$2M aggregate excess, occurrence basis, follow-form coverage, and separate-location aggregate if multiple locations. Quoted $2M excess meets the number, but full follow-form text and independent exclusions need review.
+Sources L18, G5–8, X5–7.
+
+2. Insurer admission — EXPRESS MISMATCH AS QUOTED
+L12.8 requires insurers admitted in Washington, except workers' compensation, and A-/VII or better. P3 identifies all three quoted lines as non-admitted. Quoted ratings meet the minimum, although broker/carrier Kinsale ratings differ.
+Ask broker for admitted alternatives or Alex for explicit written acceptance of the disclosed surplus-lines placement and other deviations. L12.8 states landlord's acceptance of the certificate is deemed acceptance of adequacy; no prior acceptance of this specific package was established, so do not label a contractual default as proven.
+Source L19, P3.
+
+3. Tenant property and replacement value — PARTIAL / UNVERIFIED
+L12.4 requires full replacement value of tenant improvements, fixtures, trade fixtures, furniture, and other owned/leased property, including vandalism, malicious mischief, sprinkler leakage and water damage.
+Quoted TI420k/BPP100k/signs32k need a replacement-value inventory, not simply comparison with original contractor invoices.
+R5 says replacement cost, but R6 lists Actual Cash Value endorsement MUS01 01 30024 0621 and WA ACV form IL0157. Obtain exact forms and explanation of when ACV applies before accepting replacement-cost compliance.
+90% coinsurance is a valuation requirement with a possible underinsurance penalty, not a promise to pay only90% of every loss. It does not itself establish compliance with full-value insurance.
+L12.9 separately requires landlord to insure the Project; that does not eliminate tenant TI/property obligations. No recommendation is made to insure the entire building under tenant BPP.
+Sources L18–19, R5–6.
+
+4. Business income and utilities — APPARENT GAP / AMOUNT UNVERIFIED
+L12.4 expressly includes interruption caused by flooding and interruption of utility services for any reason, on or off the premises. BI must be sufficient for Base Rent, utilities and Tenant's Tax Payment. It does not specify a fixed indemnity duration.
+The $177,500 BI/EE quote does not demonstrate flood-related BI or the required utility coverage. No clearly identified utility-service endorsement appears in the supplied list; P7 lists flood among coverage not presented.
+The1/6 entry appears to be a monthly limitation, not a deductible as the retail proposal labels it. If it is the standard monthly-limit basis, $177,500/6 = approximately$29,583.33 per30-day BI period. Obtain actual form, waiting period, restoration period, extra-expense treatment and a worksheet. Do not assume a guaranteed six-month payout or apply the same cap to extra expense without wording.
+Ask broker to match the lease or identify precise exceptions for landlord acceptance. Sources L18, P4/7, R5–6.
+
+5. Workers' compensation / employers' liability — SEPARATE COVERAGE REQUIRED
+L12.3 requires statutory WC plus employers' liability $1M each accident/$1M each employee/$1M policy. P6 excludes WC from this package.
+WC certificate datedNovember20,2026 shows Smash District LLC / iSmash of Everett account current. “0 workers” relates to Q3 estimated full-time equivalents; it is not proof of current uninsured employees or absence of coverage.
+The certificate does not establish the separate$1M employers' liability requirement. Ask broker for Washington stop-gap/employers' liability evidence or appropriate coverage, and confirm current employee reporting with L&I.
+Washington WC is through L&I or certified self-insurance; do not request an ordinary private WC policy as the fix. The certificate states industrial-insurance accounts have no policy periods, cancellation dates, coverage limits or waiver of subrogation. Have landlord/bank accept suitable state evidence and clarify incompatible private-policy notice/waiver wording.
+Sources L18, P6, WC1 and Washington L&I guidance below.
+
+6. Parties and endorsements — NOT FULLY DEMONSTRATED
+L12.8 requires liability additional insured status for NW Prime Properties, Inc. and its mortgagees. Obtain exact legal names from Alex. Quaint Oak is the tenant's bank, not automatically the landlord's mortgagee.
+GL blanket additional insured, primary/noncontributory and waiver forms are indicated, but actual triggering terms and coverage for each required party need verification.
+L12.7/12.8 require primary/noncontributing terms; L12.8 requires nonvitiation protection for landlord, and at least30days prior insurer notice before cancellation OR coverage amendment. Lease has no express nonpayment exception. L12.5 also separately specifies15day glass cancellation notice.
+L12.10 requires policy waivers of subrogation; its contractual mutual release has negligence/willful-misconduct exceptions and should not be called unconditional.
+Obtain actual endorsements/wording, or identify unavailable requirements for written landlord acceptance. A certificate alone cannot create coverage or notice rights missing from the policy.
+Sources L18–19, G7, official WAC guidance below.
+
+7. Glass and building-owner condition — PARTIAL
+$50,000 glass is shown, but full replacement adequacy and chipped/cracked-glass terms must be checked against L12.4/12.5.
+R4 requires building owner to be named insured OR added via CP1219 Additional Insured—Building Owner. Tenant does not own the building; ask broker to satisfy this with the correct NW Prime entity without erroneously naming Smash District as owner. CP1219 is not shown in supplied form schedule.
+Lease Article12 itself does not expressly require landlord to be a property loss payee; this carrier condition is a separate issue.
+
+C. QUAINT OAK / SBA-LOAN COMPARISON
+
+1. BPP minimum — NUMERICAL MATCH
+C6 Schedule B minimum$41,652 versus quote$100,000. C5 also requires full replacement cost or maximum insurable value of business assets, so the numerical minimum alone is not enough. Verify current equipment/inventory and improvements values.
+
+2. Bank endorsements — NOT DEMONSTRATED
+C5 requires Lender's Loss Payable protection, non-invalidation by insured acts/omissions and at least10days prior cancellation notice.
+M1 requires:
+  Quaint Oak Bank ISAOA/ATIMA
+  501 Knowles Avenue
+  Southampton, PA18966
+  GL: certificate holder AND additional insured.
+  Business contents AND business interruption: certificate holder AND lender's loss payee.
+  WC: certificate holder.
+Obtain lender-specific operative endorsements, including protection requested for BI or a bank-approved alternative. Do not substitute an ordinary certificate-holder line or basic loss-payee designation for lender's-loss-payable protection.
+M uses a different address for real-estate hazard coverage; use the operational-policy address above subject to bank confirmation.
+
+3. BI — COVERAGE PROPOSED, ACCEPTANCE UNVERIFIED
+C6 requires BI throughout the loan and coverage/payment evidence7days before opening and at renewal, with no numeric BI minimum. “For life of loan” means maintaining policies during the loan, not a required loss-indemnity duration. Have Rose accept the amount/basis and endorsements.
+
+4. WC and signed affidavit — PARTIAL EVIDENCE
+C6 calls for proof7days before first hire; K states$1M minimum. S35 signed WC and Disability Compliance Affidavit instead calls for proof within7days after hiring, bank as certificate holder and10days cancellation notice, and mentions disability coverage.
+Ask Rose to reconcile these requirements with Washington L&I evidence and identify any employers' liability/stop-gap or disability evidence needed. Do not assume Washington PFML or L&I automatically satisfies a generic disability clause.
+The affidavit describes noncompliance as default, but this review does not establish noncompliance: employee dates, current reporting and bank acceptance are not fully verified.
+
+5. Construction-to-operation values — CLARIFY
+K expressly labels$444,470 “Builder's Risk / Betterments and Improvements Coverage.” This is construction-phase language, not a proven operational TI minimum. Quoted TI420k must be validated; do not characterize it as an established$24,470 contractual shortfall.
+Obtain confirmation of the transition from construction coverage to operating coverage, especially with punch-list work ongoing.
+
+6. Flood and life insurance — SEPARATE CHECKS
+C5 requests flood verification for business and pledged residence; K marks flood certifications received, but determinations/waivers were not reviewed. Ask bank whether flood insurance is required, independently of the lease's flood-related BI requirement.
+C2 requires$550,000 life coverage with at least10.5years remaining. S24 signed Life Insurance Pledge Letter requires maintaining the assigned Nationwide policy and bank consent to changes. These operational quotes do not replace that policy. K says policy/acknowledged assignment received; ongoing status not reverified.
+
+7. Recent bank correspondence
+Rose's November18 email says no particular amounts for BI/BPP/WC, only appropriate coverage. Do not treat that general statement as an explicit waiver of earlier written minima.
+November20 still requests BI/BPP/WC evidence for final draw. Owner November22 response discusses coverage and sends prior L&I evidence; bank acceptance was not established in archived correspondence.
+
+D. ADDITIONAL OPERATIONAL RISKS IN THE FIVE QUOTES
+
+- Actual activities: G5/X5 describe Rage Room; Splatter Room; Gift Shop. Lease permitted use includes axe throwing and snack bar (L33). If offered, get explicit inclusion of axe throwing, food/beverage and all actual operations. A marketing brochure about axe throwing is not coverage.
+- Participant exposures: medical payments excluded; assault/battery limited to100k with no excess. No specifically titled participant-injury exclusion was found, but full policy forms were unavailable; cannot certify all participant injuries covered.
+- G7 lists exclusions titled Fire or Fire-Related Injury or Damage (CAS3125-0623), All Construction and Land Preparation (CAS3187-0626), injury to independent contractors/subcontractors (CAS3181-0621), and water-related injury/property damage (CAS3086-1121). Obtain full texts and examples, especially for fire liability to the landlord and remaining Carney work. Titles alone do not establish every exclusion's scope. GL fire exclusions do not mean the separate property policy excludes all fire damage.
+- Property expressly excludes theft (R5/CP1033). Material business/equipment exposure; request option to include it and bank acceptance if remaining excluded. Neither reviewed lease nor commitment expressly names theft, so this is not a proven standalone breach.
+- GL supplementary payments and excess defense may erode limits; confirm practical available limits and lease follow-form requirements.
+- Terrorism is treated differently across layers: GL quote includes certified terrorism with no added premium; property offer239+tax and excess200+tax are separate elections. Reconcile the retail blanket terrorism-rejection request policy by policy.
+- Broker email lists an Accident Quote, but no separate accident quote/premium is among the five supplied PDFs. Ask whether a participant-accident policy is intended and whether extra cost applies; it is not established as a lease/lender requirement.
+- Binding conditions require protective gear, screening outside objects and excluding toxic/combustible/chemical items; confirm operations can comply and obtain complete conditions.
+- GL and excess are sales-auditable. Stated exposures350k rage/splatter and5k gift sales must be accurate; confirm axe/food classification and audit rate. Retail excess11.2600 differs from carrier11.35 per1k; request reconciliation.
+- Minimum-earned premiums/fully earned fees and cancellation penalties limit refunds. Do not assume canceling a financed policy clears the finance debt.
+
+E. BINDING AND FINANCE CORRECTIONS
+
+The proposed retail period is11/13/2026–11/13/2027, but GL carrier pages show11/11/2026–11/11/2027. Excess carrier effective date and underlying period remainTBD. GL quote expiry printed11/11/2026 conflicts with wholesale validity language. Obtain actual binder numbers, dates and written confirmation of current coverage/continuity; a past proposal date does not establish current insurance. Do not assume no coverage exists merely because this packet contains only quotes.
+
+Finance F1–2:
+- FIRST Insurance Funding is the premium financier, separate from Quaint Oak.
+- Security interest/cancellation authority on default; possible unpaid deficiency and continuing interest after cancellation.
+- Commercial late charge after5days:5% of installment or lawful maximum, per terms.
+- Prepayment refund basis refers to Rule of78s; request actual payoff/refund calculation.
+- Agreement effective only upon FIRST written acceptance; blank signatures/policy numbersTBD are not evidence of acceptance.
+- Conditional finance loss-payee interest for a loss that fully earns premium should be reconciled with Quaint Oak's lender rights.
+- Financing is optional under the agreement; compare$15,303.20 cash with$15,917.74 scheduled financed total, excluding any later late/audit/optional-coverage charges.
+
+Administrative: P5 appears to swap property tax labels; wholesale breakdown identifies surplus-lines tax100.60 and stamping15.09. Total is unchanged. Request corrected declaration/proposal rather than payment based on an inconsistent summary.
+
+F. REQUEST TO BROKER / LANDLORD / BANK
+
+Broker — provide one corrected, complete package:
+1. Bound-policy/binder status, consistent dates and current quote validity; final declarations and every listed endorsement.
+2. Written lease Article12 comparison, including insurer admission, flood-related BI, utility interruption, employers' liability, notices, nonvitiation, waivers and excess follow-form scope.
+3. NW Prime/its mortgagee liability endorsements, property building-owner CP1219 if required, and all Quaint Oak endorsements using correct name/address.
+4. RCV/ACV explanation, updated TI/BPP/sign/glass valuation, BI worksheet and1/6 interpretation, theft option, fire/construction exclusion wording and coverage for actual axe-throwing/other operations.
+5. Evidence of$1M/$1M/$1M employers' liability/stop-gap coverage, separate from L&I, and explanation of any disability requirement.
+6. Itemized revised premiums, optional accident/terrorism coverage and accurate financing schedule.
+
+Alex — request written acceptance of specific disclosed deviations if broker cannot match lease, especially non-admitted carriers and broad utility/flood/notice wording. Ask for correct landlord mortgagee identities. Do not assume informal receipt equals documented acceptance of every discrepancy.
+
+Rose — submit corrected property/BI/GL evidence, actual lender endorsements and current L&I/employers' liability evidence; ask written acceptance, operational TI values, flood determination, WC/disability evidence interpretation, and full executed loan/security agreements. Do not characterize this review as bank approval.
+
+G. OFFICIAL REFERENCE CHECKS
+
+Washington L&I, private workers' compensation not permitted; L&I or certified self-insurance:
+https://www.lni.wa.gov/insurance/insurance-requirements/do-i-need-a-workers-comp-account/index
+
+WAC284-30-355, certificate cannot create coverage or notice rights absent from policy/endorsement:
+https://app.leg.wa.gov/waC/default.aspx?cite=284-30-355
+
+These official sources support the state-specific evidence recommendations. Contract requirements above come from the user's documents, not a generic SBA webpage. This is a document comparison, not a carrier underwriting decision or an opinion that a claim will necessarily be covered.
+
+PRESERVATION
+Five supplied PDFs copied byte-for-byte and hashes checked. Original files and prior evidence preserved. The source manifest identifies reference documents. Email evidence is preserved as connector-returned content; no claim of native .eml export or forensic authenticity. Manual lease transcription clearly labeled. No sending, signing, binding or payment occurred.
+

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "generated_at_local": "2026-12-02T13:00:00-08:00",
+  "algorithm": "SHA-256",
+  "output": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/contracts/2026-12-02_hvac_lease_verification.txt",
+    "size_bytes": 8099,
+    "sha256": "8acbe0db5756f7b9f59ee463cd235ec5eefab1cbe6c1ba3f08ad9d63dc55d803"
+  },
+  "sources": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Lease-2025-SmashDistrictLLC.pdf",
+      "sha256": "ef42bb75c32bac8442bdaabcafc07080b044ee3000777a3e24dbdd4e97660eda"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-19_hvac_notice_and_responsibility_review.json",
+      "sha256": "8a783bc957a89fd61eda6627caba0ec3a6513075011c65adbd219db5691e899d"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-16_refresh.json",
+      "sha256": "9c576d0023ec44a0697ea9b69c41c3fcb8934d041f5a4a6d2e2046199d36a083"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-24_refresh.json",
+      "sha256": "b7c9586bbbf5e390d33dcb5ec7c2112ca11caa02aa356bd77a48d1ac17352d4f"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-28_refresh.json",
+      "sha256": "53c3855583d9f94b01df349565dc70aa88dca1350171099472acb511340546db"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-30_refresh.json",
+      "sha256": "40066fbbd291b758622e61f72691beb8e4531f5fe5a0ec04c89ea1ca34abe2f1"
+    }
+  ],
+  "notes": [
+    "Read-only lease and evidence review; no email sent.",
+    "The legal assessment is contractual issue-spotting, not legal advice."
+  ]
+}
+

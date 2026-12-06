@@ -1,0 +1,51 @@
+{
+  "created_at_local": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "purpose": "SHA-256 integrity record for the Leavitt-versus-Insurance-Allies/SPG comparison and its source PDFs.",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-12-02_leavitt_desktop_duplicate_manifest.json",
+      "sha256": "8295ce58d9e86a47a1a345bb80daa2d339f5bc49f1c15d19405394d58c215df6"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-12-02_leavitt_vs_insurance_allies_spg_comparison.txt",
+      "sha256": "d073f9ecf13bd35397432e782b1705173ae3241a6d298c53372c111065df6c67"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-12-02_leavitt_gl_audit_and_six_month_bi.txt",
+      "sha256": "e9daabe528b5688a51b50184f195acb39523d2d64fa5860aaa4405e0be575cd4"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/CP Specimen Policy.pdf",
+      "sha256": "360f9479554a396b209b78caf90a5cbbd49dbd42d00e36abef1c21f03a4ae0e6"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/GL Specimen Policy.pdf",
+      "sha256": "8a5e2d38e3403936be46d3656fa7c60d63770b021aeddebc2c36f3411d0e91c9"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/XS Specimen Policy.pdf",
+      "sha256": "4208238033eb38b80fc116f9253f271d611a66e3d528ef4cb3020cefe61b3691"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Insurance Proposal.PDF",
+      "sha256": "2ee3fd8ed8ff645b865f2448c435501face806b075d5d9efa76898ccb8778bb6"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refresh Prop Quote SPG.PDF",
+      "sha256": "8d0a6ee5ad1314d8d2ade38a5c42992b5d861d2e7efaed7b788c97b5b91bcf83"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed GL Quote SPG.PDF",
+      "sha256": "01c3baed67eb00e6573c0a3b1734faaedc942cb0536633b832411c21bc6b0cd8"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed Excess Quote SPG.PDF",
+      "sha256": "24690d71321f6939b4edfd578006e3400e0faeb82ce2aefa3ceb9772af525f19"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Finance Agreement.PDF",
+      "sha256": "240917ac79dcd2d003539e876bdbc82a7422483afce5b5bf4f787135de012891"
+    }
+  ]
+}

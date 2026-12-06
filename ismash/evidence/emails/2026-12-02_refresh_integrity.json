@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-02T16:40:16Z",
+  "algorithm": "SHA-256",
+  "checked_through_utc": "2026-12-02T16:37:35Z",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-02_refresh.json",
+      "size_bytes": 214924,
+      "sha256": "5c3540c5afc4a5087a11135d9f7a92e8cde3929fc77ce11fe6fb4b03a6209fe5"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-02_refresh_summary.txt",
+      "size_bytes": 5981,
+      "sha256": "c66116cc93d5d312bf5b707f58d9cd8a1fe0a88c1847ea3d41ab834f1e62aed3"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-02/06152026_CCMORT.pdf",
+      "size_bytes": 49867,
+      "sha256": "74412f27083914d397f2e3c749de3a48976c402d053ce90dfb528f8d641b2971"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-02/20261106070547412.pdf",
+      "size_bytes": 622393,
+      "sha256": "e59b6e332c748595fe430dce8c87e30bde513df1fed3f17c1539dea7db9dff2f"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-02/DBA_and_License_L0031639911.pdf",
+      "size_bytes": 237666,
+      "sha256": "defa93a7015cba79db1a7152e86853820d15f58fc6973a3aac1c1ccf3451370d"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-02/Smash District LLC.pdf",
+      "size_bytes": 299905,
+      "sha256": "56c282f724f804a1d92d54e6e408515a17483f1b2781ecec52d1862fe93acbec"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/CP Specimen Policy.pdf",
+      "size_bytes": 658209,
+      "sha256": "360f9479554a396b209b78caf90a5cbbd49dbd42d00e36abef1c21f03a4ae0e6"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/GL Specimen Policy.pdf",
+      "size_bytes": 4604325,
+      "sha256": "8a5e2d38e3403936be46d3656fa7c60d63770b021aeddebc2c36f3411d0e91c9"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/XS Specimen Policy.pdf",
+      "size_bytes": 349878,
+      "sha256": "4208238033eb38b80fc116f9253f271d611a66e3d528ef4cb3020cefe61b3691"
+    }
+  ],
+  "notes": [
+    "The JSON archive preserves 28 selected Outlook messages with full connector-provided bodies and headers.",
+    "Attachment byte counts in this manifest are local materialized file sizes; Outlook-reported sizes are preserved separately in the archive.",
+    "No mailbox state was changed during this refresh."
+  ]
+}
+

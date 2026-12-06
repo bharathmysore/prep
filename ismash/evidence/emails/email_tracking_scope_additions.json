@@ -1,0 +1,15 @@
+{
+  "description": "Additive contacts/domains that must be included in every future iSmash email refresh. This file does not replace the broader franchise tracking scope recorded in conversations.md and prior refresh archives.",
+  "updated_local_date": "2026-11-23",
+  "contacts": [
+    {
+      "name": "Ashley Michalson",
+      "email": "ashley-michalson@leavitt.com",
+      "domain": "leavitt.com",
+      "category": "Insurance broker / competing quote",
+      "added_local_date": "2026-11-23",
+      "search_both_directions": true,
+      "history_start": "2024-01-01"
+    }
+  ]
+}

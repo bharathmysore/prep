@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-11-26T19:39:11.888Z",
+  "archive": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh.json",
+    "sha256": "840f43783a13af2dd8008f87827e829a0e0d002406a849b85536cc105757c3b2",
+    "bytes": 51109,
+    "hash_exit": 0,
+    "wc_exit": 0
+  },
+  "summary": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh_summary.txt",
+    "sha256": "0bfa0b2fd4f2c4de9d29fdc35428ce84bf9de78be46691d92b7e2343a581c03d",
+    "bytes": 3218,
+    "hash_exit": 0,
+    "wc_exit": 0
+  },
+  "complete_message_count": 5,
+  "attachment_count": 0,
+  "note": "The archive SHA-256 protects the complete connector message bodies and metadata as a whole."
+}
+
+

@@ -1,0 +1,116 @@
+ASHLEY/LEAVITT OFFER VS PRIOR INSURANCE ALLIES/SPG PACKAGE
+Review date: November 28, 2026
+
+Scope
+-----
+This compares Ashley Michalson/Leavitt's November 25, 2026 email offer with the
+earlier Insurance Allies/SPG quote package. Ashley supplied only an email
+summary, not the carrier quotes, form schedules, endorsements, or exclusions.
+Accordingly, an item omitted from Ashley's email is an unresolved comparison
+gap, not proof that the item is excluded.
+
+Confirmed numerical differences
+--------------------------------
+
+Coverage                         Ashley/Leavitt       Prior IA/SPG        Difference
+Annual cash premium              $13,890.29           $15,303.20          -$1,412.91 (-9.23%)
+Tenant improvements/betterments  $500,000             $420,000            +$80,000 (+19.05%)
+Business personal property/stock $50,000              $100,000            -$50,000 (-50.00%)
+Business income/extra expense    $100,000             $177,500            -$77,500 (-43.66%)
+Property deductible              $1,000               $1,000              no change
+GL each occurrence               $1,000,000           $1,000,000          no change
+GL general aggregate             $2,000,000           $2,000,000          no change
+GL products/completed operations $2,000,000           $2,000,000          no change
+Personal/advertising injury      $1,000,000           $1,000,000          no change
+Damage to rented premises        $100,000             $100,000            no change
+Medical payments                 excluded             excluded            no change
+GL deductible                    $2,500 per claim      $1,500 per occ.      +$1,000 (+66.67%)
+Excess each occurrence/aggregate $2M / $2M            $2M / $2M           no headline-limit change
+
+The prior $1,500 GL deductible expressly applied to coverages, damages, and
+expenses. Ashley's email says only "$2,500 per claim," so its expense treatment
+cannot be assumed to be identical.
+
+Coverage Ashley affirmatively describes
+---------------------------------------
+- Special Cause of Loss.
+- Replacement cost on BPP/stock and tenant improvements/betterments.
+- Sexual Misconduct Liability included in the primary GL.
+- Automatic Additional Insured status when required by a qualifying
+  non-construction contract/agreement.
+
+Items affirmatively shown in the prior package but not addressed in Ashley's
+email summary
+----------------------------------------------------------------------------
+- Outdoor signs: $32,000.
+- Plate glass: $50,000.
+- Equipment breakdown.
+- 90% coinsurance on BPP and tenant improvements.
+- Business-income 1/6 monthly limitation.
+- Theft exclusion under the prior Special Cause of Loss form.
+- Assault-and-battery coverage at $100,000 each event/$100,000 aggregate,
+  with defense within the sublimit.
+- Blanket waiver of subrogation and primary/noncontributory GL language.
+- Excess defense within limits, non-drop-down status, and the prior excess
+  exclusion for assault, battery, abuse, or molestation.
+- Carrier names, A.M. Best ratings, Washington non-admitted/surplus-lines
+  status, form schedules, policy exclusions, terrorism treatment, policy
+  dates, taxes/fees, minimum-earned terms, audit terms, and financing terms.
+
+These are disclosure gaps, not confirmed Ashley exclusions. In particular,
+"Special Cause of Loss" does not establish that theft is covered; the prior
+package also used Special Cause of Loss but expressly excluded theft.
+
+Material interpretation
+-----------------------
+1. Ashley is $1,412.91 cheaper on the quoted annual cash price and adds $80,000
+   of tenant-improvement protection.
+2. The savings come with materially less scheduled protection for contents
+   (-$50,000) and lost income/extra expense (-$77,500), plus a $1,000 higher
+   GL deductible.
+3. Ashley's $50,000 BPP limit exceeds Quaint Oak's identified $41,652 minimum,
+   but adequacy still depends on the replacement value of the actual equipment,
+   inventory, and stock.
+4. Ashley's $100,000 BI/EE limit is below both the prior $177,500 offer and the
+   owner's earlier $250,000 comparison request. The email does not establish a
+   12-month actual-loss-sustained basis, utility interruption, flood-triggered
+   BI, waiting period, restoration period, or monthly limitation.
+5. Ashley's $500,000 TI limit is $80,000 above the prior offer but $25,000 below
+   the owner's earlier $525,000 request.
+6. Sexual misconduct coverage may be useful for a venue serving minors, but
+   its limit, deductible, defense treatment, exclusions, and whether the excess
+   follows it are unknown.
+7. The prior package identified non-admitted insurers. Ashley supplied no
+   carrier identity or admitted-status information, so lease compliance cannot
+   yet be validated.
+8. Neither Ashley's email nor the prior package demonstrates complete workers'
+   compensation/employers-liability compliance.
+
+Information to obtain from Ashley before treating the offer as superior
+---------------------------------------------------------------------
+- Full carrier quote(s), carrier names, A.M. Best ratings, and Washington
+  admitted/non-admitted status.
+- Complete forms, endorsements, exclusions, and all property sublimits,
+  including signs, glass, theft, equipment breakdown, water/sprinkler leakage,
+  utility interruption, and flood treatment.
+- BI worksheet and exact coverage basis: amount, period of restoration,
+  waiting period, monthly limitation, and actual-loss-sustained status.
+- GL treatment of deductibles/defense costs; sexual-misconduct limit and
+  exclusions; fire, construction, subcontractor, and water exclusions.
+- Excess follow-form schedule, defense treatment, drop-down status, and whether
+  sexual misconduct is covered by the excess.
+- Endorsements needed for NW Prime, mortgagees, Quaint Oak, and iSmash,
+  including additional insured, primary/noncontributory, waiver of subrogation,
+  lender loss payable, nonvitiation, and cancellation notice provisions.
+- Exact effective dates, taxes and fees, minimum-earned terms, audit terms,
+  payment plan, and financing cost.
+
+Sources reviewed
+----------------
+- Ashley/Leavitt November 25 offer preserved in:
+  /Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh.json
+- Prior proposal and carrier quote package in:
+  /Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/
+- Prior lease/lender comparison:
+  /Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/insurance_lease_lender_review.txt
+

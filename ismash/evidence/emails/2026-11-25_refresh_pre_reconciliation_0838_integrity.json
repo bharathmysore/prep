@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-11-25T16:42:17.482Z",
+  "status": "superseded_partial_pass_preserved_for_provenance",
+  "archive": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-25_refresh_pre_reconciliation_0838.json",
+    "sha256": "88da1394fd4c7635c0b58ccdeba911403c5567b068f00b4b5489002c8260d395",
+    "bytes": 35819
+  },
+  "summary": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-25_refresh_pre_reconciliation_0838_summary.txt",
+    "sha256": "949da4dc511e6f87716413d4d38805c305272ee472b5d46985480ec090e33332",
+    "bytes": 1953
+  }
+}
+

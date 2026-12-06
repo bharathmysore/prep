@@ -1,0 +1,253 @@
+LEAVITT GL SALES AUDIT AND SIX-MONTH BUSINESS-INCOME FOLLOW-UP
+Review date: December 2, 2026
+
+Interpretation
+--------------
+"6m of revenue" is interpreted as six months of revenue, not $6 million.
+The business does not yet have enough operating history to establish a reliable
+annual gross-sales figure. The previously discussed $200,000 amount should not
+be treated as a final revenue representation or agreed audit basis.
+
+GL gross-sales rating basis
+---------------------------
+The $100,000 in the Leavitt GL specimen is not a coverage limit. It is the
+estimated annual gross-sales exposure used to calculate the deposit premium.
+
+Leavitt GL displayed page 18 shows:
+
+- Classification: Family Entertainment Centers, code 81070.
+- Premium base: S, meaning Gross Sales.
+- Estimated gross sales: $100,000.
+- Rate: $62.50 per $1,000 of sales.
+- Classification deposit premium: $6,250.
+- Sexual Misconduct premium: $750.
+- Total GL deposit premium: $7,000.
+
+The GL declarations mark the premium as subject to annual audit. The audit
+condition permits the carrier to calculate earned premium from the actual
+records and bill or refund the difference. Therefore, $7,000 is not a fixed
+annual GL price if actual auditable sales differ materially.
+
+For sensitivity only, if annual auditable sales were ultimately $200,000 and
+Leavitt retained the same Family Entertainment classification and $62.50 rate,
+the illustration would be:
+
+- $200,000 / $1,000 x $62.50 = $12,500 classification premium.
+- Plus $750 Sexual Misconduct = $13,250 core GL premium.
+- Difference from the current $7,000 deposit = approximately $6,250.
+
+That illustration excludes TRIA, tax, stamping, fees, credits, changed rates,
+reclassification, and underwriting changes. It is not a firm audit invoice.
+It demonstrates why the $100,000 estimate and operations classification must
+be corrected before binding.
+
+Business Income / Extra Expense target
+--------------------------------------
+Because there is not yet reliable operating history, a six-month gross-revenue
+target cannot be finalized from actual results. To avoid reducing protection
+based on an uncertain startup estimate, request $177,500 and complete a
+Business Income worksheet. A 1/6 monthly limitation on $177,500 would cap each
+30-day period at about $29,583.33. That is a monthly payment cap, not a
+deductible and not a guarantee of six months of payment.
+
+Business Income is not paid as gross sales. The Leavitt form measures covered
+loss using net income plus normal operating expenses that continue during the
+shutdown, including applicable payroll. A Business Income worksheet should
+therefore include projected net income and continuing rent, NNN/tax payments,
+utilities or other contracts, retained payroll, and other continuing expenses.
+
+Coinsurance and Extra Expense
+-----------------------------
+Leavitt currently applies 80% BI coinsurance:
+
+- A $100,000 limit avoids a coinsurance penalty only if the annual BI worksheet
+  value is no more than $125,000.
+- For illustration, if the completed worksheet value were $200,000, the 80%
+  coinsurance requirement would be $160,000. Gross sales and BI worksheet value
+  are not the same, so the worksheet—not an unsupported sales estimate—must
+  determine the final requirement.
+
+Extra Expense shares the same Leavitt BI/EE limit. Consequently, leaving the
+combined limit at $100,000 does not preserve the full six-month revenue target
+for Business Income if funds are used for temporary space, relocation,
+expedited repairs, or other covered Extra Expense.
+
+Recommended request
+-------------------
+Because reliable annual revenue has not yet been established, do not represent
+$100,000, $200,000, or another amount as a final sales forecast without an
+agreed, documented basis. Ask Leavitt to work with the owner to establish a
+reasonable provisional GL rating exposure, provide pricing at multiple sales
+bands, and explain the annual audit adjustment.
+
+Independently, to remain conservatively protected during an interruption,
+request at least $177,500 BI/EE rather than allowing the uncertain GL sales
+estimate to reduce the coverage limit.
+
+Ask Leavitt to quote at least $177,500 of Business Income/Extra Expense with a
+1/6 Monthly Limit of Indemnity and Business Income Agreed Value based on the
+completed worksheet. If Extra Expense shares the $177,500 limit, request a
+separate/additional Extra Expense limit or increase the combined limit so it
+does not reduce the intended Business Income protection. If the worksheet
+requires a higher limit, quote the higher amount.
+
+Also request a 180-day Extended Business Income period if the business needs
+six months of recovery after reopening, reduction/removal of the 72-hour BI
+waiting period, utility-services time-element coverage, equipment-breakdown
+BI/EE. Increasing the limit alone does not add those causes of loss.
+
+Copy-ready broker request
+-------------------------
+Subject: Request for corrected insurance quote and policy terms - Smash District LLC
+
+Hi Ashley,
+
+Thank you for providing the specimen policies. Before we make a binding
+decision, please revise the proposal to address the coverage requirements and
+document discrepancies below.
+
+Our objective is to obtain comprehensive coverage using the limits and
+endorsements stated below while retaining any Leavitt terms that are already
+broader or higher. Because this is a newly operating business, we do not yet
+have sufficient operating history to confirm a reliable annual gross-sales
+figure. Any provisional GL rating estimate must be developed and documented
+with us, and it must not be used to reduce the requested coverage limits.
+
+At minimum, please quote the following:
+
+- $500,000 Tenant Improvements and Betterments.
+- $100,000 Business Personal Property/Stock.
+- At least $177,500 Business Income/Extra Expense with a 1/6 Monthly Limit of
+  Indemnity and Business Income Agreed Value, increased if the completed
+  worksheet requires more.
+- $1,000 property deductible or better, with its application to each coverage
+  clearly identified.
+- $32,000 outdoor-sign coverage.
+- $50,000 specifically scheduled plate-glass/building-glass coverage.
+- Equipment Breakdown, including resulting Business Income/Extra Expense where
+  available.
+- Replacement-cost valuation for BPP and Tenant Improvements.
+- Primary GL limits of $1 million each occurrence, $2 million general
+  aggregate, $2 million products/completed operations, and $100,000 damage to
+  rented premises.
+- A GL deductible no greater than $1,500 per occurrence, with treatment of
+  damages and defense/claim expenses clearly stated.
+- $100,000 each-event/$100,000 aggregate Assault-and-Battery coverage, with
+  defense-cost treatment clearly stated.
+- Written-contract and required-party Additional Insured coverage, blanket
+  Primary and Noncontributory wording, and blanket Waiver of Subrogation,
+  including the endorsements required for NW Prime, Quaint Oak and iSmash
+  Franchising.
+- $2 million each-occurrence/$2 million aggregate Excess Liability, with no
+  gaps caused by an incomplete underlying schedule and with defense treatment
+  clearly stated.
+
+Please do not add exclusions that would materially narrow the requested
+coverages or reduce any broader Leavitt protection. In particular, please
+retain theft coverage if available and retain Sexual Misconduct coverage if it
+is intended to be included, subject to resolving the form conflicts below.
+
+I also need written reconciliation of the following material differences
+between your email and the attached specimen policy documents:
+
+1. Business Income waiting period: Your email states that the underwriter
+   advised there is no waiting period. The attached Business Income form states
+   that the period of restoration for Business Income begins 72 hours after the
+   direct physical loss or damage. Please confirm the intended waiting period
+   and provide the endorsement that removes it if there is intended to be no
+   waiting period.
+2. Outdoor signs: Your email states that signs are currently included up to
+   $25,000. The attached property specimen shows only the standard extension of
+   $2,500 per sign, and I did not find an endorsement increasing that amount to
+   $25,000. Please schedule $32,000 and provide the applicable endorsement,
+   total limit, and any per-sign sublimit.
+3. Sexual Misconduct: Your email states that Sexual Misconduct Liability is
+   excluded under the current quote and can be added subject to a sublimit. The
+   attached GL specimen schedules form CSIA405-A, shows a $750 premium for that
+   coverage, and includes a $100,000 each-claim/$100,000 aggregate endorsement
+   with a $2,500 deductible and defense expenses within the limit. The specimen
+   also contains a broad Assault-or-Battery exclusion that expressly includes
+   sexual assault. Please confirm whether Sexual Misconduct coverage is included
+   or excluded and explain how these forms are intended to coordinate.
+4. Extra Expense: Your email states that the underwriter did not separately
+   clarify whether Extra Expense is within or in addition to the $100,000 limit.
+   The attached specimen appears to make BI and Extra Expense share the same
+   $100,000 limit. Please confirm this and show any separate or additional Extra
+   Expense limit in the revised documents.
+5. Annual audit: Your email states generally that the carrier is subject to an
+   annual audit. The specimens mark GL as auditable but mark the property and
+   excess coverage parts as not auditable. Please confirm the audit treatment
+   for each coverage part.
+6. Plate glass: Your email states that glass coverage can be added specifically,
+   but the attached property specimen does not show a separately scheduled
+   plate-glass or building-glass limit. Please add $50,000 of specific
+   plate-glass/building-glass coverage and provide the applicable endorsement.
+   Please confirm whether it covers the glass for which we are responsible
+   under the lease, including exterior and interior building glass as
+   applicable, and identify the valuation basis, deductible, covered causes of
+   loss, and any exclusions or sublimits.
+
+Please issue a corrected quote, declarations, and form schedule that state the
+actual offered terms consistently. If the email describes the intended offer,
+please include the endorsements needed to make the policy documents match it.
+If the specimen language describes the intended offer, please correct the email
+summary and proposal accordingly.
+
+The GL premium schedule currently uses only $100,000 of auditable gross sales.
+We do not yet have sufficient operating history to confirm a reliable annual
+gross-sales figure, so please do not treat $100,000—or any other estimate—as an
+agreed final representation without documenting the basis with us. Please
+explain how the current $100,000 figure was developed, confirm the definition
+of auditable gross sales, and work with us to establish a reasonable provisional
+estimate using the business plan and available operating information.
+
+Please identify the classifications and sales categories applicable to each of
+our operations, including smash/rage rooms, paint/splatter rooms, parties,
+merchandise/gift sales, food or beverage, axe throwing if applicable, and any
+other covered activity. Please provide premium illustrations at $100,000,
+$200,000, and $300,000 of annual auditable sales and explain how the annual
+audit and any additional or return premium will be calculated. We will update
+the estimate as reliable operating results become available.
+
+For Business Income and Extra Expense, our objective is protection equivalent
+to a conservatively calculated interruption period. Because we do not yet have
+reliable annual operating history, please do not reduce this coverage based
+solely on the provisional GL gross-sales estimate. Please use at least $177,500
+as the requested BI/EE limit.
+
+Please complete a Business Income worksheet using projected net income and all
+continuing operating expenses, including rent, NNN/tax obligations, utilities,
+retained payroll, and other continuing expenses. Please ensure the quoted limit
+and structure avoid an 80% coinsurance penalty.
+
+Please quote at least $177,500 of Business Income/Extra Expense with a 1/6
+Monthly Limit of Indemnity and Business Income Agreed Value based on the
+completed worksheet. If Extra Expense shares that limit, please also quote a
+separate/additional Extra Expense limit or increase the combined limit
+accordingly. Please confirm that the Agreed Value provision suspends the 80%
+Business Income coinsurance condition for the applicable policy period. If the
+worksheet requires a higher limit, please quote the higher amount.
+
+Please also show the cost and forms for a 180-day Extended Business Income
+period, removal or reduction of the 72-hour waiting period, utility-services
+time-element coverage, and equipment-breakdown BI/EE. Please separately itemize
+the premium for the $50,000 plate-glass/building-glass coverage requested
+above.
+
+Please provide the revised limits, classifications, forms, endorsements, and
+itemized premium. This request is for revised terms and is not authorization to
+bind, modify, or cancel coverage.
+
+Thank you,
+Bharath
+
+Sources
+-------
+- evidence/insurance/attachments/2026-12-02/GL Specimen Policy.pdf
+  Displayed pages reviewed: 1, 16, 18, 34.
+- evidence/insurance/attachments/2026-12-02/CP Specimen Policy.pdf
+  Displayed pages reviewed: 16-17, 49, 53-57.
+- evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed GL Quote SPG.PDF
+  Displayed pages reviewed: 5-6.
+- evidence/insurance/2026-11-22_operational_review/2026-2027 Refresh Prop Quote SPG.PDF
+  Displayed page reviewed: 5.

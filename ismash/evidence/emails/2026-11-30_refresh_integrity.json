@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-11-30T23:01:46Z",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-30_refresh.json",
+      "bytes": 329213,
+      "sha256": "40066fbbd291b758622e61f72691beb8e4531f5fe5a0ec04c89ea1ca34abe2f1"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-30_refresh_summary.txt",
+      "bytes": 5352,
+      "sha256": "14cd45db26606d1f91a62d2dfd7b7910287e4e6f7fb15dbba1bef8457c28f58c"
+    }
+  ],
+  "preserved_relevant_messages": 13,
+  "material_attachments": 0,
+  "previous_boundary_local": "2026-11-28 20:40:34 PST",
+  "final_recheck_local": "2026-11-30 15:01:46 PST",
+  "mutation_statement": "Read-only refresh; no mailbox or external-state changes."
+}
+

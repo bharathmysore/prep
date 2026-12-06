@@ -1,0 +1,87 @@
+FIRE-ALARM MONITORING LEASE REVIEW — DECEMBER 4, 2026
+
+Question
+Whether NW Prime may require Smash District LLC to maintain and directly pay
+for an active fire-alarm monitoring subscription.
+
+Conclusion
+The lease supports continuous monitoring when required for lawful and safe
+operation, but responsibility depends on whether the service is part of the
+Landlord-provided base/building system or is dedicated/additional to Suite 1.
+
+1. Landlord's base-system obligation
+- Exhibit D, PDF page 43 / D-1: Landlord agreed to install a fire-alarm
+  system if requested and required by the City of Everett or other authority.
+- Exhibit E section 1, PDF page 44 / E-1: Tenant's Work excludes Landlord's
+  Work described in Exhibit D.
+- The original required base-system installation therefore remains Landlord's
+  responsibility.
+
+2. Tenant's monitoring and suite-specific obligations
+- Exhibit E section 6 and section 6.9, PDF pages 47-48 / E-4-E-5: Tenant, at
+  its expense, performs fire-alarm work in addition to Landlord's Work.
+  Section 6.9 expressly includes fire-alarm monitoring, but limits it to items
+  additional to the base system provided by Landlord and required by the
+  authority having jurisdiction.
+- Article 6.7, PDF page 11 / printed page 10: Tenant pays for legal
+  requirements occasioned by or required for Tenant's business.
+- Article 7.1, PDF page 12 / printed page 11: Tenant pays for utilities,
+  maintenance and all other services to the Premises.
+- Article 8.5, PDF page 13 / printed page 12: Tenant pays to comply with
+  governmental requirements applicable to the Premises or its operations.
+- Article 9.1, PDF page 14 / printed page 13: Tenant maintains systems
+  exclusively serving the Premises; Landlord maintains systems not
+  exclusively serving the Premises.
+
+3. Building-wide service and CAM
+- Article 5.1.1, PDF pages 5-6 / printed pages 4-5: Operating Costs include
+  alarm/security service and maintenance/service contracts.
+- Article 5.2, PDF page 9 / printed page 8: Tenant pays its percentage of
+  ordinary Operating Costs; an above-standard increase directly related to
+  Tenant's business may be passed through directly.
+- Rider 1 identifies Tenant's Percentage as 8.60%.
+- If monitoring serves the building/base system or multiple occupants,
+  Landlord should generally procure/control it and charge only the proper CAM
+  share or a documented Tenant-specific increment.
+
+4. Contractual limits on Landlord's request
+- The lease does not name Bay Alarm, require Tenant to be the direct account
+  holder, or specify a subscription price, term, auto-renewal or cancellation
+  provision.
+- Landlord may not shift the Exhibit D base-system installation to Tenant by
+  calling it monitoring.
+- Direct monitoring invoices should not duplicate amounts already included in
+  CAM.
+- Landlord should identify the City/fire-marshal, permit, occupancy or insurer
+  requirement for continuous monitoring and show whether the service is
+  suite-only or building-wide.
+- Article 14.1.6, PDF page 23 / printed page 22 gives a 30-day period after
+  written notice for an ordinary nonmonetary covenant default. This does not
+  override an immediate governmental or life-safety directive.
+
+5. Email history relevant to allocation
+- October 12, 2026: Motion Property Group told Bay Alarm to delay monitoring
+  until the tenant opened and to hold billing.
+- December 3, 2026: Katie stated future monitoring invoices should go directly
+  to the tenant. Bharath requested the procedure to update contacts for active
+  monitoring.
+- December 3-4, 2026: Bay Alarm requested an emergency notification list and
+  offered to update contact information.
+- No City or Fire Marshal statement was located in the reviewed record that
+  expressly identifies who must hold or pay the monitoring contract.
+- Prospective activation/contact coordination does not, by itself, establish
+  liability for pre-opening or suspended-period invoices.
+
+Recommended position
+Keep monitoring active while asking for written confirmation of system scope,
+the legal/permit basis for continuous monitoring, vendor contract and pricing,
+allocation as direct service versus CAM, and confirmation that there is no
+duplicate charge. If paying prospectively to avoid a life-safety lapse, state
+that payment does not concede responsibility for the Landlord's base-system
+costs or disputed historical charges.
+
+Source
+/Users/bmysoren/Desktop/2026/iSmash/Lease-2025-SmashDistrictLLC.pdf
+Outlook monitoring thread through December 4, 2026.
+
+No email was sent and no monitoring contract was modified.

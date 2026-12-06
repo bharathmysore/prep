@@ -1,0 +1,228 @@
+PRIOR INSURANCE ALLIES/SPG PACKAGE - DETAILED COVERAGE REVIEW
+Review date: November 28, 2026
+
+Important limitation
+--------------------
+The supplied documents are quotes and form schedules, not a binder or issued
+policy. A form title confirms that an endorsement was intended to be attached,
+but the full endorsement wording was not supplied. The issued policy and full
+endorsements would control.
+
+1. OUTDOOR SIGNS
+----------------
+Carrier: Mesa Underwriters Specialty Insurance Company (MUSIC)
+Scheduled limit: $32,000
+Premium included in property base premium: $800
+Scheduled form: CP 14 40 06 07 - OUTSIDE SIGNS
+
+The sign row does not state a cause-of-loss basis, valuation method,
+coinsurance percentage, or sign-specific deductible. The location has a $1,000
+all-other-perils deductible, but the quote is insufficient to confirm how it
+applies to signs. The full form is needed to establish which attached or
+freestanding signs qualify, ownership/insurable-interest requirements, covered
+perils, valuation, wind/hail/vandalism treatment, and exclusions.
+
+2. PLATE GLASS
+--------------
+Carrier: MUSIC
+Scheduled limit: $50,000
+Premium included in property base premium: $1,250
+Scheduled form: CP 14 70 10 12 - BUILDING GLASS-TENANT'S POLICY
+
+This is separately scheduled tenant building-glass coverage. The quote does
+not identify the covered panes or state whether frames, lettering, alarm tape,
+interior glass, exterior glass, required replacement, or related expenses are
+included. It also does not state a glass-specific deductible, valuation method,
+or covered causes of loss. The $1,000 location deductible may apply, but that
+cannot be confirmed without the form.
+
+3. EQUIPMENT BREAKDOWN
+----------------------
+Carrier: MUSIC
+Premium included in property base premium: $182
+Scheduled form: MUS 01 01 30017 1013 - EQUIPMENT BREAKDOWN COVERAGE
+
+The proposal marks this coverage included, but the quote provides no limit,
+deductible, covered-equipment definition, or sublimits. Equipment breakdown is
+ordinarily intended for qualifying sudden mechanical, electrical, or pressure
+breakdowns, rather than normal maintenance or wear, but the supplied schedule
+does not establish whether HVAC, food equipment, tenant equipment, landlord
+equipment, spoilage, expediting expense, utility interruption, or related
+business income is covered. The full form and declarations are required.
+
+Property context and pricing
+----------------------------
+- BPP: $100,000; Special Cause of Loss excluding theft; replacement cost;
+  90% coinsurance; $350 premium.
+- Tenant improvements: $420,000; Special Cause of Loss excluding theft;
+  replacement cost; 90% coinsurance; $1,470 premium.
+- Business income/extra expense: $177,500; Special Cause of Loss excluding
+  theft; 1/6 monthly limitation; $728 premium.
+- Signs: $800; plate glass: $1,250; equipment breakdown: $182.
+- The six scheduled premiums total the $4,780 property base premium.
+- Carrier quote charges: $250 policy fee, $100.60 surplus-lines tax, and
+  $15.09 stamping fee, producing $5,145.69.
+- Broker proposal adds a separate $250 agency service fee, producing the
+  $5,395.69 retail property subtotal.
+- The retail proposal appears to reverse the labels for the $100.60
+  surplus-lines tax and $15.09 stamping fee; the carrier quote identifies the
+  classifications above.
+- Minimum earned premium: 25%.
+
+Relevant property forms/exclusions include CP 10 30 Special Cause of Loss,
+CP 10 33 theft exclusion, and exclusions for virus/bacteria, cyber incident,
+certified terrorism, asbestos, lead, pollution, and sinkhole. An Actual Cash
+Value endorsement is also scheduled; the supplied documents do not identify
+which property it affects.
+
+4. ASSAULT AND BATTERY
+----------------------
+Carrier: Kinsale Insurance Company
+Primary GL sublimit: $100,000 each event / $100,000 aggregate
+Quote description: Assault & Battery - Defense Within - GL
+Scheduled form: CAS4037-0320 - Amended Limit of Insurance - Assault and
+Battery - Supplementary Payments Inside Sublimits
+
+This is not an additional $100,000 on top of the $1 million GL limit. It caps
+qualifying assault-and-battery claims at $100,000 per event and in total for
+the policy year. The form title states that defense/supplementary payments are
+inside that sublimit, so legal-defense expenses reduce the amount remaining for
+a settlement or judgment. The quote's general $1,500 deductible applies to all
+coverages, damages, and expenses and therefore appears applicable, subject to
+the actual form wording.
+
+The $2 million excess quote separately schedules CAX3178-0322, an assault,
+battery, abuse, or molestation exclusion. The primary $100,000 assault-and-
+battery coverage therefore does not appear to have a $2 million excess layer.
+Exact definitions and aggregation still require the full endorsement text.
+
+5. BLANKET WAIVER OF SUBROGATION
+--------------------------------
+Quote entry: Waiver of Subrogation Endorsement - Blanket
+Scheduled form: CAS4002-0110 - Waiver of Transfer of Rights of Recovery
+Against Others to Us - Blanket
+
+This is intended to prevent Kinsale, after paying a covered claim, from seeking
+recovery from a qualifying protected party. Blanket wording usually avoids
+individually scheduling every party, but it does not necessarily protect every
+party automatically. The full form must establish whether a written contract
+must exist before the loss and which parties and operations qualify. The quote
+alone does not prove that NW Prime, Quaint Oak, iSmash, mortgagees, or every
+contractor qualifies.
+
+6. PRIMARY AND NONCONTRIBUTORY / ADDITIONAL INSUREDS
+----------------------------------------------------
+Quote entry: Primary / Non-Contributory Endorsement - Blanket
+Scheduled form: CAS5003-0717 - Additional Insured - Primary and
+Non-Contributory Endorsement
+
+For a party that first qualifies as an additional insured, this is intended to
+make Smash District's GL respond before that additional insured's own policy
+and not seek contribution from that policy. It does not independently create
+additional-insured status, broaden covered claims, or override exclusions.
+
+Scheduled additional-insured forms include:
+- CAS5010-0420 - Additional Insured as Required by Written Contract.
+- CAS5016-0420 - Mortgagee, Assignee, or Receiver.
+- CAS5017-0420 - Managers or Lessors of Premises.
+- CAS5018-0420 - Governmental Agency/Political Subdivision Permits - Blanket.
+- CG2034-1219 - Lessor of Leased Equipment - Automatic Status When Required.
+
+The issued forms are needed to confirm written-contract timing, covered
+operations, completed operations, contractual limit caps, and whether each
+required landlord, lender, franchisor, or mortgagee fits the stated category.
+
+7. EXCESS LIABILITY TERMS
+-------------------------
+Carrier: Kinsale Insurance Company
+Form: CAX0001-0817 - Commercial Excess Liability Policy
+Limit: $2,000,000 each occurrence / $2,000,000 annual aggregate
+Scheduled underlying insurance: Kinsale GL only, with $1 million occurrence,
+$2 million general aggregate, $2 million products/completed-operations
+aggregate, and $1 million personal/advertising injury.
+
+Defense within limits:
+- CAX4001-0110 - Defense Within Limits of Insurance.
+- The form title indicates that excess-layer defense expenses reduce the
+  $2 million limit available for settlement or judgment.
+
+Non-drop-down:
+- CAX4014-1211 - Non-Drop Down Provision.
+- The form title indicates the excess will not step down to fill a gap where
+  scheduled primary insurance does not respond, is unavailable, or provides a
+  lower sublimit. The exact triggers require the full form.
+
+The excess is not safely treated as broad follow-form coverage. It contains its
+own designated-location limitation and exclusions for terrorism, absolute
+pollution, biometric privacy, named-insured-versus-named-insured claims,
+liquor, motorized vehicles, confidential/personal information and data-related
+liability, pathogens, firearms, PFAS, and assault/battery/abuse/molestation.
+
+The excess effective date is TBD in the carrier quote, while the retail
+proposal shows November 13, 2026-November 13, 2027. This discrepancy required
+reconciliation before binding. It is auditable on $355,000 gross sales, has a
+25% minimum-earned premium and 100% deposit/advance premium, and does not allow
+flat cancellation. The greater of the minimum-earned amount or a 10% short-
+rate penalty applies. Optional certified-terrorism coverage is $200 plus tax.
+
+8. CARRIERS, RATINGS, FORMS, EXCLUSIONS, TAXES AND FEES
+-------------------------------------------------------
+Carriers and placement chain:
+- Primary GL and excess: Kinsale Insurance Company.
+- Property: Mesa Underwriters Specialty Insurance Company (MUSIC).
+- Retail agency: Insurance Allies/AxeThrowingInsurance.com.
+- Wholesale placement: SPG Wholesale / Monarch E&S Insurance Services.
+- The proposal identifies the carriers as non-admitted/surplus-lines carriers.
+
+Rating inconsistency:
+- Retail proposal page 3 identifies Kinsale as A-, Financial Size VIII.
+- Kinsale's own GL/excess quotes identify it as A (Excellent), Financial
+  Size XIV.
+- MUSIC is consistently identified as A+, Financial Size XV.
+The broker should reconcile the Kinsale rating and financial-size discrepancy.
+
+Important primary GL forms/limitations:
+- CG0001-0413 - Commercial General Liability Coverage Form.
+- CAS4004-0320 - Supplementary Payments Inside Limits of Insurance.
+- CAS4037-0320 - Assault/battery payments inside sublimits.
+- CAS4002-0110 - Blanket waiver of recovery rights.
+- CAS5003-0717 and CAS5010/5016/5017/5018 - primary/noncontributory and
+  class-specific additional-insured forms.
+- Material scheduled exclusions/limitations include fire or fire-related
+  injury/damage; water hazard and water-related injury/property damage;
+  injury to independent contractors/subcontractors; all construction and land
+  preparation; firearms; liquor; medical payments; auto/aircraft/watercraft;
+  motorized vehicles; pollution; pathogens; PFAS; named-insured-versus-named-
+  insured claims; special events; designated locations; personal/advertising
+  injury; and biometric/privacy/recording risks.
+
+Retail price composition:
+Layer       Base premium  Carrier/broker fees  Agency fee  Tax     Stamping  Total
+GL          $4,096.00     $600.00              $300.00     $93.92  $14.09    $5,104.01
+Property    $4,780.00     $250.00              $250.00     $100.60 $15.09    $5,395.69
+Excess      $4,000.00     $500.00              $200.00     $90.00  $13.50    $4,803.50
+TOTAL       $12,876.00    $1,350.00            $750.00     $284.52 $42.68    $15,303.20
+
+Total fees excluding tax/stamping: $2,100.00.
+Total surplus-lines tax and stamping charges: $327.20.
+The $15,303.20 quoted total excludes optional terrorism coverage unless
+separately accepted. GL and excess are subject to audit, so final cost could
+change with actual exposure. Agency fees are earned in full at binding.
+
+Non-admitted status
+-------------------
+Washington's Office of the Insurance Commissioner explains that surplus-line
+insurers are not licensed by the OIC, their rates/forms are not reviewed in the
+same way as admitted insurers, and customers are not protected by Washington's
+guaranty funds if the insurer fails. This does not make surplus-lines coverage
+invalid, but it makes carrier strength and exact wording especially important.
+Official source:
+https://www.insurance.wa.gov/insurance-resources/surplus-line-insurnace/surplus-line-insurance
+
+Source documents
+----------------
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Insurance Proposal.PDF
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refresh Prop Quote SPG.PDF
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed GL Quote SPG.PDF
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed Excess Quote SPG.PDF
+

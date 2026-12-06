@@ -1,0 +1,55 @@
+HVAC TI scope and obligations - November 20, 2026
+
+USER QUESTION
+What is the scope of HVAC work as per TI? Does it expect HVAC to be in working order? If it is not, what is Carney contractually bound to do?
+
+SOURCE AND METHOD
+Signed January agreement: /Users/bmysoren/Desktop/2026/iSmash/Construction/Construction_Estimate_Increased_iSmash_Everett.pdf
+Budget dated January 19, 2026; signature page shows owner execution January 26, 2026. References below are PDF page numbers. Extracted relevant text and visually inspected PDF8,22,24,40,41,42. Independent second review confirmed the scope allocation and retained-equipment provisions.
+Current position: Troy's November 19, 2026, 9:50 AM PST email, archived in /Users/bmysoren/prep/ismash/evidence/emails/2026-11-19_refresh.json, message receivedDateTime 2026-11-19T17:50:34Z. No mailbox refresh performed for this question.
+
+ASSESSMENT
+The TI documents contemplate functioning HVAC and require startup, testing, adjustment and balancing. They do not unconditionally make Carney responsible for restoring every pre-existing rooftop equipment fault. The existing-equipment exclusion and the affirmative TI duties must be read together, subject to any valid later scope changes.
+
+1. INCLUDED DISTRIBUTION AND CONTROLS
+PDF24 Exhibit B: Mechanical internal distribution, RTUs assumed GWO, open areas exposed and newly ducted rooms: $37,775. The end of the description is clipped by the original table layout; do not reconstruct omitted wording as a quote.
+PDF41 M-1.0 General K: low-voltage wiring connections for HVAC equipment, including temperature controls, rooftop units, smoke detectors and contactor panel. Keyed Note1: extend full-size supply and return ductwork, field verify location/size, acoustically line initial 10 feet. Note2: relocate existing thermostat and return-duct temperature sensor; replace if not reusable with specified programmable thermostat/remote sensor. Other specification requirements include duct cleaning, diffusers, grilles, dampers and insulation.
+
+2. EXISTING EQUIPMENT QUALIFICATION
+PDF24 clarification: major MEP infrastructure assumed good working order and reused. Exact text: "No Service Upgrades or replacements included., RTU's assumed as is and LL will make in GWO."
+This supports Carney's position that its base price does not cover all major repairs/replacement of the existing rooftop units. The contract's landlord allocation does not itself bind a landlord who is not party to the GC agreement; landlord obligations and ultimate equipment-repair costs require the lease and actual cause to be considered.
+
+3. EXISTING EQUIPMENT DUTIES STILL APPEAR IN THE PLANS
+PDF42 M-1.1 Keyed Note1: retain existing RTUs/accessories, clean/refurbish to like-new condition, repair/replace accessories as required for fully functioning operation, verify before bid, set and label outside-air settings.
+Keyed Note2: flush existing condensate drains; clean/repair/replace if damaged. Contractor Note: due diligence before work and coordination of field/design discrepancies with engineer/architect; no omission of work from failure to visit before bidding.
+These specific retained-equipment tasks cannot simply be ignored. They also cannot safely be treated as an unlimited requirement to pay for an existing faulty PCB or all unit replacements. Ask Carney to reconcile the particular component and task with Exhibit B and any signed changes. PDF22 section14.2 gives priority to changes/amendments, then agreement, then approved design documents, then other listed documents. PDF23 expressly incorporates exhibits into the agreement.
+
+4. PRE-WORK TESTING AND DEFICIENCY REPORTING
+PDF40 M-0.2 section230593 1.2A: certified TAB specialist (AABC, NEBB or TABB).
+Section230593 1.3A: flow measurements of all retained/incorporated existing air and hydronic systems before project work; report all deficiencies for owner review. This is a flow-measurement and reporting requirement, not a blanket guarantee that every latent component fault will be discovered.
+PDF41 M-1.0 General M: notify architect of field/document discrepancies before affected work; failure to notify does not relieve contractor; correct work arising from failure to coordinate at no added owner cost. A failure to report may support responsibility for resulting corrective work, but does not by itself prove Carney caused the underlying equipment failure or owes every repair cost.
+
+5. COMPLETION, STARTUP AND BALANCING
+PDF8 section3.8.5: with owner maintenance assistance, Carney directs utility checkout, startup, adjustment and balancing for readiness.
+PDF40 section230593 1.3B-D: measure new systems, report deficiencies and equipment/measurement locations, balance systems to design before final inspection. 1.3E: necessary additional balancing equipment without added owner cost; this is not unlimited excluded-RTU repair funding. 1.3F: coordinate with building manager. 1.3J: random verification within 90 days of TAB completion and seasonal tests.
+PDF41 General N: complete test and balance of all equipment on project completion and written report to architect.
+The drawings have a tolerance discrepancy: PDF40 1.3H says +/-5% of design values; PDF41 General N says +/-10% of plan/schedule capacities. Do not select one as conclusively controlling without design-professional reconciliation. Neither is a promise of identical temperatures in every room.
+
+6. CORRECTION OF CARNEY'S DEFECTIVE WORK
+PDF7 section3.8.1: furnished work/materials/equipment must conform and be free of defects, with stated exclusions including defects caused by others' alterations, improper operation/maintenance and wear. An outside repair does not alone prove a causation-based exclusion.
+PDF8 section3.9.1: prompt written owner notice; reasonable opportunity to test/correct; prompt correction at Carney's cost/time for defective work for which it is responsible. No fixed current 14-day or 60-day repair period in this clause. Section3.9.4's 14-day election concerns defects after the one-year correction period.
+Section3.9.3 provides a conditional correction/deductive-CO process if Carney fails to correct within a reasonable time before final payment, subject to the agreement's owner-carryout procedures. This is not permission to hire another vendor immediately or deduct arbitrary amounts.
+
+APPLICATION TO TROY'S NOVEMBER 19 POSITION
+Troy says one unit was operational and balanced, a second could not be balanced, and the owner's repair vendor must now balance it. This establishes his assertion of incomplete balancing at that time; it does not establish that the original TI obligation was completed, omitted by agreement, or transferred to another vendor. Request the contractual basis and specific scope-change documentation if Carney asserts a transfer or deletion.
+There is a meaningful distinction between (a) completing original TI balancing that was never performed, and (b) additional rebalancing made necessary by a later third-party change after original compliant TAB was completed. Evidence must resolve which occurred; out-of-scope additional costs, if any, should be identified and processed under the agreement.
+Prior bounded review located no contemporaneous construction-period notice establishing an inoperable unit or deferred balancing. It found specific fault reports in November. This is not proof no earlier notice exists. June8 cooling-mode airflow data does not alone establish heating performance, latent equipment condition, or that every original obligation was complete.
+Request dated diagnostics/pre-work deficiency report; date, recipient and copy of prior notice; who declined which repair and when; reconciliation of November RTU1/2 with drawings/report RTU3/4/5; work still outstanding; and a dated plan for testing current heating/distribution and completing original in-scope TAB.
+
+PRACTICAL POSITION
+Owner can acknowledge the existing-equipment limitation while requiring Carney to document its inspections/notice, explain any incomplete TAB, fulfill the remaining original TI work, and correct defects for which responsible. Do not assert that every heating issue or excluded equipment repair must be paid by Carney solely because no earlier notice has been found.
+
+PUBLIC AUTHORITY CHECK
+Washington Court of Appeals, Healy v. Seattle Rugby, published opinion, court-hosted PDF https://www.courts.wa.gov/opinions/pdf/796585.pdf, opinion pp5-6: interpret provisions together to give effect to all where possible. This supplies general interpretive context, not a determination of liability in this project. Specific analysis above rests on this agreement and its express section14.2 precedence.
+
+No emails sent, payments authorized, contracts changed or prior records deleted. Earlier drafts and evidence remain preserved.

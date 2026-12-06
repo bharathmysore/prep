@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-06T07:01:28Z",
+  "algorithm": "SHA-256",
+  "checked_through_utc": "2026-12-06T07:01:28Z",
+  "checked_through_local": "2026-12-05T23:01:28-08:00",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2301_refresh.json",
+      "size_bytes": 171484,
+      "sha256": "b0fabaf9ab6f49f873c9407529f120ed3e54ac7cc20e9a30ed94e8fe66a22382"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2301_refresh_summary.txt",
+      "size_bytes": 2926,
+      "sha256": "fbada2eeccf0601aa0b319a165be67b929b0719668f3130352098a418f8cc9fe"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-05/2026-12-04_Bay_Alarm_Emergency_Notification_List.pdf",
+      "size_bytes": 60022,
+      "sha256": "a4ca21f0413fc8b2d7019bd18a0cae081b752796b27ab72ea135682c46cf0546"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Leavitt_Smash_District_LLC_Proposal.pdf",
+      "size_bytes": 2135079,
+      "sha256": "cb0c246d738503124d35317c27956e69e0233fef28dae1f88513508934aad995"
+    }
+  ],
+  "notes": [
+    "The JSON archive preserves fourteen selected Outlook messages with complete connector-provided bodies and headers.",
+    "The new Bay Alarm PDF was downloaded, visually inspected and hashed.",
+    "The forwarded Leavitt proposal was verified byte-for-byte identical to the already preserved December 3 copy; no duplicate binary was created.",
+    "The 10:55 PM and 10:57 PM intermediate snapshots remain preserved and this manifest covers the reconciled handoff.",
+    "No mailbox state was changed."
+  ]
+}
+

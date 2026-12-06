@@ -1,0 +1,29 @@
+Structural-steel wall change order documentation request
+November 19, 2026
+
+User added the earlier metal-wall work to the disputed-change-order documentation question.
+
+Identification
+CO5, Structural steel for smash room walls, $9,175.00. Signed September24,2026. Separate from CO6 Steel plate drilling.
+Source: /Users/bmysoren/prep/ismash/evidence/payments/2026-11-18/CO5_structural_steel_signed.pdf, page1, visually inspected.
+
+Contemporaneous explanation
+September18 call transcript24:21: Ron said an inspector verbally required the walls to extend to the deck and use heavier-gauge metal, that direction was not put into the portal, and the charge covered redoing the wall and new material.
+At24:51 Troy said, Scott, I don't have a markup on that.
+At23:51 Troy referred to having a bill for approximately ten thousand dollars. Do not equate this rounded statement automatically to the exact CO5 sum.
+Source: /Users/bmysoren/prep/ismash/evidence/read_ai/raw_exports/2026-09-18-everett-weekly-calls.txt, lines363-387. These are transcript-attributed assertions, not independently verified City instructions.
+
+Appropriate targeted requests
+- Identify inspector, inspection date, affected permit, specific direction and contemporaneous field notes, correspondence, correction notice or other available support if it was verbal.
+- Identify exact walls, original/changed height and steel gauge, approved plan/specification basis, revised detail and quantities.
+- Provide the referenced underlying bill and relevant work orders/material and labor records; reconcile the approved amount to Troy's no-markup representation and any credits for unused/returned material.
+- Explain why added owner-paid scope was required, including whether original installation complied with approved plans, whether design/field requirements changed, and what was removed/replaced.
+- Compare against original steel/framing/specialties scope to avoid overlap, without declaring double billing established merely because base contract included steel.
+
+Section8.6 requires appropriate claim supporting documentation; it does not automatically compel every internal original receipt. A supplier invoice shows an expense but not by itself that it was a proper owner-paid extra or mandated by the City. Later signed CO also matters.
+
+Suggested additional paragraph
+Please also include CO #5, Structural steel for smash room walls ($9,175). During our September18 call, Ron explained that an inspector required heavier-gauge steel extending to the deck and that the charge covered redoing the wall and new material. Troy also stated that no markup was included. Please identify the inspector, inspection date and exact requirement; provide the available contemporaneous support, affected drawings and underlying bill referenced during that discussion; and reconcile those records to the CO amount. Please explain how this work differed from the original contracted scope and why the replacement or rework was treated as an additional owner charge.
+
+No email sent, original PDF changed, or prior record deleted.
+

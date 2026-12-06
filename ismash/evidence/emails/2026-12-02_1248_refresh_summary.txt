@@ -1,0 +1,35 @@
+iSMASH EMAIL REFRESH — DECEMBER 2, 2026, 12:48 PM PST
+
+Coverage
+- Baseline: 2026-12-02 8:37:35 AM PST verified archive.
+- Checked through: 2026-12-02 12:48:08 PM PST.
+- Outlook scan: 130 unique same-day messages across five pages; 40 were after the baseline and six were project-relevant.
+- No attachments accompanied the six new relevant messages.
+
+NEW RELEVANT MESSAGES
+
+1. Leavitt insurance thread — mailbox receipt times 9:35 AM to 10:50 AM PST
+- At 9:35 AM, the mailbox received Bharath's detailed, expressly nonbinding coverage-revision request to Ashley Michalson. It asks for the specified property, BI/EE, glass, equipment-breakdown, liability, contractual-endorsement and excess terms, plus reconciliation of the email/specimen conflicts and a documented provisional GL sales basis.
+- At 9:59 AM, the mailbox received Bharath's same-day call request stating the goal of closing by Friday.
+- At 10:30 AM, the mailbox received Ashley's response saying the additional requests require her to return to the carrier and revised terms may not be available for a same-day call.
+- At 10:44 AM, the mailbox received Bharath's call confirmation.
+- At 10:50 AM, the mailbox received Ashley's confirmation of a 2:00 PM MST / 4:00 PM EST call (1:00 PM PST) and statement that she simplified the carrier request to: $100,000 BPP; $177,500 BI/EE; $32,000 signs; $50,000 glass; Equipment Breakdown with BI/EE if available; $100,000 Assault and Battery; $100,000 Sexual Misconduct; GL deductible of $1,500 or less if available; the requested BI enhancements; and clarification of the BI-waiting-period and Sexual-Misconduct discrepancies.
+- Important gap: Ashley's simplified list does not expressly carry forward the requested contractual endorsements, excess-liability terms, property-deductible and replacement-cost confirmations, or GL gross-sales/audit methodology. Those items remain open unless separately confirmed.
+- Status: these are requests pending carrier review. They are not revised terms, approval, a binder or bound coverage. This archive ends before the scheduled call and contains no call outcome.
+
+2. Motion/landlord HVAC and fire-alarm thread — 12:34 PM PST
+- Katie confirmed an onsite meeting for Thursday, December 3 at 11:00 AM with JH Kelly and Bay Alarm to review the HVAC and fire-alarm systems and discuss potential solutions.
+- The landlord states that inspection/cleaning/repair/replacement costs associated with contamination or damage resulting from smoke bombs would be the tenant's responsibility; additional ventilation/exhaust/modifications would be tenant-funded and require prior written approval; and smoke-bomb use should remain suspended until contractor evaluations are complete, safety concerns are addressed and the landlord provides written approval.
+- Katie said written findings and recommendations will be requested from both contractors.
+- Status: scheduled evaluation and landlord position only. The email does not establish technical causation, show completed repairs, approve an operating protocol or authorize resumption.
+
+EXPLICIT NON-FINDINGS
+- No new authored message after the baseline from Carney, Onesta, iSmash corporate, Alex Jo/NW Prime, the City of Everett, Quaint Oak/IFS, Bay Alarm or JH Kelly.
+- No revised insurance quote, carrier approval, binder, issued policy, financing agreement or authority to bind.
+- No completed December 3 evaluation or written contractor findings.
+- No new Carney ledger, invoice, signed CO, closeout/warranty/final-release package, HVAC-balancing completion or lien filing.
+
+Evidence treatment
+- Complete connector-provided bodies and headers for all six selected messages are preserved in the JSON archive.
+- No mailbox state was changed and no prior evidence was deleted.
+

@@ -1,0 +1,34 @@
+{
+  "review_date": "2026-12-02",
+  "purpose": "Record whether the Leavitt-prefixed Desktop PDFs required new evidence copies.",
+  "result": "All three Desktop files are byte-for-byte identical to evidence already preserved from Ashley Michalson's December 2, 2026 email. No duplicate copies were created and no prior evidence was deleted.",
+  "comparison_method": "SHA-256 and byte-size match",
+  "files": [
+    {
+      "desktop_path": "/Users/bmysoren/Desktop/2026/iSmash/Insurance/Leavitt CP Specimen Policy.pdf",
+      "preserved_path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/CP Specimen Policy.pdf",
+      "size_bytes": 658209,
+      "displayed_pdf_pages": 75,
+      "sha256": "360f9479554a396b209b78caf90a5cbbd49dbd42d00e36abef1c21f03a4ae0e6",
+      "action": "No copy needed; existing evidence retained."
+    },
+    {
+      "desktop_path": "/Users/bmysoren/Desktop/2026/iSmash/Insurance/Leavitt GL Specimen Policy.pdf",
+      "preserved_path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/GL Specimen Policy.pdf",
+      "size_bytes": 4604325,
+      "displayed_pdf_pages": 78,
+      "sha256": "8a5e2d38e3403936be46d3656fa7c60d63770b021aeddebc2c36f3411d0e91c9",
+      "action": "No copy needed; existing evidence retained."
+    },
+    {
+      "desktop_path": "/Users/bmysoren/Desktop/2026/iSmash/Insurance/Leavitt XS Specimen Policy.pdf",
+      "preserved_path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/XS Specimen Policy.pdf",
+      "size_bytes": 349878,
+      "displayed_pdf_pages": 44,
+      "sha256": "4208238033eb38b80fc116f9253f271d611a66e3d528ef4cb3020cefe61b3691",
+      "action": "No copy needed; existing evidence retained."
+    }
+  ],
+  "related_email_archive": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-02_refresh.json",
+  "related_integrity_record": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-02_refresh_integrity.json"
+}

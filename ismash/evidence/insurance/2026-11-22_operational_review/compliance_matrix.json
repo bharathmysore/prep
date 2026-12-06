@@ -1,0 +1,150 @@
+{
+  "review_date_local": "2026-11-22",
+  "overall_status": "Not yet demonstrated compliant; headline limits partially match",
+  "findings": [
+    {
+      "item": "GL limits and deductible",
+      "status": "Numerical match",
+      "requirement": "Lease 12.1: $1M/$2M; deductible <=$5,000",
+      "proposed": "$1M/$2M; $1,500",
+      "sources": [
+        "Lease PDF18",
+        "GL PDF5-8"
+      ],
+      "open": "Verify operative coverage and exclusions"
+    },
+    {
+      "item": "Excess limits",
+      "status": "Numerical match; wording unverified",
+      "requirement": "Lease12.2: $2M occurrence/aggregate, occurrence and follow-form",
+      "proposed": "$2M/$2M excess",
+      "sources": [
+        "Lease PDF18",
+        "Excess PDF5-7"
+      ],
+      "open": "Independent exclusions, defense erosion, follow-form requirements"
+    },
+    {
+      "item": "Insurer admission",
+      "status": "Express mismatch as quoted",
+      "requirement": "Lease12.8 Washington admitted except WC",
+      "proposed": "Non-admitted",
+      "sources": [
+        "Lease PDF19",
+        "Proposal PDF3"
+      ],
+      "open": "Admitted alternative or explicit landlord acceptance; prior acceptance not established"
+    },
+    {
+      "item": "BPP",
+      "status": "Minimum exceeded; full value unverified",
+      "requirement": "Loan ScheduleB $41,652; ScheduleA full replacement/max insurable value",
+      "proposed": "$100,000",
+      "sources": [
+        "Commitment PDF5-6",
+        "Property PDF5"
+      ],
+      "open": "Inventory and valuation; ACV endorsement scope"
+    },
+    {
+      "item": "Tenant improvements",
+      "status": "Value unverified",
+      "requirement": "Lease full replacement value",
+      "proposed": "$420,000",
+      "sources": [
+        "Lease PDF18",
+        "Property PDF5-6",
+        "Closing checklist"
+      ],
+      "open": "$444,470 construction requirement not assumed continuing operational minimum"
+    },
+    {
+      "item": "Business interruption",
+      "status": "Coverage proposed; apparent lease gaps",
+      "requirement": "Lease flood-related BI and on/offsite utility interruption; rent/utilities/tax sufficiency; bank ongoing BI",
+      "proposed": "$177,500 with 1/6 basis",
+      "sources": [
+        "Lease PDF18",
+        "Commitment PDF6",
+        "Property PDF5-6"
+      ],
+      "open": "Flood/utility endorsements, monthly limit, waiting period, restoration period and valuation"
+    },
+    {
+      "item": "WC",
+      "status": "Separate current account evidence available",
+      "requirement": "Statutory WC; bank certificate holder",
+      "proposed": "Excluded from package; L&I certificate current Nov20",
+      "sources": [
+        "Lease PDF18",
+        "Commitment PDF6",
+        "Signed packet PDF35",
+        "L&I certificate PDF1"
+      ],
+      "open": "Current employee reporting and bank acceptance; state-specific notices; disability affidavit interpretation"
+    },
+    {
+      "item": "Employers liability",
+      "status": "Not demonstrated",
+      "requirement": "Lease $1M each accident/employee/policy",
+      "proposed": "No distinct evidence",
+      "sources": [
+        "Lease PDF18",
+        "Proposal PDF6"
+      ],
+      "open": "Washington stop-gap/employers liability coverage"
+    },
+    {
+      "item": "Bank endorsements",
+      "status": "Not demonstrated",
+      "requirement": "Quaint Oak liability AI; contents/BI lender loss payee; 10day cancellation",
+      "proposed": "No issued schedule/endorsements",
+      "sources": [
+        "Commitment PDF5",
+        "Mortgagee Clauses PDF1"
+      ],
+      "open": "Actual endorsements and bank approval"
+    },
+    {
+      "item": "Landlord endorsements",
+      "status": "Partially indicated, not verified",
+      "requirement": "NW Prime and mortgagees liability AI; primary/noncontributory; notices; nonvitiation; waivers",
+      "proposed": "Blanket GL forms indicated",
+      "sources": [
+        "Lease PDF18-19",
+        "GL PDF7"
+      ],
+      "open": "Protected entities, policy scope, property/excess waivers, actual notice clauses"
+    },
+    {
+      "item": "Binding",
+      "status": "Unverified",
+      "requirement": "Active policies and evidence",
+      "proposed": "Quote dates inconsistent; policy numbers TBD",
+      "sources": [
+        "Proposal PDF1",
+        "GL PDF5",
+        "Excess PDF5",
+        "Finance PDF1"
+      ],
+      "open": "Actual binders, dates, current validity"
+    }
+  ],
+  "cost": {
+    "cash_total": 15303.2,
+    "down_payment": 4740.64,
+    "amount_financed": 10562.56,
+    "apr_percent": 12.5,
+    "finance_charge": 614.54,
+    "installment_count": 10,
+    "installment_amount": 1117.71,
+    "scheduled_all_in_total": 15917.74,
+    "currency": "USD"
+  },
+  "limitations": [
+    "Complete executed Loan Agreement and Security Agreement were not present in the reviewed signature packet.",
+    "Complete operative insurance forms and bound policies not supplied.",
+    "No finding of legal default or guaranteed claim coverage.",
+    "Original records preserved; no policies accepted, payments sent or external messages sent."
+  ]
+}

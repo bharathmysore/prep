@@ -1,0 +1,48 @@
+{
+  "generated_at_utc": "2026-11-26T19:44:24Z",
+  "archive": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh.json",
+    "sha256": "72d25f8e882bc722302ef15f7ccf4e14ea8b0ddef772f37c9b1ff3ade4fb98b0",
+    "bytes": 68676,
+    "hash_exit": 0,
+    "wc_exit": 0
+  },
+  "summary": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh_summary.txt",
+    "sha256": "f3ef25135e00f7d55aca2416f8ac8e072577a2a71adfbcb96a007f21aece71ef",
+    "bytes": 4010,
+    "hash_exit": 0,
+    "wc_exit": 0
+  },
+  "complete_message_count": 7,
+  "attachment_count": 3,
+  "attachments": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-26/insurance_allies_quote_504267303_ATT00001.bin",
+      "actual_type": "PNG image",
+      "bytes": 28814,
+      "sha256": "58b6ccb482860e496fc08f250bef4db60bfa2d782f1af1eed95e87e0cc1fc562"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-26/insurance_allies_quote_504267303_ATT00002.bin",
+      "actual_type": "PNG image",
+      "bytes": 8320,
+      "sha256": "026be1c722f21688cc34b9ce68a82be5d158fa70391bb87b534f25b2e75e4912"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-26/insurance_allies_quote_504267303_ATT00003.bin",
+      "actual_type": "PNG image",
+      "bytes": 2756,
+      "sha256": "0d943a98af3ea3be8fea0281e9af34bb0cf4fb94a6f51e62d91f2c17543e5420"
+    }
+  ],
+  "preserved_pre_reconciliation_snapshot": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh_pre_reconciliation_1138.json",
+    "original_archive_sha256": "840f43783a13af2dd8008f87827e829a0e0d002406a849b85536cc105757c3b2",
+    "summary_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh_pre_reconciliation_1138_summary.txt",
+    "original_summary_sha256": "0bfa0b2fd4f2c4de9d29fdc35428ce84bf9de78be46691d92b7e2343a581c03d",
+    "integrity_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh_pre_reconciliation_1138_integrity.json",
+    "original_integrity_sha256": "feb63b077a144816072a5af5428a466ef9ec5b6c389239507b43078f257b4d8d"
+  },
+  "note": "The archive SHA-256 protects seven relevant connector message records and metadata as a whole. The final Read AI reminder record preserves all substantive meeting/setup content with tracking URLs and bulk footer material normalized out. The three downloaded attachment payloads are PNG email graphics, not substantive proposal, binder, policy or financing documents."
+}

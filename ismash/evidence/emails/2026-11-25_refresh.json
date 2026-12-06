@@ -1,0 +1,697 @@
+{
+  "refresh_date_local": "2026-11-25",
+  "timezone": "America/Los_Angeles",
+  "retrieved_at_utc": "2026-11-25T16:43:13.659Z",
+  "prior_archive": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-24_refresh.json",
+  "prior_latest_relevant_message_utc": "2026-11-25T00:11:05Z",
+  "prior_boundary_rechecked_through_utc": "2026-11-25T07:40:16Z",
+  "reconciliation_note": "This canonical archive supersedes a same-morning partial pass. That partial pass was preserved as 2026-11-25_refresh_pre_reconciliation_0838.json. A contemporaneous cross-chat log indicated a broader refresh; this pass recovered and fully fetched the lender and Amazon records before consolidation.",
+  "scope": "Read-only Outlook refresh covering the latest Inbox boundary, Carney, Onesta LLC, iSmash corporate, Alex/NW Prime and Motion Property Group, City of Everett, Quaint Oak/IFS, tracked insurance contacts, and project-matching operations/procurement.",
+  "broad_scan": {
+    "inbox_filter": "receivedDateTime ge 2026-11-25T08:00:00Z",
+    "inbox_filter_local_start": "2026-11-25 00:00:00 PST",
+    "inbox_unique_messages_listed": 56,
+    "pages_complete": true,
+    "newest_inbox_message_utc_at_scan": "2026-11-25T16:31:40Z",
+    "relevant_ids_found": [
+      "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJg3eemwAAAA==",
+      "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHNQAAAA==",
+      "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+      "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHPgAAAA==",
+      "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEPAAAARPm-s742-kq1G05hoJ2zSAAJg3fOBgAAAA=="
+    ]
+  },
+  "query_audit": {
+    "overlap_queries": [
+      {
+        "query": "carneycontracting.com received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "nwprime.com received>=2026-11-24",
+        "returned_count": 5,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACYN5TUEAAAA=",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eG4QAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4QAAAA=="
+        ]
+      },
+      {
+        "query": "motionpg.com received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "onestallc.com received>=2026-11-24",
+        "returned_count": 4,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eG4QAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4QAAAA=="
+        ]
+      },
+      {
+        "query": "ismashfranchise.com received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "everettwa.gov received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "quaintoak.com received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "innovfs.net received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "leavitt.com received>=2026-11-24",
+        "returned_count": 3,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4wAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACYN5TT0AAAA=",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4AAAAA=="
+        ]
+      },
+      {
+        "query": "specialtyprogramgroup.com received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "insuranceallies.com received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "axethrowinginsurance.com received>=2026-11-24",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "iSmash received>=2026-11-24",
+        "returned_count": 5,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHPgAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4wAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHCAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACYN5TT0AAAA=",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4AAAAA=="
+        ]
+      },
+      {
+        "query": "\"Smash District\" received>=2026-11-24",
+        "returned_count": 3,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4wAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACYN5TT0AAAA=",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4AAAAA=="
+        ]
+      },
+      {
+        "query": "\"NO Heating\" received>=2026-11-24",
+        "returned_count": 4,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eG4QAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV4QAAAA=="
+        ]
+      },
+      {
+        "query": "\"Bay Alarm\" received>=2026-11-24",
+        "returned_count": 3,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACYN5TUEAAAA="
+        ]
+      }
+    ],
+    "recovery_queries": [
+      {
+        "query": "December 10 received>=2026-11-25",
+        "returned_count": 2,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHOAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHNQAAAA=="
+        ]
+      },
+      {
+        "query": "Carney received>=2026-11-25",
+        "returned_count": 3,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHNQAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA=="
+        ]
+      },
+      {
+        "query": "from:swillard@quaintoak.com received>=2026-11-25",
+        "returned_count": 1,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHNQAAAA=="
+        ]
+      },
+      {
+        "query": "to:swillard@quaintoak.com received>=2026-11-25",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "\"Store opening\" received>=2026-11-25",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "112-0473576-5960215 received>=2026-11-25",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "\"door draft stoppers\" received>=2026-11-25",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "Amazon Business received>=2026-11-25",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      }
+    ],
+    "thread_checks": [
+      {
+        "query": "subject:\"Final compliance/disbursement\" received>=2026-11-25",
+        "returned_count": 1,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHNQAAAA=="
+        ]
+      },
+      {
+        "query": "\"final disbursement\" received>=2026-11-25",
+        "returned_count": 1,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHNQAAAA=="
+        ]
+      },
+      {
+        "query": "from:bharathkumarmn@hotmail.com \"final disbursement\" received>=2026-11-25",
+        "returned_count": 0,
+        "has_more": false,
+        "message_ids": []
+      },
+      {
+        "query": "subject:\"NO Heating in Suite 1\" received>=2026-11-25",
+        "returned_count": 2,
+        "has_more": false,
+        "message_ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA=="
+        ]
+      }
+    ],
+    "final_boundary_recheck": [
+      {
+        "query": "carneycontracting.com received>=2026-11-25",
+        "count": 2,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA=="
+        ],
+        "subjects": [
+          "RE: NO Heating in Suite 1",
+          "Re: NO Heating in Suite 1"
+        ],
+        "received": [
+          "2026-11-25T16:29:37Z",
+          "2026-11-25T00:11:05Z"
+        ]
+      },
+      {
+        "query": "nwprime.com received>=2026-11-25",
+        "count": 2,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA=="
+        ],
+        "subjects": [
+          "RE: NO Heating in Suite 1",
+          "Re: NO Heating in Suite 1"
+        ],
+        "received": [
+          "2026-11-25T16:29:37Z",
+          "2026-11-25T00:11:05Z"
+        ]
+      },
+      {
+        "query": "motionpg.com received>=2026-11-25",
+        "count": 2,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA=="
+        ],
+        "subjects": [
+          "RE: NO Heating in Suite 1",
+          "Re: NO Heating in Suite 1"
+        ],
+        "received": [
+          "2026-11-25T16:29:37Z",
+          "2026-11-25T00:11:05Z"
+        ]
+      },
+      {
+        "query": "onestallc.com received>=2026-11-25",
+        "count": 2,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+          "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5AAAAA=="
+        ],
+        "subjects": [
+          "RE: NO Heating in Suite 1",
+          "Re: NO Heating in Suite 1"
+        ],
+        "received": [
+          "2026-11-25T16:29:37Z",
+          "2026-11-25T00:11:05Z"
+        ]
+      },
+      {
+        "query": "ismashfranchise.com received>=2026-11-25",
+        "count": 0,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [],
+        "subjects": [],
+        "received": []
+      },
+      {
+        "query": "everettwa.gov received>=2026-11-25",
+        "count": 0,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [],
+        "subjects": [],
+        "received": []
+      },
+      {
+        "query": "quaintoak.com received>=2026-11-25",
+        "count": 0,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [],
+        "subjects": [],
+        "received": []
+      },
+      {
+        "query": "innovfs.net received>=2026-11-25",
+        "count": 0,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [],
+        "subjects": [],
+        "received": []
+      },
+      {
+        "query": "leavitt.com received>=2026-11-25",
+        "count": 0,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [],
+        "subjects": [],
+        "received": []
+      },
+      {
+        "query": "specialtyprogramgroup.com received>=2026-11-25",
+        "count": 0,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [],
+        "subjects": [],
+        "received": []
+      },
+      {
+        "query": "insuranceallies.com received>=2026-11-25",
+        "count": 0,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [],
+        "subjects": [],
+        "received": []
+      },
+      {
+        "query": "axethrowinginsurance.com received>=2026-11-25",
+        "count": 0,
+        "has_more": false,
+        "next_from_index": null,
+        "ids": [],
+        "subjects": [],
+        "received": []
+      }
+    ],
+    "note": "Connector search can match domains and names quoted inside an email thread. Classification therefore uses sender/recipient metadata and the newest authored text, not query hit counts alone.",
+    "final_inbox_boundary_recheck": {
+      "checked_at_utc": "2026-11-25T16:42:43.726Z",
+      "count": 2,
+      "has_more": false,
+      "next_from_index": null,
+      "messages": [
+        {
+          "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEPAAAARPm-s742-kq1G05hoJ2zSAAJg3fOBgAAAA==",
+          "subject": "Re: NO Heating in Suite 1",
+          "receivedDateTime": "2026-11-25T16:42:12Z",
+          "sender": {
+            "emailAddress": {
+              "address": "bharathkumarmn@hotmail.com",
+              "name": "Bharath Mysore"
+            }
+          },
+          "bodyPreview": "Katie,\r\nThis happened yesterday evening a couple of times. This is impacting our large\r\n________________________________\r\nFrom: katie@motionpg.com <katie@motionpg.com>\r\nSent: Wednesday, November 25, 2026 8:29 AM\r\nTo: 'Bharath Mysore' <bharathkumarmn@hotma",
+          "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEPAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3fOBgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+        },
+        {
+          "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQQAAAA==",
+          "subject": "Bharath, thanks for being a valued member",
+          "receivedDateTime": "2026-11-25T16:31:40Z",
+          "sender": {
+            "emailAddress": {
+              "address": "linkedin@em.linkedin.com",
+              "name": "LinkedIn Premium"
+            }
+          },
+          "bodyPreview": "Enjoy your free trial.\r\n ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌\r\n\r\n\r\nWe want t",
+          "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHQQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+        }
+      ]
+    }
+  },
+  "classification": {
+    "substantive_new_count": 3,
+    "project_operations_new_count": 1,
+    "nonmaterial_new_count": 1,
+    "prior_archive_duplicate_count": 1,
+    "latest_substantive_message_utc": "2026-11-25T16:42:12Z",
+    "latest_substantive_message_local": "2026-11-25 08:42:12 PST"
+  },
+  "new_material_messages": [
+    {
+      "classification": "Lender request for owner approval and notice of a December 10 loan-funds release deadline. It is not owner authorization and is not proof of disbursement.",
+      "message": {
+        "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHNQAAAA==",
+        "subject": "Final compliance/disbursement",
+        "body": {
+          "contentType": "html",
+          "content": "Bharath,\n\n\n\nPlease let us know when you approve the final disbursement due to Carney. The\nremaining loan funds need to be released prior to December 10, and are subject\nto receipt of the final compliance items. I know Ro is on top of this, so I am\njust following up as ‘belt & suspenders.’\n\n\n\nI hope you and your family have a wonderful Thanksgiving.\n\n\n\nBest Regards,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7CC2.916FB620)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Caeb6cd53d5b04eb76f0308df4b03a05c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312151099025882%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0VXnu7nHtxhlGkb1cIfs6OQQ7WYLygDiKNu9jj13ayc%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7Caeb6cd53d5b04eb76f0308df4b03a05c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312151099072526%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=hbdelVmpkZ3%2FDFKL%2F5aCm6tljAsIvQqAt%2FEFHU2P1zc%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD7CC2.916FB620)\n\n\n\n"
+        },
+        "bodyPreview": "Bharath,\r\n\r\nPlease let us know when you approve the final disbursement due to Carney. The remaining loan funds need to be released prior to December 10, and are subject to receipt of the final compliance items. I know Ro is on top of this, so I am just fo",
+        "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHNQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "sender": {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        },
+        "toRecipients": [
+          {
+            "emailAddress": {
+              "address": "bharathkumarmn@hotmail.com",
+              "name": "Bharath Mysore"
+            }
+          }
+        ],
+        "ccRecipients": [
+          {
+            "emailAddress": {
+              "address": "RMoran@quaintoak.com",
+              "name": "Rosemarie Moran"
+            }
+          }
+        ],
+        "bccRecipients": [],
+        "receivedDateTime": "2026-11-25T14:51:50Z",
+        "isRead": true,
+        "categories": [],
+        "has_attachments": false,
+        "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHNQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "display_title": "Final compliance/disbursement"
+      }
+    },
+    {
+      "classification": "Substantive HVAC status update; no repair completion, appointment, temporary mitigation, or ETA.",
+      "message": {
+        "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHQAAAAA==",
+        "subject": "RE: NO Heating in Suite 1",
+        "body": {
+          "contentType": "html",
+          "content": "Ok I have let HVAC know and we are working to get updates on the repairs and\nparts needed.\n\n\n\nI have asked them again for this information this morning. Thank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Tuesday, November 24, 2026 4:11 PM  \n**To:** katie@motionpg.com  \n**Cc:** ALEX JO <alex@nwprime.com>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nHi Katie,\n\nWith HVAC off, we are getting smoke alarms when we use powder in our rooms.\n\nThis has been happening since Sunday, so far we had multiple session which had\nto be stopped because of smoke alarm going off.\n\n\n\nPlease prioritize this and resolve this ASAP. We have booked events through\nout the holiday. We atleast want the fans to be running to ensure that powder\nis removed off the room.\n\nWe tried to talk to Bay Alarm but they cant disable just smoke alarm.\nDisabling alarm doesnt help either.\n\n\n\n\n\nRegards\n\nBharath\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n* * *\n\n**From:** [katie@motionpg.com](mailto:katie@motionpg.com)\n<[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Sent:** Tuesday, November 24, 2026 9:22 AM  \n**To:** 'Bharath Mysore'\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** RE: NO Heating in Suite 1\n\n\n\nWe received an update from HVAC and they made a repair to the unit above your\nspace on Friday however it did not resolve the issue. There is another part\nthat needs repair so we are waiting on the ETA for this and will report back\ntoday once we have the update.\n\n\n\nThank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Tuesday, November 24, 2026 6:49 AM  \n**To:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nHi Katie’s, want to follow up. One third of our space doesn’t have any heat\nsince Sunday. Please look into this as a priority. With holiday approaching,\nthis will impact our business\n\n\n\nRegards\n\nBharath\n\n\n\n* * *\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Monday, 23 November 2026 09:45:20  \n**To:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nHi Katie, Last time the tech mentioned about a bad board. Any update on it ?\nOne of the unit appears to have turned off - we dont see any reading in our\npanel.\n\n\n\nRegards\n\nBharath\n\n* * *\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Friday, November 6, 2026 1:26 PM  \n**To:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>;\nALEX JO <[alex@nwprime.com](mailto:alex@nwprime.com)>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nHi Katie, I will be here at 8AM.\n\n* * *\n\n**From:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Sent:** Friday, November 6, 2026 12:05 PM  \n**To:** ALEX JO <[alex@nwprime.com](mailto:alex@nwprime.com)>  \n**Cc:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nI have confirmed JH Kelly for Monday.\n\n\n\nKatie,\n\n\n\nI have a tech scheduled for Monday 11/09, **8amarrival**  (please confirm we\ncan access at this time).\n\nOn site contact for day of service: Katie - 425-890-4682\n\nPlease let me know if you have any conflicts.\n\n\n\nKatie Kalamakis\n\n\n\n> On Nov 6, 2026, at 9:24 AM, ALEX JO\n> <[alex@nwprime.com](mailto:alex@nwprime.com)> wrote:\n\n> ﻿Hi Bharath  \n>  \n> Katie will be sending our HVAC technician to inspect the issue, and I will\n> keep you updated. Please note that if your contractor causes any damage, you\n> will be responsible for the repairs.  \n>  \n> Best regards,  \n>  \n> Alex Jo  \n> NW Prime Properties, Inc.\n>\n>  \n>\n>  \n>\n>  \n>\n> On Fri, Nov 6, 2026 at 8:33 AM Bharath Mysore\n> <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)> wrote:\n>\n\n>> Hi Alex,\n\n>>\n\n>> We have PSE account setup(220039833383). Our GC has checked thermostat and\nwiring.\n\n>>\n\n>>  \n>>\n\n>> This is what my GC mentioned:\n\n>>\n\n>> RTU #1 was operational at the conclusion of the service visit; however,\ndelayed burner ignition, the presence of a strong gas odor, and the low\ntemperature differential indicate that further evaluation is necessary.\n\n>>\n\n>> RTU #2 remains inoperable due to the previously identified control board\nissue. Replacement of the faulty PCB is recommended to restore heating\noperation.\n\n>>\n\n>>  \n>>\n\n>> * * *\n\n>>\n\n>> **From:** ALEX JO <[ALEX@nwprime.com](mailto:ALEX@nwprime.com)>  \n> **Sent:** Friday, November 6, 2026 8:30 AM  \n> **To:** Bharath Mysore\n> <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n> **Cc:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n> **Subject:** Re: NO Heating in Suite 1\n>>\n\n>>  \n>>\n\n>> Hi  \n>  \n> Were you able to set up your PSE and gas accounts?  \n>  \n> Have your general contractor replace the thermostat and check the wire\n> connections. If it is still not working after that, please let us know, and\n> we can send our HVAC technician to assist you.  \n>  \n> Best regards,  \n>  \n> Alex Jo  \n> NW Prime Properties, Inc\n>>\n\n>>  \n>>\n\n>>  \n>>\n\n>>  \n>>\n\n>> On Fri, Nov 6, 2026 at 8:26 AM Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)> wrote:\n\n>>\n\n>>> Alex/Katie,\n\n>>>\n\n>>> Heating in our area is not working for last couple of days. Our GC did\nfind some issue with the heater. Please address this ASAP. We have people\ncoming to work/setup and there hasnt been any heat.\n\n>>>\n\n>>>  \n>>>\n\n>>>  \n>>>\n\n>>> Regards\n\n>>>\n\n>>> Bharath\n\n>>>\n\n>>>  \n>>>\n\n>>>  \n>>>\n\n>>>  \n>>>\n\n>>> * * *\n\n>>>\n\n>>> **From:** Troy Fink\n<[troy@carneycontracting.com](mailto:troy@carneycontracting.com)>  \n> **Sent:** Friday, November 6, 2026 7:56 AM  \n> **To:** Bharath Mysore\n> <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>; Michael\n> Carney\n> <[mcarney@carneycontracting.com](mailto:mcarney@carneycontracting.com)>;\n> Jeff Howe <[jeff@carneycontracting.com](mailto:jeff@carneycontracting.com)>;\n> Tyson Ferreira <[tyson@onestallc.com](mailto:tyson@onestallc.com)>  \n> **Subject:** Re: Punch Walk\n>>>\n\n>>>  \n>>>\n\n>>> Bharath,\n\n>>>\n\n>>>  \n>>>\n\n>>> We investigated the issue below is our finding:\n\n>>>\n\n>>>  \n>>>\n\n>>> **RTU #1 – Heating Diagnosis**\n\n>>>\n\n>>>   * Checked the thermostats to confirm they were set to heating mode and\nsending a call for heat. Verified 24V control voltage was present.\n\n>>>\n\n>>>\n\n>>>   * Accessed the roof and observed RTU #1 running, with the igniter\nrepeatedly clicking for an extended period.\n\n>>>\n\n>>>\n\n>>>   * Opened the unit's access panel and detected a strong gas odor.\nObserved a small flame at the far-right burner.\n\n>>>\n\n>>>\n\n>>>   * While troubleshooting over the phone with Tim, the remaining burners\nignited, and the unit began operating normally.\n\n>>>\n\n>>>\n\n>>>   * Confirmed the flame sensor activated and the unit continued running\nwithout further apparent issues.\n\n>>>\n\n>>>\n\n>>>   * Took temperature readings to verify heating performance. Recorded a\nreturn/room temperature of approximately 55°F and a supply-air temperature of\n63°F, resulting in a temperature differential (Delta T) of approximately 8°F.\n\n>>>\n\n>>>\n\n>>> **RTU #2 – Heating Diagnosis**\n\n>>>\n\n>>>   * Contacted Josh, who previously diagnosed RTU #2 and identified a\nfaulty printed circuit board (PCB). The recommended repair had previously been\ndeclined.\n\n>>>\n\n>>>\n\n>>>   * Checked voltage at the control board and confirmed incoming power from\nthe thermostat.\n\n>>>\n\n>>>\n\n>>>   * Verified that the control board was not sending the required output\nsignal to activate the rooftop unit.\n\n>>>\n\n>>>\n\n>>> **Summary of Findings**\n\n>>>\n\n>>> RTU #1 was operational at the conclusion of the service visit; however,\ndelayed burner ignition, the presence of a strong gas odor, and the low\ntemperature differential indicate that further evaluation is necessary.\n\n>>>\n\n>>> RTU #2 remains inoperable due to the previously identified control board\nissue. Replacement of the faulty PCB is recommended to restore heating\noperation.\n\n>>>\n\n>>> All access panels were secured upon completion of the inspection.\n\n>>>\n\n>>>  \n\n"
+        },
+        "bodyPreview": "Ok I have let HVAC know and we are working to get updates on the repairs and parts needed.\r\n\r\nI have asked them again for this information this morning. Thank you.\r\n\r\nKatie Kalamakis\r\nMotion Property Group\r\n425-890-4682\r\nkatie@motionpg.com\r\n\r\nFrom: Bharat",
+        "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHQAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "sender": {
+          "emailAddress": {
+            "address": "katie@motionpg.com",
+            "name": "katie@motionpg.com"
+          }
+        },
+        "toRecipients": [
+          {
+            "emailAddress": {
+              "address": "bharathkumarmn@hotmail.com",
+              "name": "'Bharath Mysore'"
+            }
+          }
+        ],
+        "ccRecipients": [
+          {
+            "emailAddress": {
+              "address": "alex@nwprime.com",
+              "name": "'ALEX JO'"
+            }
+          }
+        ],
+        "bccRecipients": [],
+        "receivedDateTime": "2026-11-25T16:29:37Z",
+        "isRead": false,
+        "categories": [],
+        "has_attachments": false,
+        "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHQAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "display_title": "RE: NO Heating in Suite 1"
+      }
+    },
+    {
+      "classification": "Owner's sent HVAC follow-up. The newly authored text ends mid-sentence after 'This is impacting our large'; preserved exactly as returned by Outlook.",
+      "message": {
+        "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEPAAAARPm-s742-kq1G05hoJ2zSAAJg3fOBgAAAA==",
+        "subject": "Re: NO Heating in Suite 1",
+        "body": {
+          "contentType": "html",
+          "content": "Katie,\n\nThis happened yesterday evening a couple of times. This is impacting our large\n\n* * *\n\n**From:** katie@motionpg.com <katie@motionpg.com>  \n**Sent:** Wednesday, November 25, 2026 8:29 AM  \n**To:** 'Bharath Mysore' <bharathkumarmn@hotmail.com>  \n**Cc:** 'ALEX JO' <alex@nwprime.com>  \n**Subject:** RE: NO Heating in Suite 1\n\n\n\nOk I have let HVAC know and we are working to get updates on the repairs and\nparts needed.\n\n\n\nI have asked them again for this information this morning. Thank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Tuesday, November 24, 2026 4:11 PM  \n**To:** katie@motionpg.com  \n**Cc:** ALEX JO <alex@nwprime.com>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nHi Katie,\n\nWith HVAC off, we are getting smoke alarms when we use powder in our rooms.\n\nThis has been happening since Sunday, so far we had multiple session which had\nto be stopped because of smoke alarm going off.\n\n\n\nPlease prioritize this and resolve this ASAP. We have booked events through\nout the holiday. We atleast want the fans to be running to ensure that powder\nis removed off the room.\n\nWe tried to talk to Bay Alarm but they cant disable just smoke alarm.\nDisabling alarm doesnt help either.\n\n\n\n\n\nRegards\n\nBharath\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n* * *\n\n**From:** [katie@motionpg.com](mailto:katie@motionpg.com)\n<[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Sent:** Tuesday, November 24, 2026 9:22 AM  \n**To:** 'Bharath Mysore'\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** RE: NO Heating in Suite 1\n\n\n\nWe received an update from HVAC and they made a repair to the unit above your\nspace on Friday however it did not resolve the issue. There is another part\nthat needs repair so we are waiting on the ETA for this and will report back\ntoday once we have the update.\n\n\n\nThank you.\n\n\n\nKatie Kalamakis\n\n**Motion Property Group**\n\n425-890-4682\n\n[katie@motionpg.com](mailto:katie@motionpg.com)\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Tuesday, November 24, 2026 6:49 AM  \n**To:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nHi Katie’s, want to follow up. One third of our space doesn’t have any heat\nsince Sunday. Please look into this as a priority. With holiday approaching,\nthis will impact our business\n\n\n\nRegards\n\nBharath\n\n\n\n* * *\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Monday, 23 November 2026 09:45:20  \n**To:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nHi Katie, Last time the tech mentioned about a bad board. Any update on it ?\nOne of the unit appears to have turned off - we dont see any reading in our\npanel.\n\n\n\nRegards\n\nBharath\n\n* * *\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Friday, November 6, 2026 1:26 PM  \n**To:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>;\nALEX JO <[alex@nwprime.com](mailto:alex@nwprime.com)>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nHi Katie, I will be here at 8AM.\n\n* * *\n\n**From:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n**Sent:** Friday, November 6, 2026 12:05 PM  \n**To:** ALEX JO <[alex@nwprime.com](mailto:alex@nwprime.com)>  \n**Cc:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Subject:** Re: NO Heating in Suite 1\n\n\n\nI have confirmed JH Kelly for Monday.\n\n\n\nKatie,\n\n\n\nI have a tech scheduled for Monday 11/09, **8amarrival**  (please confirm we\ncan access at this time).\n\nOn site contact for day of service: Katie - 425-890-4682\n\nPlease let me know if you have any conflicts.\n\n\n\nKatie Kalamakis\n\n\n\n> On Nov 6, 2026, at 9:24 AM, ALEX JO\n> <[alex@nwprime.com](mailto:alex@nwprime.com)> wrote:\n\n> ﻿Hi Bharath  \n>  \n> Katie will be sending our HVAC technician to inspect the issue, and I will\n> keep you updated. Please note that if your contractor causes any damage, you\n> will be responsible for the repairs.  \n>  \n> Best regards,  \n>  \n> Alex Jo  \n> NW Prime Properties, Inc.\n>\n>  \n>\n>  \n>\n>  \n>\n> On Fri, Nov 6, 2026 at 8:33 AM Bharath Mysore\n> <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)> wrote:\n>\n\n>> Hi Alex,\n\n>>\n\n>> We have PSE account setup(220039833383). Our GC has checked thermostat and\nwiring.\n\n>>\n\n>>  \n>>\n\n>> This is what my GC mentioned:\n\n>>\n\n>> RTU #1 was operational at the conclusion of the service visit; however,\ndelayed burner ignition, the presence of a strong gas odor, and the low\ntemperature differential indicate that further evaluation is necessary.\n\n>>\n\n>> RTU #2 remains inoperable due to the previously identified control board\nissue. Replacement of the faulty PCB is recommended to restore heating\noperation.\n\n>>\n\n>>  \n>>\n\n>> * * *\n\n>>\n\n>> **From:** ALEX JO <[ALEX@nwprime.com](mailto:ALEX@nwprime.com)>  \n> **Sent:** Friday, November 6, 2026 8:30 AM  \n> **To:** Bharath Mysore\n> <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n> **Cc:** Katie Kalamakis <[katie@motionpg.com](mailto:katie@motionpg.com)>  \n> **Subject:** Re: NO Heating in Suite 1\n>>\n\n>>  \n>>\n\n>> Hi  \n>  \n> Were you able to set up your PSE and gas accounts?  \n>  \n> Have your general contractor replace the thermostat and check the wire\n> connections. If it is still not working after that, please let us know, and\n> we can send our HVAC technician to assist you.  \n>  \n> Best regards,  \n>  \n> Alex Jo  \n> NW Prime Properties, Inc\n>>\n\n>>  \n>>\n\n>>  \n>>\n\n>>  \n>>\n\n>> On Fri, Nov 6, 2026 at 8:26 AM Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)> wrote:\n\n>>\n\n>>> Alex/Katie,\n\n>>>\n\n>>> Heating in our area is not working for last couple of days. Our GC did\nfind some issue with the heater. Please address this ASAP. We have people\ncoming to work/setup and there hasnt been any heat.\n\n>>>\n\n>>>  \n>>>\n\n>>>  \n>>>\n\n>>> Regards\n\n>>>\n\n>>> Bharath\n\n>>>\n\n>>>  \n>>>\n\n>>>  \n>>>\n\n>>>  \n>>>\n\n>>> * * *\n\n>>>\n\n>>> **From:** Troy Fink\n<[troy@carneycontracting.com](mailto:troy@carneycontracting.com)>  \n> **Sent:** Friday, November 6, 2026 7:56 AM  \n> **To:** Bharath Mysore\n> <[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>; Michael\n> Carney\n> <[mcarney@carneycontracting.com](mailto:mcarney@carneycontracting.com)>;\n> Jeff Howe <[jeff@carneycontracting.com](mailto:jeff@carneycontracting.com)>;\n> Tyson Ferreira <[tyson@onestallc.com](mailto:tyson@onestallc.com)>  \n> **Subject:** Re: Punch Walk\n>>>\n\n>>>  \n>>>\n\n>>> Bharath,\n\n>>>\n\n>>>  \n>>>\n\n>>> We investigated the issue below is our finding:\n\n>>>\n\n>>>  \n>>>\n\n>>> **RTU #1 – Heating Diagnosis**\n\n>>>\n\n>>>   * Checked the thermostats to confirm they were set to heating mode and\nsending a call for heat. Verified 24V control voltage was present.\n\n>>>\n\n>>>\n\n>>>   * Accessed the roof and observed RTU #1 running, with the igniter\nrepeatedly clicking for an extended period.\n\n>>>\n\n>>>\n\n>>>   * Opened the unit's access panel and detected a strong gas odor.\nObserved a small flame at the far-right burner.\n\n>>>\n\n>>>\n\n>>>   * While troubleshooting over the phone with Tim, the remaining burners\nignited, and the unit began operating normally.\n\n>>>\n\n>>>\n\n>>>   * Confirmed the flame sensor activated and the unit continued running\nwithout further apparent issues.\n\n>>>\n\n>>>\n\n>>>   * Took temperature readings to verify heating performance. Recorded a\nreturn/room temperature of approximately 55°F and a supply-air temperature of\n63°F, resulting in a temperature differential (Delta T) of approximately 8°F.\n\n>>>\n\n>>>\n\n>>> **RTU #2 – Heating Diagnosis**\n\n>>>\n\n>>>   * Contacted Josh, who previously diagnosed RTU #2 and identified a\nfaulty printed circuit board (PCB). The recommended repair had previously been\ndeclined.\n\n>>>\n\n>>>\n\n>>>   * Checked voltage at the control board and confirmed incoming power from\nthe thermostat.\n\n>>>\n\n>>>\n\n>>>   * Verified that the control board was not sending the required output\nsignal to activate the rooftop unit.\n\n>>>\n\n>>>\n\n>>> **Summary of Findings**\n\n>>>\n\n>>> RTU #1 was operational at the conclusion of the service visit; however,\ndelayed burner ignition, the presence of a strong gas odor, and the low\ntemperature differential indicate that further evaluation is necessary.\n\n>>>\n\n>>> RTU #2 remains inoperable due to the previously identified control board\nissue. Replacement of the faulty PCB is recommended to restore heating\noperation.\n\n>>>\n\n>>> All access panels were secured upon completion of the inspection.\n\n>>>\n\n>>>  \n\n"
+        },
+        "bodyPreview": "Katie,\r\nThis happened yesterday evening a couple of times. This is impacting our large\r\n________________________________\r\nFrom: katie@motionpg.com <katie@motionpg.com>\r\nSent: Wednesday, November 25, 2026 8:29 AM\r\nTo: 'Bharath Mysore' <bharathkumarmn@hotma",
+        "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEPAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3fOBgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "sender": {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        },
+        "toRecipients": [
+          {
+            "emailAddress": {
+              "address": "katie@motionpg.com",
+              "name": "katie@motionpg.com"
+            }
+          }
+        ],
+        "ccRecipients": [
+          {
+            "emailAddress": {
+              "address": "alex@nwprime.com",
+              "name": "'ALEX JO'"
+            }
+          }
+        ],
+        "bccRecipients": [],
+        "receivedDateTime": "2026-11-25T16:42:12Z",
+        "isRead": true,
+        "categories": [],
+        "has_attachments": false,
+        "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEPAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3fOBgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "display_title": "Re: NO Heating in Suite 1"
+      }
+    }
+  ],
+  "project_operations_messages": [
+    {
+      "classification": "Amazon Business order evidence for two door draft stoppers, $28.54 total. The email shows ordered/expected arrival, not delivery confirmation.",
+      "message": {
+        "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJg3eemwAAAA==",
+        "subject": "Ordered: 2 \"OXRQ Door Draft Stopper,...\"",
+        "body": {
+          "contentType": "html",
+          "content": "![](https://www.amazon.com/gp/r.html?C=3E92MSAD2LHAU&K=2MPZRZ1XHLT28&M=urn:rtn:msg:20261125080753cad229c74ca14e6f8300baf4a830p0na&R=3UX34S8RJRH60&T=O&U=https%3A%2F%2Fimages-\nna.ssl-images-\namazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=WSHBZWOWA6RZLLNHRUS4EIQNP1CA&ref_=pe_125775000_1044873430_opens)\n\nOrdered: 2 \"OXRQ Door Draft Stopper,...\"͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­\n\n| [![Amazon Business](https://m.media-amazon.com/images/G/01/outbound/OutboundTemplates/2024/AmazonBusiness_Logo_US_Light._CB1198675309_BG245,243,239_.png) ![Amazon Business](https://m.media-amazon.com/images/G/01/outbound/OutboundTemplates/2024/AmazonBusiness_Logo_US_Dark._CB1198675309_.png) ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D3MP5MHV4M8N10%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252F%253Fref_%253Dpe_125775000_1044873430_TNL_00_00_IMG_00%26H%3DFMGBYRJPDQ7VNGB1OZMW1WV7X9QA%26ref_%3Dpe_125775000_1044873430_TNL_00_00_IMG_00&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781741824%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Awf%2BNHdBytLFCLAuBwoiGI5hjaeR4E9N9Xp1MV4dcDI%3D&reserved=0)| | [**Your Orders**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D33XMJXFDBCTU0%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fcss%252Forder-history%253Fref_%253Dpe_125775000_1044873430_TNL_00_02_BT_00_b2b_e_tno_your_orders%26H%3D0U5JRSQLEAHTKO4HIEFIJZP1QMMA%26ref_%3Dpe_125775000_1044873430_TNL_00_02_BT_00_b2b_e_tno_your_orders&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781765913%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=OYfcvastrLoHfArn%2FhPpZpl1xqwvKkcWvSH8ZvlotZA%3D&reserved=0)  \n---  \n  \n| | \n\n##  Bharath, you scored some great Black Friday Deals!  \n  \n---  \n  \n| | |   \n---  \n| ![Completed](https://m.media-\namazon.com/images/G/01/outbound/etc/steptracker-checkmark._CB552848383_.png)  \n---  \n|  \n---  \nOrdered  \n| | |   \n---  \n| ![Pending](https://m.media-amazon.com/images/G/01/outbound/etc/pixel.gif)  \n---  \n|  \n---  \nShipped  \n| | |   \n---  \n| ![Pending](https://m.media-amazon.com/images/G/01/outbound/etc/pixel.gif)  \n---  \n|  \n---  \nOut for delivery  \n| | |   \n---  \n| ![Pending](https://m.media-amazon.com/images/G/01/outbound/etc/pixel.gif)  \n---  \n|  \n---  \nDelivered  \n  \n|  \n---  \n  \n| | | | | | | Arriving today 3 PM – 6 PM  \n---  \n**Bharath - BOTHELL, WA - On behalf of Smash District LLC**  \nOrder # ‫112-0473576-5960215  \n| | |    \n---  \n| [View or edit\norder](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D26QQDFNCPVRSA%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fyour-\norders%252Forder-\ndetails%253ForderID%253D112-0473576-5960215%2526ref_%253Dpe_125775000_1044873430_p_btn_fed_veo%26H%3DAWBNWNJR14ZAFNZDRLY7PDZ1IAQA%26ref_%3Dpe_125775000_1044873430_p_btn_fed_veo&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781779321%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=c%2BQnTLZqcfd2z%2BrdNradrgdxe0qwJLe019YbaY%2BPkOo%3D&reserved=0)  \n---  \n  \n| | |    \n---  \n| | | | [![OXRQ Door Draft Stopper, Door Sweep for Bottom of Door, Weather Stripping Door Seal Gap Filler Bottom Blocker Soundproof Cold Air Insulation Save Energy Installs Quickly and Easily \\(Black, 78‘’\\)](https://m.media-amazon.com/images/I/61TshjkW5LL._SS90_.jpg)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D29EXR41ZXA6QJ%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fdp%252FB0D4QCKF4F%253Fref_%253Dpe_125775000_1044873430_i_fed_asin_title%26H%3DFZFPX2OXGPNB1NOJTPU2QTRPAY4A%26ref_%3Dpe_125775000_1044873430_i_fed_asin_title&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781790859%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=EPA6IfHLES3lA%2FNHxlh5NKJwTnAV8ta5WHOs3%2F6yFOw%3D&reserved=0)  \n---  \n  \n| [OXRQ Door Draft Stopper, Door\nSwe...](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D258CKBUJYMIS6%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fdp%252FB0D4QCKF4F%253Fref_%253Dpe_125775000_1044873430_t_fed_asin_title%26H%3DFCEDEHQFA0CAR2OYGTQWDHPXHWGA%26ref_%3Dpe_125775000_1044873430_t_fed_asin_title&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781801613%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=6odLBlnfoVfPpczoi%2BQn9TJGj5FuGUN2E9p%2FBxewfEU%3D&reserved=0)  \n---  \n  \nQuantity: 2  \n  \n$1359  \n  \n  \n|  \n---  \n| | |    \n---  \n| | | | Grand Total:| $28.54  \n---|---  \n  \n  \n|  \n---  \n  \n---  \n  \n| | ©2026 Amazon.com, Inc. or its affiliates. Amazon and all related marks are trademarks of Amazon.com, Inc. or its affiliates, Amazon.com, Inc. 410 Terry Avenue N., Seattle, WA 98109.The payment for your invoice is processed by Amazon Payments, Inc. P.O. Box 81226 Seattle, Washington 98108-1226. If you need more information, please contact (866) 216-1075By placing your order, you agree to Amazon.com’s [Privacy Notice](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D2SG5F49AKXP8E%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fhelp%252Fcustomer%252Fdisplay.html%253Fie%253DUTF8%2526nodeId%253D468496%2526ref_%253Dpe_125775000_1044873430_fed_roclt_default_policy%26H%3DZKLKUJAAIV7NH7FW4RGHB6NAFAEA%26ref_%3Dpe_125775000_1044873430_fed_roclt_default_policy&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781812234%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=6V4Nj39b2kIOxZh9Hon7NBmO9ruBc6rGE7tuNeRjEfc%3D&reserved=0) and [Conditions of Use](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D2O4H729DECAAT%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fhelp%252Fcustomer%252Fdisplay.html%253Fie%253DUTF8%2526nodeId%253D508088%2526ref_%253Dpe_125775000_1044873430_fed_roclt_default_policy%26H%3DERSJFU7XZEAUPXYSWCZAH3LCWJKA%26ref_%3Dpe_125775000_1044873430_fed_roclt_default_policy&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781822645%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=wpSCMZtCNhUc2z28jPvJOQW7vuPSBj7MmpcVsxnC3aI%3D&reserved=0). Unless otherwise noted, items sold by Amazon.com are subject to sales tax in select states in accordance with the applicable laws of that state. If your order contains one or more items from a seller other than Amazon.com, it may be subject to state and local sales tax, depending upon the seller's business policies and the location of their operations. Learn more about [tax and seller information](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D324RGIPBYW30D%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fhelp%252Fcustomer%252Fdisplay.html%253Fie%253DUTF8%2526nodeId%253D202029700%2526ref_%253Dpe_125775000_1044873430_fed_roclt_default_policy%26H%3DISOX6ROUJF8IZKTHATVKABQX73IA%26ref_%3Dpe_125775000_1044873430_fed_roclt_default_policy&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781832985%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=N4cgFzd%2FZENz9razyRY7OaHrPn%2BJdo6YUU9yaT3e1eA%3D&reserved=0).[Privacy Notice ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D32GNL9JE3T8DF%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fhelp%252Fcustomer%252Fdisplay.html%253FnodeId%253D468496%2526ref_%253Dpe_125775000_1044873430_TF_05_03_LNK_08%26H%3D3UTZFHCC8GTO0AD6GAVKC2GKS2QA%26ref_%3Dpe_125775000_1044873430_TF_05_03_LNK_08&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781843014%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=SrBaLMKLfXyG68VKoDj74wWBpPRVfHsGmKh47lqofm4%3D&reserved=0)  \n---  \n[![Amazon.com](https://m.media-\namazon.com/images/G/01/outbound/OutboundTemplates/Smile_Logo_Light._BG240,242,242_.png)\n![Amazon.com](https://m.media-\namazon.com/images/G/01/outbound/OutboundTemplates/Smile_Logo_Dark.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D3E92MSAD2LHAU%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125080753cad229c74ca14e6f8300baf4a830p0na%26R%3D33B87LMNP94KQ%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%253Fref_%253Dpe_125775000_1044873430_TF_05_04_LNK_08%26H%3DBTUCSA3MBJJXNUAFIOXOUPAGH90A%26ref_%3Dpe_125775000_1044873430_TF_05_04_LNK_08&data=05%7C02%7C%7Cd59e49db621b421ad74608df4acb35ea%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311908781853274%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=nORzcW4zzWAX8pu85uP2tCLv0tGgFUexjyh924QGAS8%3D&reserved=0)  \n  \n![](https://www.amazon.com/gp/r.html?C=3E92MSAD2LHAU&K=2MPZRZ1XHLT28&M=urn:rtn:msg:20261125080753cad229c74ca14e6f8300baf4a830p0na&R=3JLNK3U4YTH2E&T=E&U=https%3A%2F%2Fimages-\nna.ssl-images-\namazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=JFAJF2WVE7PMJIJLAY0KC9RJPMYA&ref_=pe_125775000_1044873430_open)\n\n"
+        },
+        "bodyPreview": "Ordered: 2 \"OXRQ Door Draft Stopper,...\"͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ",
+        "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eemwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "sender": {
+          "emailAddress": {
+            "address": "auto-confirm@amazon.com",
+            "name": "Amazon.com"
+          }
+        },
+        "toRecipients": [
+          {
+            "emailAddress": {
+              "address": "bharathkumarmn@hotmail.com",
+              "name": "bharathkumarmn@hotmail.com"
+            }
+          }
+        ],
+        "ccRecipients": [],
+        "bccRecipients": [],
+        "receivedDateTime": "2026-11-25T08:07:58Z",
+        "isRead": false,
+        "categories": [],
+        "has_attachments": false,
+        "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eemwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "display_title": "Ordered: 2 \"OXRQ Door Draft Stopper,...\""
+      }
+    }
+  ],
+  "nonmaterial_new_messages": [
+    {
+      "classification": "General iSmash franchise-sales marketing blast; not an Everett project, dispute, lender, insurance, City, landlord, or construction response.",
+      "message": {
+        "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHPgAAAA==",
+        "subject": "What's changed since we last talked",
+        "body": {
+          "contentType": "html",
+          "content": "| | ![Guests playing one of iSmash Rochester's new digital immersive game rooms](https://files.leadconnectorhq.com/file/6b05b164306ac23751d7a81f/ismashdigigames-franchisead-300x250.jpg)  \n---  \n  \n| | \n\n## **A LOT HAS CHANGED SINCE WE LAST LOOKED AT ISMASH.**\n\nIt's been a while since we connected about iSmash franchising, and a lot has\nhappened.We're now at 30 open locations, with a new one opening in Rockville,\nMD on Dec 4, plus more coming in Laredo, TX, Burbank, CA, Highland Village,\nTX, and Libertyville, IL.We've also added a host of simulators and digital\nimmersive experiences to our activity line-up!If franchising crossed your mind\nbefore, now's a good time to look again.  \n---  \n|\n![](https://files.leadconnectorhq.com/file/6b05b1e98b5100b36ad68255/ff-10.jpg)  \n---  \n| [Book a 15-Minute Call With Our Team\n](https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Femail.ismash.email%2Fc%2FeJxsVEuTojoY_TWwoysESMiCBdDS2qgwTuNr0xWSIGh4CBHUX3_LuVO35lbN9st5JKlzPvZdcQ9P-OuRPc5ud6ln1PIXSwvq3KMIFQXXeVvTqvGqoaZD-\nSZqWkldeCYmDoKQWJb-\na_Rdi2GgJ_HSc5rTbZkukg26zeeHbAJDbP5GqUcnvKntL4Vspz9mLxo1EYPUdQ1OuGPYLssNwixqoCJHlkUBxzb-\nkzIo0b14OaJAcOwaFFiFYZMcGxRZ0KA5MzHFNkGc6aIZq75tatEor-\ntbfmOqahu99DixTUywZbrEhsDFuc2pEAQBYjGABdIrDwKITBM6JgKuA98gQhQTYju2yV1iW5oN_vc50iuV6gbN8jUYaTDK2_by9huRV08NRrwaWDuK_mEwKqUu2fe_z6oaJfqGSi-D0cA_tpe9SaY6m1HT35rAcl6KwTGrexvKY_Z1CdxYJEGx1mAkknDKHyiV1xiV4uRc4apDcpmPGoxOaBfdPjUYlffP56JYrwO8SGA2iZ9Z6WDuV1RsE74NewaypgYLlqRyCeh-\n_fBt6D-nKOuHMMvGxUbSuNNg9KXBQEENBjg-DmO369JrdirT8T7XYETWh5hu75sV9v2yfQgSKAt-\nXn_MDxmTxXwU52KO93JP1GP8vAfBOfJxPDk7u2uCMfqYZCGlwhsbqWCz3EymcO2vfHZg9iBe3nwVpKcjJyyeNqFwA8fJFsv49iSve3WzTIMBCrtVl2w0GP2gg19rMEjy7rPe9OfnvV7OisUQk3e-7q_LBh1XP1fIWcvgTGm6vX5koVCuUPxjfZK1eyWjyS0wWpQ6jgv3Cyfqn9SMA2jfaiKZSOr5LtkCDUb35aH92jUqBYTBretah_2uuwJXhDD1Q2e2T8TWaTUYgRF2ZRXbuVm8p-H0kalZKNaxr1nvmvWuy_ZXJ9erW5p2m-iYX0PwvAYuqkK9FqpsuUe7Su_6dqy46L1XcE63Ru-9vKQ9VeXlVtO-\nbjQblK16nb6xttaH9tYz4f3KmVENo_Eqoeh15b0M_-\nqmPNbW339dDsoT6vu_Go8e_CcAAP__UE9mLQ&data=05%7C02%7C%7C4c7db75603684c5b327d08df4b0e67a7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312197374096378%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=08TAZM81EmbkE2xBMNZb7FWXZggZA0uI3L%2FMVdJy7wY%3D&reserved=0)  \n---  \n  \n| |   \n---  \n  \n| | _Copyright © 2026   iSmash Franchising- Sales, All rights reserved._   \n  \n1225 Jefferson Road #13, Rochester, NY 14623This information is not an offer\nto sell a franchise. An offer can only be made through a Franchise Disclosure\nDocument.  \n  \n[unsubscribe from this\nlist](https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Femail.ismash.email%2Fc%2FeJxsVUuTsjoQ_TVx5xQkEMiChaAoPkAZ8bWZChAkyksIoP76W8x3H993a7bpPud0dZ_uRF88NrRe27-C102v7vmMoomzRnAUGxTjJIlHcZlTXhi8yWmTfrCc8mzEDFkjKoaQIDT6fvrKWdPQKxv41OLarreO5-N2sTgHvdSs5L-zxKtiRl_W9yQr-9_eBhiVcQSpro9jEqtjRY_CMYkQHeMkxAhRKdYU7XdII1g14EJMJRZr-\nphKKBkrJNTGFCM4pmEka1RTCI6jESs6XpdFzgphVHUZt5HgZTFKjQGLwlBVZA3HBGNJ1aiUqAqGhMFIU0fcgBLEsgxVGUu6Cj8gxlQjRFEVOdaJgoAi_dGczEiFqBqAJgDaANoNqzseseYjb65NEdcfUZkDaH8nNwDaYcuzmNUA2m3RtGET1Txk446zHkDb3bTbbeXbl_BhSe-\nHqWNuAWhfPhPN6suUuGa2bIUClUwA9IsToGmY0pqK9N7mtM4LAFVFSksxBH-\nJY8HyKqNi6DtAU4wjhlQp0ZBMlASHMZUkFisEQPzfWAGa_jTYgYznwzRoXgE0_ccYkCACh2B5ZwVAU_ZapuE84h5fOsHbkV3uNE7hq5HlYOdenQ7Wknyw17Khx92Q5O1Ph12wMD_9rOJRsOlZYVve9FLtXk7j5G51GYBZtb_c4mkMSekFqhXOKjme7l7u_Ck5vOeXozRwcTq3X-eTX1J0EOfTUoR3swyRL87HrFnnbhd-\nDsW4txCZmXMrebRYZpf88Loc1dvltOFra1mdTzvu3WbI2wdwc3PUzS0jH-\ndZs_Dhg6Bmxu3lXuCg2UfPNXFK1TIPLdGObtey9kHf51EWff1yLy8EqwuaGQG0m3h-uJ9k0ufBjMqTgywhdTCOeQnyWoHZJdjfTX3FPDNxB9N4Vh\n--\n8DZ7rHDKruoDbiqcrcMOQPuKj3a7BNBOn8u3k7iuqTkeDHr2GaSqFk84ZQcvPlh1JAVFLjmRt83WEj25r4kCJ-\n_eDurGCoLO8TO6qgC09wCaAgJoaqtL01XHavsIrum2ey4AtIl7XtHD099ok0lavhgxBYLLx25xDqIsWXTsliy0U3Yi4tUtn6Z5syfaqlePSlWYnT3vsyTLhOYrWJj-2u9lpiv7cHaOlIYN2vHG3F4vMYlWvW8x3VTVwFmv2jcZ6qpmAYAmtqpN5fkA2jvaTHIATS-\nslrlf397PfD1LnGZFprFbP9YFvmw-N1h1M_NG6fbwmAcWEzoT8dy9Zrn-IJ0cI6lDlKqqDk-\nOatdvKq9MqLQ5ySLm5Yujd5AAtJ_rc7k_FmIrkQgedB2dT8fqIenMgtuJpc5OHjuoJYC21MEq5SsllJPp1urngZhZzF1NAJoCNB1l5ffp_Wm9RzkTaRkbtOKjqi47HrPaGIxzbYtRbfxvt__Y7FFTtnXEjG-\nfjXnTjYdby-qRMAbBH9WEEZX5149_gDCY-\nPr3WncG_CsAAP__R88IXA&data=05%7C02%7C%7C4c7db75603684c5b327d08df4b0e67a7%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312197374336933%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=zyRASdZMPPyD2f3yIPp75bJNxDPt1miD5gsq7wMg1Fs%3D&reserved=0)  \n---  \n  \n![](http://email.ismash.email/o/eJxsk01vqzoDhH8N7FIZG4y9YAE0NClJ4OSUfG0qg02gxXwaSPLrX6Xv1dW50tmOPZ6RNU_2WXLHnu2Pe3L_Iu23XDLkrjcI6txhGOc513kjWVk75SDZULwIycpKF45hUwtDSBHSf6RPKYaBXcXzPau-\njpt4He3xuFqdkxkMofHPLXVvhTM3_XdeNfMf2tPGDJxBRsiCU24tTJKlC5ohtsB5ihFigNum_adlUKJ9-lLMgOA2WTCA8oVJU3vBMIILlmaGzWyTYp7pop7KvqmlqJXT9g0fM1U2tV44VDCUIZxSG1ODAZIbNgI5JoQClpvM1EsHAogNA1oGBsSCLxBjZlNqWqbBCTWRZoL_fE6Vff6_ZVkr0deschIYDPzt8H0y6CyTJTPcgwGQhVwNepdE9iasLsnHt0dCEXn5ToOBiPw5veO46kJciKvVwW2Lq006aTC44mMwvmswKG7vj3W-23n2OoLJLH4nhWVzt2TiEPGD32cgqSVYZ1FcbQA77e6uCd3HHCT94CfJtN5XLGw1GHxo0FNQg54dXoapPbZxl1yLeLqtNBjQ3Tlkh9t-a7tu0dwF9RSC792v1TnJqnw1ia98ZZ-\nqE1X36f3meV-\nBa4ezdTTb2puCt7nKq0rZexMrb7_Zz4Yg5ke6PGfmIJ7ZfOvF1wunWTjvfUE8y0rWm3B80Gevdplo0MN-u22jvQaDX2xwpQa9KG3f5b7_etzkZpmvh5C-8l3fbWp82f7eYmtXeV-\nMxYfuLfGFIkLxt921kqSjk8ERmBBjlkXgaW0F_YMZoQfNUdIqE5FcHaMD0GBw25ybj2OtYkAzeCAEnU_HtgNE-\nDB2fWt5isTBajQYgAm2RRmaqZG_xv78lqilL3ahq6FXDb3qVfOD2G47xnG7Dy5p54NH5xFc-\nroUqmi4w9pSb_tmKrnonedwrmOt905asJ6p4nuUrJe1ZoKiUc_Tl6yR-\ntCMfSacn50tymFaPJkSva6cZ-Bf05STNfLzr6wrR6jPf6mcHPi_AAAA__-czlWg)\n\n"
+        },
+        "bodyPreview": "A LOT HAS CHANGED SINCE WE LAST LOOKED AT ISMASH.\r\n\r\nIt's been a while since we connected about iSmash franchising, and a lot has happened.\r\n\r\nWe're now at 30 open locations, with a new one opening in Rockville, MD on Dec 4, plus more coming in Laredo, TX",
+        "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHPgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "sender": {
+          "emailAddress": {
+            "address": "info@ismashfranchise.com",
+            "name": "iSmash Franchise"
+          }
+        },
+        "toRecipients": [
+          {
+            "emailAddress": {
+              "address": "bharathkumarmn@hotmail.com",
+              "name": "bharathkumarmn@hotmail.com"
+            }
+          }
+        ],
+        "ccRecipients": [],
+        "bccRecipients": [],
+        "receivedDateTime": "2026-11-25T16:08:57Z",
+        "isRead": false,
+        "categories": [],
+        "has_attachments": false,
+        "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHPgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "display_title": "What's changed since we last talked"
+      }
+    }
+  ],
+  "prior_archive_duplicates": [
+    {
+      "classification": "Project-operations message already captured as other_project_message in the November 24 archive; retained here only for deduplication provenance.",
+      "message": {
+        "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHCAAAAA==",
+        "subject": "Re: Ismash",
+        "body": {
+          "contentType": "html",
+          "content": "Hey,\n\n  \n\n  \n\n  \n\nThank you so much for talking and we are ISMASH our address is 607 se Everett\nmall way Suite 1 Everett WA 98208.\n\n  \n\nWe have 4 Gaylord and we will be here at 9.\n\n  \n\n  \n\nRegards,\n\nDivya\n\n  \n\n  \n\n  \n\n  \n\nSent via the Samsung Galaxy S26 Ultra, an AT&T 5G smartphone  \nGet [Outlook for\nAndroid](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FAAb9ysg&data=05%7C02%7C%7Cded3ce78bf3e4169b8ed08df4a86bb75%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311614705901498%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=TsZCfCzFgVbFTB%2BsfCJUrQV2buq1MgbMzshyaHuA8Uw%3D&reserved=0)\n\n* * *\n\n**From:** Divya Mahalingaiah  \n**Sent:** Tuesday, 24 November 2026 15:43:21  \n**To:** pcrecycleandrepair@gmail.com <pcrecycleandrepair@gmail.com>  \n**Subject:** Ismash\n\n\n\nHi,\n\nHere you go,\n\n  \n\nDivya\n\n  \n\nSent via the Samsung Galaxy S26 Ultra, an AT&T 5G smartphone  \nGet [Outlook for\nAndroid](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FAAb9ysg&data=05%7C02%7C%7Cded3ce78bf3e4169b8ed08df4a86bb75%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639311614705925160%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=fm0HTZdd4SsZGeQdAHitidEXHYxQjgV1X%2FcsWyx0Hz8%3D&reserved=0)\n\n"
+        },
+        "bodyPreview": "Hey,\r\n\r\n\r\n\r\nThank you so much for talking and we are ISMASH our address is 607 se Everett mall way Suite 1 Everett WA 98208.\r\n\r\nWe have 4 Gaylord and we will be here at 9.\r\n\r\n\r\nRegards,\r\nDivya\r\n\r\n\r\n\r\n\r\nSent via the Samsung Galaxy S26 Ultra, an AT&T 5G sma",
+        "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHCAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "sender": {
+          "emailAddress": {
+            "address": "Divya83bkmn@outlook.com",
+            "name": "Divya Mahalingaiah"
+          }
+        },
+        "toRecipients": [
+          {
+            "emailAddress": {
+              "address": "pcrecycleandrepair@gmail.com",
+              "name": "pcrecycleandrepair@gmail.com"
+            }
+          },
+          {
+            "emailAddress": {
+              "address": "bharathkumarmn@hotmail.com",
+              "name": "Bharath Mysore"
+            }
+          }
+        ],
+        "ccRecipients": [],
+        "bccRecipients": [],
+        "receivedDateTime": "2026-11-24T23:57:50Z",
+        "isRead": true,
+        "categories": [],
+        "has_attachments": false,
+        "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHCAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+        "display_title": "Re: Ismash"
+      }
+    }
+  ],
+  "status_findings": {
+    "lender": "Steven Willard asked Bharath to advise when he approves the final Carney disbursement and said remaining loan funds need to be released before December 10, subject to final compliance items. No owner reply, authorization, or disbursement confirmation was found. The November 18 instruction not to release payment therefore remains the last explicit owner payment direction located.",
+    "hvac": "Katie Kalamakis wrote at 8:29 AM PST that HVAC had again been contacted and property management was still trying to obtain repair and parts information. No failed-part identification, technician date, repair ETA, temporary mitigation, or completion confirmation was provided. At 8:42 AM PST Bharath replied that the issue happened a couple of times the prior evening; the newest authored text in the sent message ends mid-sentence after 'This is impacting our large'.",
+    "landlord": "Alex Jo was copied on Katie's HVAC reply but did not send a separate direct response in the refreshed window.",
+    "procurement": "Amazon Business order 112-0473576-5960215 shows two OXRQ door draft stoppers at $13.59 each, $28.54 total, on behalf of Smash District LLC. The record says ordered and expected to arrive that day; it does not prove delivery or installation.",
+    "carney_onesta_city": "No new direct authored message from Carney Contracting, Onesta LLC, or the City of Everett.",
+    "insurance": "No new Ashley Michalson/Leavitt, Specialty Program Group, Insurance Allies, or AxeThrowingInsurance response.",
+    "franchisor": "The only new iSmash-domain item was a general franchise-sales marketing email, not a response concerning the Everett project or Carney matter.",
+    "fire_monitoring": "No new response resolving the $484.64 Bay Alarm balance or whether monitoring should be reinstated.",
+    "owner_follow_up": "A sent message at 8:42 AM PST followed up with Katie and copied Alex. Outlook's full body shows the owner's new text as: 'Katie, This happened yesterday evening a couple of times. This is impacting our large'. The sentence appears incomplete; no later corrective or completing message was found in this refresh."
+  },
+  "attachments": [],
+  "safeguards": "No email was sent, no mailbox item changed, no payment authorized, no insurance bound or changed, and no prior evidence was deleted."
+}

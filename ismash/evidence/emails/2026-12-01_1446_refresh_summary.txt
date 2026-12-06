@@ -1,0 +1,35 @@
+INCREMENTAL EMAIL REFRESH — DECEMBER 1, 2026
+Checked through: 2:47:32 PM PST (2026-12-01T22:47:32.176Z)
+Prior verified boundary: 11:52:38 AM PST
+
+NEW CARNEY MESSAGE — 1:56:06 PM PST
+Troy Fink wrote:
+"This is not in our scope. Rebalance the units that were available at the time of our work. We owe nothing else regarding HVAC. We are happy to lean the property for the any amount left from unpaid contract values. I will not be held hostage by dubious intent or a poor understanding of contractual obligation."
+
+PLAIN MEANING
+- Carney categorically rejects further HVAC work and the owner's proposed $6,000 HVAC adjustment. Troy asserts that Carney's duty ended after balancing only the units that were operational during its work.
+- "Lean the property" almost certainly means "lien the property." It is a threat to pursue a construction lien for claimed unpaid contract amounts. The email is not itself a recorded lien and does not establish the validity or amount of any lien.
+- The "held hostage" sentence is adversarial rhetoric alleging improper withholding; it does not add a contractual fact.
+- Troy's message responds only to HVAC. It does not answer the door/graffiti, change-order ledger, fan-switch, push-bar, paint-room hardware, warranty/manual, revised-invoice, or partial-payment/no-waiver requests.
+
+CONTRACT CONTEXT
+- Exhibit B supports Carney's position only to the extent that existing RTUs were assumed good working order and the landlord was to make them operational; major RTU replacement/service upgrades were excluded.
+- Section 3.8.5 and the mechanical requirements separately require checkout, startup, adjustment and balancing, plus deficiency reporting and a complete test-and-balance report.
+- The decisive factual question is whether the requested work is unfinished original TI balancing or new rebalancing made necessary by later landlord repair. Troy's email supplies no dated contemporaneous deficiency notice, original pre-work report, unit-by-unit completion proof, or scope-change document.
+- Sections 9.1.7 and 9.1.12 apply a 150% mechanism to unfinished work agreed as to extent and timing. Troy's zero-scope position means the HVAC item and amount are not agreed; the owner's $6,000 figure is likewise not automatically a contractual deduction under those clauses.
+- Section 9.3 may permit a reasonable payment adjustment for Carney-responsible uncorrected work after written notice and a reasonable correction opportunity. Section 9.1.2 separately addresses payment of undisputed portions. Final-payment treatment and claim preservation remain important under Sections 9.4.1 and 9.4.2.
+
+WASHINGTON LIEN CONTEXT
+- RCW 60.04.091 generally requires a construction lien claim to be recorded no later than 90 days after the claimant last furnished labor, professional services, materials or equipment, with a copy sent or served on the owner or reputed owner within 14 days after recording.
+- RCW 60.04.141 generally requires enforcement proceedings within eight calendar months after recording.
+- Whether a tenant-contracted claim can reach the landlord's fee interest, the improvement, or a leasehold interest is fact-dependent. Troy's email alone does not resolve that issue.
+- Any actual notice of right to claim a lien, recorded claim, lender notice, or certified-mail lien document should be treated as urgent and promptly shared with the landlord, lender and Washington construction counsel.
+
+OTHER NEW PROJECT EMAILS
+- JH Kelly confirmed that the GP-4 repair part arrived and that both the repair service and HVAC evaluation are set for Thursday, December 3.
+- Bay Alarm confirmed availability for the December 3 meeting at 11:00 AM.
+- Bharath replied "Works for us," confirming iSmash attendance.
+
+EVIDENCE
+- Full incremental archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-01_1446_refresh.json
+- No email was sent, modified, moved, categorized, marked, or deleted by Codex.

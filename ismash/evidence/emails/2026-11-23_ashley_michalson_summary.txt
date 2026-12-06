@@ -1,0 +1,24 @@
+ASHLEY MICHALSON / LEAVITT EMAIL TRACKING ADDENDUM
+Captured: November 23, 2026
+Tracked address: ashley-michalson@leavitt.com
+Search window: January 1, 2024 through capture time
+Search directions: incoming, outgoing and name-based
+
+RESULT
+Three messages found, all on November 23, 2026:
+- 10:04:27 AM PST — Bharath to Ashley, “Insurance for Range room.” Requested competing GL, property and excess quotes for Smash District LLC dba iSmash of Everett.
+- 10:07:42 AM PST — Ashley to Bharath, “RE: Insurance for Range room-iSmash of Everett.” Ashley asked which effective-date situation applies: prior coverage placed November 13 and midterm replacement; business not yet open with changed date; or business already operating without coverage. If insured, she also requested current carrier, effective date and policy/coverage documents.
+- 10:09:04 AM PST — Bharath to Ashley, “Re: Insurance for Range room-iSmash of Everett.” The saved outgoing body contains no new response text; it only quotes the prior thread. Ashley’s questions therefore remain unanswered in the captured record.
+
+STATUS
+- No attachments found.
+- No quote or policy documents received from Ashley.
+- No coverage binding, policy change or cancellation confirmed.
+- Owner’s first email states the SBA lender requires 12 months of business-income coverage. Previously reviewed lender records did not establish that particular indemnity period; Rose’s confirmation remains pending.
+- Future iSmash refreshes must include Ashley’s exact email in both sender and recipient searches, and include leavitt.com where domain matching is used.
+
+EVIDENCE
+Full connector-returned messages: 2026-11-23_ashley_michalson_thread.json
+Persistent addition: email_tracking_scope_additions.json
+These are connector records, not native .eml/MIME exports or independent proof of authenticity.
+

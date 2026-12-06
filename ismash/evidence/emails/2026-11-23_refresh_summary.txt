@@ -1,0 +1,27 @@
+EMAIL REFRESH — November23,2026, checked approximately7:23AM PST
+Previous cutoff: November22,2026,11:23PM PST.
+Scanned116 unique mailbox messages with overlap from November22 midnight; completed five pages and one latest-boundary recheck. Saved9 new relevant full connector messages. Three older matching messages remain in previous archive.
+
+MOST IMPORTANT: INSURANCE EMAILS DID NOT DELIVER
+Three revision-request attempts to Lilly Hart at approximately12:36AM,12:41AM and12:43AM on November23 all generated delivery failures. Diagnostic550 5.7.520 says message blocked as spam (AS4810). This is not a refusal or substantive reply from Lilly. No successful later delivery or broker acceptance was found.
+Requests: BPP50k; TI525k/80% coinsurance option; BI250k or12months actual loss sustained; theft option; date alignment; competing GL/excess; fees/deductible/value/safety review. These are owner requests, not updated or accepted policies.
+Important wording to confirm before resending: “SBA lender's12-month coverage requirement” was not established by the previously reviewed commitment. Ask Rose to confirm the indemnity period; complete final loan/security agreements were unavailable. Proposed50k/525k values are not independently verified replacement estimates.
+
+INSURANCE DOCUSIGN
+6:26AM November23: Insurance Allies Service reminder “2026-2027 Docs to Bind.” Lists ACORD125/126/131/140, excess/property diligence forms and Kinsale no-known-loss letter. No attachments; these are secure-link documents. Link not opened and no forms signed. Reminder does not establish that insurance is bound.
+
+OTHER MAIN THREADS
+No new direct reply found from Carney, Alex/NW Prime, Onesta LLC, iSmash corporate, City or Quaint Oak since previous refresh.
+Carney: no response found to owner November19 closeout notice; no confirmed fountain inspection for today,November23. Today's date was requested by owner, not agreed by Carney. Existing punch-list/HVAC/warranty/CO-reconciliation matters remain open.
+Bank: no acceptance of owner's November22 clarification/L&I/closeout evidence found. Prior insurance, invoice/total lien-waiver/final-release, construction-lien and equipment-list requirements remain pending.
+No new payment authorization or Carney disbursement confirmation found.
+
+PROCUREMENT EVIDENCE
+- Divya forwarded November5 Grainger order confirmation on November23,12:18AM: order1604236491, LITTLE GIANT vertical bar rack20VA66, quantity1, subtotal611.02 plus estimated tax60.49 =671.51. Confirmation says pay upon pickup and charges not final; not proof of payment or a new November23 order.
+- Amazon shipping notice November22,11:25PM: order114-5564429-5329861, water-gun product, total55.24, on behalf of Smash District LLC.
+
+FILES
+Raw connector export: 2026-11-23_refresh.json.
+Integrity manifest: 2026-11-23_refresh_integrity.json.
+Prior records preserved. No outgoing message, mailbox edit, signing, insurance acceptance or payment performed.
+

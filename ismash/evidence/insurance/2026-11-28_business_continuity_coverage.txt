@@ -1,0 +1,114 @@
+BUSINESS CONTINUITY / BUSINESS INCOME COVERAGE REVIEW
+Review date: November 28, 2026
+
+Current status
+--------------
+No bound operational business-income coverage is established by the supplied
+evidence. The Insurance Allies/SPG packet is a quote. Ashley/Leavitt's November
+25 email is an offer summary with an express no-binding notice. A binder or
+issued policy declarations are required before describing either coverage as
+active. The existing construction-phase Builder's Risk evidence does not by
+itself establish operating business-income coverage.
+
+Prior Insurance Allies/SPG quote
+--------------------------------
+- Coverage: Business Income with Extra Expense.
+- Limit: $177,500.
+- Premium component: $728.
+- Cause of loss: Special Cause of Loss, excluding theft.
+- Form: CP 00 30 10 12 - Business Income (and Extra Expense).
+- Monthly limitation: 1/6.
+
+If standard monthly-limitation wording applies, $177,500 / 6 equals an
+approximate maximum of $29,583.33 for each consecutive 30-day period. This is
+not proof of six guaranteed months of payment. The full form is needed to
+determine how the limit applies to partial months and whether Extra Expense
+shares the monthly cap or aggregate.
+
+The quote does not disclose the waiting period, period of restoration,
+extended-business-income period, actual-loss-sustained versus stated-limit
+treatment, ordinary-payroll treatment, civil-authority/ingress-egress coverage,
+utility-services coverage, flood-triggered business income, dependent-property
+coverage, or Extra Expense sublimits.
+
+Ashley/Leavitt offer
+--------------------
+- Coverage: Business Income and Extra Expense.
+- Limit: $100,000.
+- General property description: Special Cause of Loss.
+- No coverage form, monthly limit, waiting period, restoration period,
+  extended-BI period, actual-loss-sustained basis, utility/flood extension,
+  sublimit, or Extra Expense treatment supplied.
+
+Ashley's amount is $77,500 lower than the prior quote and $150,000 below the
+owner's earlier $250,000 comparison request. No valid monthly payout or duration
+can be calculated from Ashley's email.
+
+What business-income coverage ordinarily does
+----------------------------------------------
+Subject to the policy, business income generally responds to a necessary
+suspension caused by covered direct physical loss or damage. It may replace net
+income that would have been earned and qualifying continuing operating expenses.
+Extra Expense may reimburse necessary additional costs incurred to reduce the
+interruption or temporarily operate elsewhere. It is not general protection for
+every reason the business cannot operate.
+
+Project-specific risk treatment based on supplied evidence
+----------------------------------------------------------
+- Fire or other covered direct physical damage: likely the core intended
+  trigger, subject to exclusions and full form wording.
+- HVAC failure: ordinary wear, maintenance failure, unavailable parts, or a
+  landlord-owned unit failure is not established as a BI trigger. The separate
+  Equipment Breakdown form may help only if the event is a covered breakdown
+  and includes BI/service interruption for the relevant equipment; the quote
+  does not establish this.
+- Permit, inspection, Certificate of Occupancy, ADA, egress or code delay:
+  generally no demonstrated coverage without a covered physical-loss trigger.
+- Contractor dispute or work stoppage: no demonstrated coverage without a
+  covered physical-loss trigger.
+- Off-premises utility outage: not demonstrated; no clearly identified utility
+  services endorsement is supplied.
+- Flood: not demonstrated. Special Cause of Loss should not be assumed to
+  include flood.
+- Civil-authority/city closure or ingress/egress: operative conditions and
+  limits are not supplied; these typically depend on covered nearby physical
+  damage and prohibited access.
+- Virus/bacteria: the prior package schedules a virus/bacteria exclusion.
+
+Lease and lender comparison
+---------------------------
+Lease Article 12.4 requires business interruption insurance sufficient to pay
+Base Rent, utilities, and Tenant's Tax Payment. It expressly calls for business
+interruption caused by flooding and interruption of utility services for any
+reason, on or off the premises. Neither quote demonstrates those flood and
+utility requirements.
+
+Quaint Oak requires ongoing business-income evidence, but the reviewed lender
+records do not establish a fixed 12-month indemnity requirement or a specific
+BI amount. A lender-specific loss-payable or other required endorsement must be
+confirmed separately.
+
+Questions required before choosing Ashley's offer
+-------------------------------------------------
+1. Is $100,000 stated-value coverage or actual loss sustained?
+2. What are the waiting period, period of restoration, and extended-BI period?
+3. Is there a monthly limitation comparable to the prior 1/6 provision?
+4. Does Extra Expense reduce/share the $100,000, or is it additional?
+5. Are utility interruptions covered on and off the premises, and for which
+   utilities, causes, waiting periods, and distances?
+6. Is business income caused by flood covered?
+7. Are civil authority, ingress/egress, dependent property, and service
+   interruption included?
+8. Does Equipment Breakdown include BI for HVAC, utility equipment, and
+   landlord-owned equipment serving the premises?
+9. Does the BI worksheet include Base Rent, NNN/tenant taxes, utilities,
+   payroll, debt service, insurance, other continuing expenses, and projected
+   net income?
+10. Provide the carrier quote, declarations, all forms/exclusions, and binder.
+
+Sources
+-------
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refresh Prop Quote SPG.PDF
+/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Lease-2025-SmashDistrictLLC.pdf
+/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh.json
+

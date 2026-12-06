@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-12-01T19:52:38Z",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-01_refresh.json",
+      "bytes": 274582,
+      "sha256": "c2824b6d0b0ce6fec4c6f5c82e85d0510bcef760fd00618374ff2d4f502e295d"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-01_refresh_summary.txt",
+      "bytes": 5634,
+      "sha256": "35cbf63cc807e4f59f9b44c973921232f6bb3d45aa2315042cd21ef585565bd2"
+    }
+  ],
+  "evidence_notes": [
+    "Outlook collection was read-only.",
+    "Sign-in approval URLs were redacted from the local evidence archive.",
+    "The final boundary search found no project-relevant message newer than 2026-12-01T19:47:08Z.",
+    "The 06152026_CCMORT.pdf attachment is represented by Outlook metadata and the connector's materialization file reference; no expiring signed URL was stored."
+  ]
+}

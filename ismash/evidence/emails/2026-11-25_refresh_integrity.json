@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-11-25T16:43:41.786Z",
+  "archive": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-25_refresh.json",
+    "sha256": "30adfe500e5b7d38b4e5407f63f94392a9bb4940d512f06cb34e1c9d3616d224",
+    "bytes": 74687
+  },
+  "summary": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-25_refresh_summary.txt",
+    "sha256": "23d15e03ae1b815ceffe513db798774b1dde80402244dbc02b89fdc8f1e23315",
+    "bytes": 3090
+  },
+  "preserved_partial": {
+    "archive": {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-25_refresh_pre_reconciliation_0838.json",
+      "sha256": "88da1394fd4c7635c0b58ccdeba911403c5567b068f00b4b5489002c8260d395",
+      "bytes": 35819
+    },
+    "summary": {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-25_refresh_pre_reconciliation_0838_summary.txt",
+      "sha256": "949da4dc511e6f87716413d4d38805c305272ee472b5d46985480ec090e33332",
+      "bytes": 1953
+    }
+  },
+  "attachments": [],
+  "message_integrity_note": "Complete connector-returned bodies for the lender request, property-manager HVAC response, owner's sent HVAC follow-up, project-procurement message, nonmaterial marketing message, and prior-archive duplicate are contained in the canonical archive; the SHA-256 protects that set as a whole."
+}

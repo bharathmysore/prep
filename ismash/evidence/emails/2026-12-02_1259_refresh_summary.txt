@@ -1,0 +1,19 @@
+iSMASH EMAIL REFRESH — DECEMBER 2, 2026, 12:59 PM PST
+
+Coverage
+- Baseline: the verified December 2, 2026, 12:48:08 PM PST archive.
+- Rechecked through: December 2, 2026, 12:59:37 PM PST.
+- Final boundary recheck: December 2, 2026, 1:01:49 PM PST.
+- Broad Outlook search: the newest returned message was Katie/Motion's 12:34:47 PM PST email, which predates the baseline.
+- Targeted checks: 16 tracked domains; zero messages after the baseline.
+- One unrelated LinkedIn job alert arrived at 1:01:16 PM PST; it was not selected as project evidence.
+- No mailbox state was changed.
+
+Result
+- No new project-relevant email was received after the prior refresh.
+- No new Carney, Onesta, iSmash corporate, landlord/property, City of Everett, Quaint Oak/IFS, insurance, Bay Alarm, JH Kelly, UCS, First Western or ManageBuilding message.
+- No new Carney invoice, ledger, signed change order, closeout/warranty/final-release package, HVAC-balancing completion, lien filing or payment-resolution message.
+- No revised insurance quote, carrier approval, binder or bound-coverage confirmation.
+- No written contractor findings from the planned December 3 onsite meeting.
+
+The latest project email remains Katie Kalamakis's "iSMASH - Onsite Meeting and Follow-Up," received December 2 at 12:34:47 PM PST and preserved in the 12:48 PM archive.

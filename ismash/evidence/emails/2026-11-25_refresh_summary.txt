@@ -1,0 +1,36 @@
+EMAIL REFRESH — November 25, 2026
+
+IMPORTANT — QUAINT OAK FINAL DISBURSEMENT
+- November 25, 6:51 AM PST: Steven Willard asked you to advise when you approve the final disbursement due to Carney.
+- He stated that the remaining loan funds need to be released before December 10 and that release remains subject to receipt of the final compliance items.
+- This email asks for your approval; it is not your authorization and is not evidence that the bank disbursed funds.
+- No reply from you approving the disbursement was found. The November 18 instruction not to release Carney's payment therefore remains the last explicit owner payment direction located.
+
+HVAC / SMOKE-ALARM IMPACT REMAINS UNRESOLVED
+- November 25, 8:29 AM PST: Katie Kalamakis/Motion Property Group said she had again contacted HVAC and was still working to obtain updates on the repairs and parts needed.
+- Her reply does not identify the failed part, give a technician or repair date, provide an ETA, offer temporary mitigation, or confirm completion.
+- November 25, 8:42 AM PST: you sent a follow-up stating that the issue occurred a couple of times the prior evening. The new text in the sent message ends mid-sentence after “This is impacting our large”; no later correction or completion was found.
+- Alex Jo was copied, but no separate direct reply from Alex was found.
+- This follows the November 24 escalation that the disabled HVAC was contributing to smoke-alarm interruptions and stopped customer sessions.
+
+PROJECT PROCUREMENT
+- November 25, 12:07 AM PST: Amazon Business confirmed order 112-0473576-5960215 for two OXRQ door draft stoppers at $13.59 each, $28.54 total, on behalf of Smash District LLC.
+- The email shows the items as ordered and expected to arrive that day; it does not establish delivery or installation.
+
+OTHER PARTY STATUS
+- No new direct authored message was found from Carney Contracting, Onesta LLC, the City of Everett, Ashley Michalson/Leavitt, Specialty Program Group, Insurance Allies, AxeThrowingInsurance, Bay Alarm, or Alex/NW Prime.
+- One iSmash-domain email was a general franchise-sales marketing blast; it was not a response about Everett, Carney, the lender, insurance, or the construction dispute.
+- The Divya/PC Recycle four-Gaylord message returned in the overlap search but was already preserved in the November 24 archive and is not counted as a new development.
+
+UNCHANGED OPEN ITEMS
+- Final insurance underwriting corrections, first-aid confirmation, effective-date review, supplemental-application review, and lender compliance evidence remain open.
+- No new response resolves the $484.64 Bay Alarm balance or whether monitoring should be reinstated.
+
+EVIDENCE
+Canonical raw connector archive: 2026-11-25_refresh.json
+Readable summary: 2026-11-25_refresh_summary.txt
+Integrity manifest: 2026-11-25_refresh_integrity.json
+Preserved partial pass: 2026-11-25_refresh_pre_reconciliation_0838.json
+Attachments: none
+
+No email was sent, no payment was authorized, no insurance was bound or changed, no mailbox item was changed, and no prior evidence was deleted.

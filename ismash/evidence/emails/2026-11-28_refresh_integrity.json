@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-11-29T04:40:34Z",
+  "archive": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-28_refresh.json",
+    "sha256": "53c3855583d9f94b01df349565dc70aa88dca1350171099472acb511340546db",
+    "bytes": 74011
+  },
+  "summary": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-28_refresh_summary.txt",
+    "sha256": "bffa64cffb90b31396930378e6adcebcfbe2ad51f4bd8a30fd836fe04874c7ee",
+    "bytes": 4039
+  },
+  "full_relevant_message_count": 13,
+  "attachment_count": 1,
+  "attachments": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-28/everett_weekly_call_cancellation_2026-11-27.ics",
+      "sha256": "fb7acb1d17cc29defe8571c7c9c85c46a9d542917133725cc6d5df9050f50f9a",
+      "bytes": 2508,
+      "actual_type": "vCalendar calendar file",
+      "evidentiary_fields": [
+        "METHOD:CANCEL",
+        "STATUS:CANCELLED",
+        "ATTENDEE ron@carneycontracting.com PARTSTAT=DECLINED"
+      ]
+    }
+  ],
+  "previous_canonical_archive": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh.json",
+    "sha256": "72d25f8e882bc722302ef15f7ccf4e14ea8b0ddef772f37c9b1ff3ade4fb98b0",
+    "integrity_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-26_refresh_integrity.json",
+    "integrity_sha256": "e6cb75614f1cfa52b1377113bbcbfc9287e1ba452b7b6fff0d42c27cdde5bccd"
+  },
+  "note": "The archive preserves 13 relevant complete connector message records and metadata. The iCalendar payload was materialized and downloaded separately. No prior evidence was modified or deleted."
+}

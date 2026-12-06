@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "generated_at_local": "2026-12-03",
+  "algorithm": "SHA-256",
+  "comparison": "Updated Leavitt vs Insurance Allies/SPG",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-12-03_updated_leavitt_vs_insurance_allies_spg_review.txt",
+      "size_bytes": 13159,
+      "sha256": "b227204655e85213220f741d2f064ac1349efeb3802c57b2a725a30156c6b8ce"
+    },
+    {
+      "path": "/Users/bmysoren/Downloads/26_27_Proposal-Smash_District_LLC_DBA_iSMASH_of_Everett_eff_12_07_26/Smash District LLC Proposal.pdf",
+      "size_bytes": 2135079,
+      "sha256": "cb0c246d738503124d35317c27956e69e0233fef28dae1f88513508934aad995"
+    },
+    {
+      "path": "/Users/bmysoren/Downloads/26_27_Proposal-Smash_District_LLC_DBA_iSMASH_of_Everett_eff_12_07_26/Smash District LLC Financing Option.pdf",
+      "size_bytes": 934158,
+      "sha256": "66d4ff68bef8762ad59f218f8f10517c91b6b2b13e6894ac742050fff3621a5f"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Insurance Proposal.PDF",
+      "size_bytes": 371643,
+      "sha256": "2ee3fd8ed8ff645b865f2448c435501face806b075d5d9efa76898ccb8778bb6"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Finance Agreement.PDF",
+      "size_bytes": 85448,
+      "sha256": "240917ac79dcd2d003539e876bdbc82a7422483afce5b5bf4f787135de012891"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refresh Prop Quote SPG.PDF",
+      "size_bytes": 120319,
+      "sha256": "8d0a6ee5ad1314d8d2ade38a5c42992b5d861d2e7efaed7b788c97b5b91bcf83"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed GL Quote SPG.PDF",
+      "size_bytes": 1291177,
+      "sha256": "01c3baed67eb00e6573c0a3b1734faaedc942cb0536633b832411c21bc6b0cd8"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed Excess Quote SPG.PDF",
+      "size_bytes": 1707781,
+      "sha256": "24690d71321f6939b4edfd578006e3400e0faeb82ce2aefa3ceb9772af525f19"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Quaint_Oak_Insurance_Clauses.pdf",
+      "size_bytes": 50031,
+      "sha256": "cb48608d9a9571645354c42e2334e2bbec5347d8ea25b268fb41062e6298dc79"
+    },
+    {
+      "path": "/Users/bmysoren/Desktop/2026/iSmash/Lease-2025-SmashDistrictLLC.pdf",
+      "size_bytes": 28275777,
+      "sha256": "ef42bb75c32bac8442bdaabcafc07080b044ee3000777a3e24dbdd4e97660eda"
+    }
+  ],
+  "calculations": {
+    "prior_cash_excluding_optional_terrorism": 15303.2,
+    "leavitt_cash_excluding_terrorism": 14302.67,
+    "cash_savings": 1000.53,
+    "cash_savings_percent": 6.54,
+    "prior_financed_total": 15917.74,
+    "leavitt_financed_total": 15140.87,
+    "financed_savings": 776.87,
+    "financed_savings_percent": 4.88
+  },
+  "notes": [
+    "The two Downloads PDFs are exact byte matches to the preserved December 3 Outlook attachments.",
+    "The comparison treats Insurance Allies/AxeThrowingInsurance.com and SPG Wholesale as the other vendor.",
+    "Quoted savings are before pricing the Leavitt coverage and endorsement corrections identified in the review.",
+    "The source documents are quotations/applications, not evidence of bound coverage."
+  ]
+}
+

@@ -1,0 +1,38 @@
+EMAIL REFRESH — November 26, 2026, checked through approximately 11:44 AM PST
+Previous canonical archive cutoff: November 25, 2026, 8:43 AM PST.
+Scanned 226 unique mailbox messages with overlap from November 25; pagination and a final boundary recheck completed. Saved seven relevant messages: four bank/insurance messages, two procurement tracking messages and one Read AI meeting reminder. Three attachment payloads from the Insurance Allies funding reminder were downloaded and identified as PNG email graphics.
+
+QUAINT OAK / CARNEY DISBURSEMENT
+- You asked whether anything besides insurance remains for compliance, stated the current Washington workers' compensation coverage is adequate for the current quarter, and asked about a partial payment because Carney had not supplied you with a number.
+- You also asked whether funds could be deposited into the checking account so you could pay Carney.
+- Steven replied that he believed the bank already had Carney's final invoice and was only waiting for your approval to pay.
+- Steven did not identify the invoice, confirm its amount, answer the checking-account question, or provide an updated compliance checklist.
+- He offered a discussion with Rose and you on Monday after 10:30 AM Eastern / 7:30 AM Pacific.
+- Your wording indicates conditional willingness to discuss a partial payment; it does not specify an amount or authorize payment of the full invoice. No disbursement confirmation was found.
+
+NEW LEAVITT INSURANCE OFFER
+- Total annual premium: $13,890.29.
+- Property: TI/B $500,000; BPP/stock $50,000; BI/extra expense $100,000; $1,000 deductible; Special Cause of Loss; replacement cost on BPP and TI/B.
+- General liability: $1M occurrence / $2M aggregate / $2M products-completed operations; $100,000 damage to rented premises; medical payments excluded; $2,500 per-claim deductible.
+- Excess liability: $2M occurrence / $2M annual aggregate.
+- The annual figure is nominally $1,412.91 below the earlier $15,303.20 proposal, but this is not yet an apples-to-apples comparison.
+- Important gaps: the TI limit is $25,000 below your earlier $525,000 request; BI is $150,000 below your earlier $250,000 comparison request and is not stated as 12-month actual-loss-sustained coverage.
+- The email does not identify carriers, policy forms, full exclusions, fees, financing terms, theft/equipment-breakdown coverage, or landlord/lender/franchisor endorsements.
+- This is not a binder. Ashley's email expressly says coverage cannot be bound or changed by email without carrier knowledge and consent.
+
+OTHER STATUS
+- No new Carney, Onesta, City, iSmash operations, Alex/NW Prime, Motion Property Group or Bay Alarm response.
+- FIRST Insurance Funding sent a final e-Complete reminder for Insurance Allies quote 504267303. Completing the portal remains an owner action; the reminder is not proof of acceptance, financing, payment or bound coverage. Its three attachment payloads are PNG email graphics, not a proposal, binder, policy or finance agreement.
+- No new HVAC repair ETA, technician appointment, temporary ventilation plan or completion confirmation.
+- Read AI sent an automated reminder for the Everett weekly call on Friday, November 27 at 11:30 AM PST. It confirms recording setup is available, but does not confirm Carney's or any other invitee's attendance.
+- Amazon order 112-0473576-5960215 for two door draft stoppers ($28.54) was delivered November 25 near the front door/porch at the Bothell delivery address. Installation or store use is not established.
+
+FILES
+Raw connector export: 2026-11-26_refresh.json
+Readable summary: 2026-11-26_refresh_summary.txt
+Integrity manifest: 2026-11-26_refresh_integrity.json
+Downloaded attachment graphics: attachments/2026-11-26/
+Preserved original same-day snapshot: 2026-11-26_refresh_pre_reconciliation_1138.*
+
+No email was sent, no payment was authorized, no disbursement was confirmed, no insurance was bound or changed, no monitoring was reinstated, and no prior evidence was deleted.
+

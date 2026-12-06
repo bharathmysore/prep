@@ -1,0 +1,58 @@
+iSMASH EMAIL REFRESH — DECEMBER 3, 2026, 4:04 PM PST
+
+Coverage
+- Baseline: December 2, 2026, 1:01:49 PM PST.
+- Final boundary recheck: December 3, 2026, 4:07:10 PM PST.
+- Broad Outlook scan: 186 unique messages across six pages; 158 were after the baseline.
+- Selected evidence: 19 project-relevant messages, 9 attachment records and 4 non-inline PDF attachments.
+- No mailbox state was changed.
+- One unrelated American Express marketing message arrived during the final check; no newer project message was found.
+
+KEY DEVELOPMENTS
+
+1. Carney revised invoice
+- Jeff applied the $1,000 change-order overpayment.
+- Carney now states total paid is $469,842.25 and the remaining invoice balance is $51,184.44.
+- This resolves the accounting difference only; the email does not confirm completion of the remaining closeout items or payment release.
+
+2. Quaint Oak compliance
+- Bharath told the bank that the remaining Carney work must be addressed before releasing payment.
+- Rose supplied the insurance clauses and said Business Interruption insurance should identify:
+  Quaint Oak Bank ISAOA/ATIMA
+  501 Knowles Avenue
+  Southampton, PA 18966
+  as Certificate Holder and Lender's Loss Payee.
+- No broader compliance closure or Carney-payment authorization is documented.
+
+3. Revised Leavitt insurance proposal
+- Ashley’s post-call selections: BPP $50,000; request BI/EE $177,500; $50,000 plate glass; no Equipment Breakdown; no Sexual Misconduct or Assault-and-Battery addition at this time.
+- The revised proposal currently has only $2,500 outdoor-sign coverage—not $25,000. Increasing it requires another request and added premium.
+- Payment options: $14,302.67 paid in full excluding terrorism; $14,440.67 including terrorism; or $3,688.17 down if financed.
+- Proposal and financing documents were sent for signature. Signed documents plus payment are required before the carrier will be asked to issue a policy and binder. Nothing in the mailbox proves coverage is bound.
+
+4. December 3 HVAC/fire-alarm meeting
+- Landlord summary: no immediate fire hazard; existing alarm system operates as intended.
+- Bay Alarm will evaluate heat detectors for smoke rooms, subject to code and approvals.
+- Katie reports particles in filters serving two HVAC units, pink film in ductwork and October 30 filters already saturated.
+- Options discussed: dedicated exhaust/duct relocation or room-level filtration.
+- Independent written contractor reports, photos and priced proposals remain outstanding; no work is authorized.
+- Katie’s statement that the tenant acknowledged particles entering the HVAC, and her cost-allocation position, are landlord characterizations—not independent contractor findings or proof regarding the earlier HVAC failure.
+
+5. Fire-alarm monitoring and operating bills
+- Bay Alarm is ready to activate monitoring. Katie directed invoices to the tenant; Bharath asked how to update contact and billing information.
+- PC Recycle invoice #000335: $170 overdue.
+- Snohomish County PUD payment: $115.84 confirmed.
+- Quaint Oak alerts represent a $5 debit and one $445 Zelle payment; the three $445 alerts are duplicate notifications of the same transaction.
+
+ATTACHMENTS
+- CCS Invoice #5 iSmash Seattle $51,184.44 R.pdf
+- Insurance Clauses.pdf
+- Smash District LLC Proposal.pdf
+- Smash District LLC Financing Option.pdf
+The Outlook connector materialized these PDFs and the archive records their exact attachment metadata and stable file IDs. Local binary copies were not persisted because the required elevated download was not authorized. Expiring download URLs were not saved.
+
+OPEN ITEMS
+- Carney closeout work, final releases, warranties/manuals and HVAC balancing.
+- Independent JH Kelly/Bay Alarm reports and proposals.
+- Fire-alarm monitoring contact/billing setup.
+- Insurance corrections, signatures, payment, binder and lender acceptance.

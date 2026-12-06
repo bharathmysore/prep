@@ -1,0 +1,50 @@
+iSmash Outlook refresh — December 5, 2026, 10:55 PM PST
+
+Authoritative baseline
+- Prior archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-03_1619_refresh.json
+- Prior verified boundary: December 3, 2026, 4:19:32 PM PST (2026-12-04T00:19:32Z)
+- Prior archive SHA-256: 7f679ec3df7719614e6bbe7c3bd2fca099a63b7ad64cd27642771bc6d229f605
+
+Refresh coverage
+- Fully paginated broad Outlook scan: 235 provider results across 8 pages.
+- Messages strictly after the prior boundary: 234.
+- Selected project/business messages: 14.
+- Final recheck: through December 5, 2026, 10:55:36 PM PST (2026-12-06T06:55:36Z).
+- No message of any kind arrived after the broad scan's newest message at 10:20:36 PM PST, so no newer project message was missed.
+- No mailbox state was changed.
+
+Material developments
+1. Quaint Oak deadline and proof of insurance
+   Steven Willard said the insurance and Carney-payment matters need to be wrapped up by December 10 and asked to be copied while Rose Moran was away. After Bharath sent the Leavitt proposal, Steven said the bank needs actual binders showing coverage is in place—not merely the proposal. Bharath said binding would be supplied by end of day or Monday. No binder, issued policy, COI or lender acceptance arrived by the refresh boundary.
+
+2. Leavitt payment/binding sequence
+   Bharath selected the option excluding terrorism and asked for binders and a cheaper payment method. Ashley said binders can be requested only after payment selection/payment and completion of the required signed paperwork. She restated third-party financing at $3,688.17 down, ten payments of $1,145.27, an $838.20 finance charge and 16.875% APR. Direct bill would require about $5,528.41 initially plus nine payments of about $1,117.33 and, according to Ashley, costs more overall.
+
+3. Bay Alarm monitoring contacts
+   Bay Alarm asked Bharath to complete and return its Emergency Notification List so monitoring contacts can be updated. No completed return or confirmation of the update was found.
+
+4. Quaint Oak ACH confirmation
+   Quaint Oak asked whether micro-ACH transactions from Wells Fargo on account ending 1461 were authorized. Bharath confirmed they were for ACH setup; Laura acknowledged. A separate $0.93 debit alert appeared in the same period.
+
+5. December 4 weekly call
+   The Read AI email is an automated summary/link, not a full transcript. It says the call covered party-room readiness, pricing/offers, a safety-related product change, advertising and unresolved payment discrepancies. Recorded actions: Jacquie Shortino to arrange party-room signage design; Scott Laviano to send updated additional-guest wording.
+
+6. ROLLER payment-support case
+   ROLLER documented two mistaken $91.23 refunds that could not be reversed, leaving a $95.57 booking balance. It recommended a payment link or in-person collection and explained the venue's 5% card-fee math.
+
+Attachments
+- Emergency Notification List (1).pdf — new Bay Alarm form; connector attachment/file IDs preserved.
+- Smash District LLC Proposal.pdf — forwarded to Quaint Oak; connector attachment/file IDs preserved. A prior local Leavitt proposal copy exists in the December 3 evidence set, but exact byte identity with this forward was not independently verified.
+- Four inline logo/signature images preserved as metadata.
+- The connector materialized both non-inline PDFs, but the non-escalated local download could not resolve the connector host. No new local binary was persisted or hash-verified.
+
+No-change findings
+- No new Carney, Onesta, iSmash-corporate, landlord/property-manager, City, JH Kelly, UCS, First Western or ManageBuilding authored email.
+- No Carney closeout resolution, final-payment authorization, unconditional lien release, direct technical vendor report, insurance binder/COI or lender acceptance.
+- The latest selected project message was ROLLER Support on December 4, 2026 at 1:06:48 PM PST; there was no project-relevant email on December 5.
+
+Evidence files
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2255_refresh.json
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2255_refresh_summary.txt
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2255_refresh_integrity.json
+

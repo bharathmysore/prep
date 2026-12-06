@@ -1,0 +1,26 @@
+EMAIL REFRESH — November 25, 2026
+
+LATEST SUBSTANTIVE UPDATE — HVAC REMAINS UNRESOLVED
+- November 25, 8:29 AM PST: Katie Kalamakis/Motion Property Group said she had again contacted HVAC and was still working to obtain updates on the repairs and parts needed.
+- Her reply does not identify the failed part, give a technician or repair date, provide an ETA, offer temporary mitigation, or confirm completion.
+- Alex Jo was copied, but no separate direct reply from Alex was found.
+- This follows the November 24 escalation that the disabled HVAC was contributing to smoke-alarm interruptions and stopped customer sessions.
+
+OTHER PARTY STATUS
+- No new direct authored message from Carney Contracting, Onesta LLC, the City of Everett, Quaint Oak/Innovative Financing Solutions, Ashley Michalson/Leavitt, Specialty Program Group, Insurance Allies, or AxeThrowingInsurance.
+- One iSmash-domain email was a general franchise-sales marketing blast; it was not a response about Everett, Carney, the lender, insurance, or the construction dispute.
+- The Divya/PC Recycle four-Gaylord message returned in the overlap search but was already preserved in the November 24 archive and is not counted as a new development.
+
+UNCHANGED OPEN ITEMS
+- The November 18 instruction not to release Carney's $52,184.44 final payment remains the last explicit owner payment direction located; no new payment authorization or disbursement confirmation was found.
+- Insurance underwriting corrections, first-aid confirmation, effective-date review and supplemental-application review remain open.
+- No new response resolves the $484.64 Bay Alarm balance or whether monitoring should be reinstated.
+
+EVIDENCE
+Raw connector archive: 2026-11-25_refresh.json
+Integrity manifest: 2026-11-25_refresh_integrity.json
+Attachments: none
+
+No email was sent, no payment was authorized, no insurance was bound or changed, no mailbox item was changed, and no prior evidence was deleted.
+
+

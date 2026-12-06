@@ -1,0 +1,52 @@
+Email refresh - November 22, 2026, 11:23 PM PST
+
+COVERAGE
+Mailbox-wide incoming/sent review since November 19, 12:30 PM PST. Scanned 439 messages across 13 fully paginated pages, then rechecked the latest boundary; no newer relevant message found. Preserved 10 relevant complete connector-returned messages: 4 substantive correspondence, 4 bank alerts about one transaction, and 2 project procurement messages. Prior records preserved. These bodies are connector exports, not native MIME/EML files.
+
+CARNEY
+Your detailed closeout response was actually sent November 19 at 10:24 PM PST to Troy and Jeff, with Michael copied. This supersedes the previous uncertainty about whether the local draft had been sent.
+It covers Room3 door chronology and firm appointment, fan-switch credit not accepted, nonlocking paint-room levers, original HVAC balancing/earlier fault-notice evidence and unit mapping, certificate/warranty corrections, manuals/testing/current releases and service contacts, fountain defect notice, push-bar work/credit, signed-CO/payment reconciliation and itemized unfinished-work estimate under the 150% mechanism.
+The sent message requested point-by-point reply by Friday November20, fountain acknowledgment by November20, and inspection by Monday November23 (or explanation/earliest alternative).
+No newer incoming Carney reply, fountain appointment confirmation, completion estimate, revised closeout documents or payment reconciliation found. The requested response deadline has passed with no reply found; November23 inspection remains unconfirmed. Do not describe the requested date as a contractor-agreed appointment.
+Latest incoming Carney remains Troy's November19 9:50 AM PST email. His week-of-November30 door/paint-lever schedule and proposed $300 credit remain unmodified in this review.
+Sent message: https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3fV0wAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem
+
+QUAINT OAK
+Your November20 9:48 AM PST email asks what paperwork remains, so payment can proceed promptly after the amount is discussed with Carney. It is not an express instruction to release payment.
+Rose's November20 reply received 10:40 AM PST requires:
+- Invoice and lien waiver reflecting the total amount to Carney.
+- Evidence of Business Interruption, Business Personal Property and Workers Compensation insurance.
+- A complete list of ALL equipment purchased using loan proceeds. Make, model and serial numbers additionally required for individual items valued $5,000 or more.
+- Construction-phase lien/mechanics-lien records, or reply if not applicable.
+- Final lien release.
+Rose attached four equipment invoice PDFs, listed in the attachment manifest.
+Bank reply: https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eFnwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem
+
+Your November22 11:09 PM PST reply:
+- Says Business Interruption and Business Personal Property coverages are being arranged.
+- Says you are working with the State and updating employee count for workers compensation; attaches an earlier L&I certificate and asks whether it is the correct evidence.
+- Attaches Carney's revised closeout packet for the bank to identify anything more needed.
+- States no individual equipment item exceeds $5,000 and recent receipts have been uploaded.
+No bank acceptance of those latest documents or confirmation that loan closeout is satisfied was found.
+Your reply: https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3fV1QAAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+
+PENDING DISTINCTION
+The $5,000 threshold does not remove the bank's separate request for an inventory of all equipment purchased with loan proceeds. Receipts uploaded and the no-individual-item-over-$5,000 statement do not establish bank acceptance of a complete equipment list. The bank has not yet confirmed whether the prior L&I certificate or historical waiver packet meets its requirements.
+No new express payment authorization or Carney disbursement confirmation found. Preserve the earlier November18 requirement for owner confirmation before release. Four automated November20 alerts concern one $613.11 MICHAELS #9490 card transaction, not a Carney payment.
+
+OTHER PARTIES
+No new direct incoming messages from Alex/NW Prime, Onesta LLC, iSmash corporate or City of Everett in the reviewed window. Alex's last reviewed November19 rent position remains the latest found.
+Two Amazon project-address procurement messages were preserved as ancillary evidence, not contractor updates.
+
+ATTACHMENTS / EVIDENCE STATUS
+2026-11-22_refresh.json preserves complete message bodies, participants, times, Outlook links, attachment metadata and findings.
+Six non-inline PDFs were materialized by the Outlook connector, but attempts to save the bytes locally failed with DNS resolution errors. Exact message/attachment IDs and connector file IDs were retained in attachments/2026-11-22/download_manifest.json. Do not mark these email attachment payloads as locally downloaded or reviewed.
+- L and I certificate.pdf
+- iSMASH_Everett_Closeout_Revised_Final.pdf
+- UCS Inv# 23496 $3,412.80 Equipment.pdf
+- Amazon $1,651.97- Equipment.pdf
+- Sound  Mettle $7,162.30- Equipment.pdf
+- Spinning Design Ord# S10409 $1,761.00.pdf
+Copied the existing local L&I certificate and UCS Invoice #23496 into local_reference_copies and recorded their hashes. Existing November17 closeout copy is referenced without replacement. These are local reference versions, not verified identical to the newly attached Outlook versions.
+The November19 certificate/warranty review remains valid: those two different PDFs were subsequently supplied by the user and reviewed, despite the older November19 refresh's earlier download limitation.
+No email sent, mailbox state changed, credit accepted, payment authorized or prior record deleted.

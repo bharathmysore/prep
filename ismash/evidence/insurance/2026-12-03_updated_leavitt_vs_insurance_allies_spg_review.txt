@@ -1,0 +1,274 @@
+UPDATED LEAVITT VS INSURANCE ALLIES/SPG REVIEW
+Review date: December 3, 2026
+
+Comparison assumption
+---------------------
+"Other vendor" is treated as the earlier Insurance Allies/
+AxeThrowingInsurance.com and SPG Wholesale package using MUSIC for property
+and Kinsale for primary GL and excess.
+
+Version verification
+--------------------
+The two Downloads PDFs are exact SHA-256 matches to the Leavitt attachments
+already preserved from the December 3 email:
+
+- Proposal: cb0c246d738503124d35317c27956e69e0233fef28dae1f88513508934aad995
+- Financing: 66d4ff68bef8762ad59f218f8f10517c91b6b2b13e6894ac742050fff3621a5f
+
+There is no version drift between the Downloads copies and the preserved
+email attachments.
+
+Executive conclusion
+--------------------
+Leavitt is cheaper on the current quoted price:
+
+- Pay in full, both compared without optional terrorism:
+  $15,303.20 - $14,302.67 = $1,000.53 savings, or 6.54%.
+- Financed total:
+  $15,917.74 - $15,140.87 = $776.87 savings, or 4.88%.
+
+The saving is not yet an apples-to-apples coverage saving. Leavitt remains
+weaker on BPP, signs, Equipment Breakdown, Assault and Battery, GL deductible,
+and demonstrated contractual endorsements. Obtaining equivalent limits and
+endorsements could consume or exceed the $1,000.53 cash-price advantage.
+
+Leavitt is stronger on Tenant Improvements, BI/EE Agreed Value, scheduled
+Utility Services - Time Element, and potentially theft because no comparable
+theft exclusion was located in its scheduled forms.
+
+Cost comparison
+---------------
+
+Item                                  Updated Leavitt        Prior IA/SPG
+Pay-in-full premium, ex terrorism     $14,302.67             $15,303.20
+Cash savings                          $1,000.53 / 6.54%      -
+Pay-in-full incl. Leavitt terrorism   $14,440.67             Not comparable*
+Financing down payment                $3,688.17              $4,740.64
+Amount financed                       $10,614.50             $10,562.56
+Finance charge                        $838.20                $614.54
+APR                                   16.875%                12.5%
+Installments                          10 x $1,145.27         10 x $1,117.71
+Total financed outlay                 $15,140.87             $15,917.74
+Financed savings                      $776.87 / 4.88%        -
+
+* Leavitt including terrorism is $862.53 below the prior package's base price,
+  but the prior base excludes optional property/excess terrorism. This is not
+  a like-for-like terrorism comparison.
+
+Financing observations
+----------------------
+- Leavitt lowers the down payment by $1,052.47, or 22.20%.
+- Leavitt's monthly payment is $27.56 higher.
+- Leavitt charges $223.66 more finance cost, or 36.39% more finance charge,
+  despite the lower premium.
+- Paying Leavitt in full rather than financing saves $838.20.
+- The Leavitt finance agreement is based on the terrorism-excluded premium.
+  If terrorism is selected, revised financing terms are required.
+- Default can permit cancellation of the financed policies after the stated
+  notice/cure process. The agreement also provides a 5% late charge after
+  five days, subject to a $26 minimum, a $25 cancellation charge, a $20 NSF
+  charge, possible collection/attorney costs, and a security interest in
+  unearned premiums.
+
+Coverage comparison
+-------------------
+
+Coverage / term             Updated Leavitt              Prior IA/SPG
+Tenant Improvements         $500,000                     $420,000
+BPP / contents              $50,000                      $100,000
+BI/Extra Expense            $177,500; Agreed Value;      $177,500; 1/6
+                            1/6 Monthly Indemnity        monthly limit
+Outdoor signs               $2,500                       $32,000
+Building/plate glass        $50,000                      $50,000
+Equipment Breakdown         Not included                 Included
+Utility time element        CP1545 scheduled; exact      Not established here
+                            limits/wait require form
+Theft                       No specific exclusion         Expressly excluded
+                            located in schedule
+Property deductible         $1,000                       $1,000
+BPP/TI coinsurance          80%                          90%
+GL limits                   $1M/$2M/$2M                  $1M/$2M/$2M
+Rented premises             $100,000                     $100,000
+Medical payments            Excluded                     Excluded
+GL deductible               $2,500                       $1,500
+Assault and Battery         Excluded                     $100k/$100k primary,
+                                                          defense inside limit
+Sexual misconduct           Internally ambiguous         Excluded/not established
+Excess                      $2M/$2M; no assumed           $2M/$2M; defense can
+                            drop-down or A&B coverage    erode limit; non-drop-down
+Workers Comp / EL           Not included                 Not included
+Carrier market              Surplus/non-admitted         Surplus/non-admitted
+Minimum earned              25%                          25%
+
+Material Leavitt improvements from the earlier Leavitt specimen
+---------------------------------------------------------------
+The updated formal proposal corrects several earlier gaps:
+
+- BI/EE increased from $100,000 to $177,500.
+- BI is now expressly shown as Agreed Value with 1/6 Monthly Indemnity.
+- $50,000 building/plate-glass coverage is now scheduled.
+- Utility Services - Time Element form CP1545 is scheduled.
+- GL sales basis increased from $100,000 to $177,500.
+- Financing terms are now provided.
+
+The updated Leavitt cash premium excluding terrorism is $412.38 higher than
+the earlier $13,890.29 Leavitt quote.
+
+Important remaining Leavitt gaps
+--------------------------------
+
+1. Outdoor signs
+   The formal proposal provides only $2,500, versus $32,000 in the prior
+   package. The gap is $29,500. Ashley's email suggestion of requesting
+   $25,000 would still remain $7,000 below the prior package, and the added
+   premium is not quoted.
+
+2. BPP
+   Leavitt provides $50,000 versus $100,000. This may exceed the lender's
+   previously documented numerical minimum, but it should be supported by an
+   inventory/replacement-cost calculation and the lease requirements. If the
+   objective is equivalent coverage, request $100,000.
+
+3. Equipment Breakdown
+   Leavitt expressly omits it. The prior package schedules it, although the
+   prior documents do not specify every limit and sublimit. Given the recent
+   HVAC/equipment history, the omission is material. Request Equipment
+   Breakdown with resulting BI/EE and utility-service treatment.
+
+4. Assault and Battery
+   Leavitt excludes it. The prior package includes a $100,000 each-event/
+   aggregate primary sublimit with defense inside the sublimit. Neither
+   package demonstrates excess coverage over that risk.
+
+5. GL deductible
+   Leavitt's $2,500 deductible is $1,000 higher than the prior $1,500
+   deductible.
+
+6. Sexual Misconduct ambiguity
+   Leavitt proposal page 9 schedules CSIA405-A, "Sexual Misconduct
+   Liability," but page 12 says Sexual Abuse/Molestation Liability is not
+   included, and Ashley's email says Sexual Misconduct was not added.
+   Obtain the actual form, limits, deductible and a corrected written answer.
+   Do not assume either coverage or exclusion from the current package.
+
+7. BI waiting period and utility coverage
+   The proposal schedules standard CP0030 BI/EE and CP1545 Utility Services -
+   Time Element but does not state the applicable waiting period, covered
+   utility types, transmission-line limitations, or sublimit. Obtain the
+   actual endorsements. Agreed Value addresses coinsurance; it does not by
+   itself remove a waiting period.
+
+8. Auditable sales
+   Leavitt rates $177,500 of sales:
+   - General store: $1,000
+   - Smash/breakroom: $107,750
+   - Paint-splatter rooms: $67,750
+   - Food: $1,000
+   - Private parties/events: marked included
+
+   The prior package used approximately $355,000. Leavitt's GL is auditable.
+   Confirm a documented, good-faith sales estimate and every activity,
+   including axe throwing if offered, before binding. Otherwise an audit
+   premium can reduce or eliminate the apparent savings.
+
+Contractual and lender corrections
+----------------------------------
+
+1. Effective-date conflict
+   - Proposal page 2: December 7, 2026 to December 7, 2027.
+   - Forms schedules: November 30, 2026.
+   - Financing schedule: November 30, 2026.
+   - ACORD application: December 7, 2026.
+   - Umbrella underlying schedule: November 30, 2026.
+   Obtain one consistent effective date in the quote, application, finance
+   agreement, binder and all policies.
+
+2. Franchisor legal name
+   Page 2 lists "Smash Franchising LLC" as an additional insured. Confirm and
+   correct the exact legal name, expected to be iSmash Franchising LLC.
+
+3. Quaint Oak role and address
+   Page 2 merely lists Quaint Oak as "Mortgagee" at 501 Knowles Avenue.
+   The lender instructions require coverage-specific roles:
+   - Liability: Certificate Holder and Additional Insured.
+   - Business contents: Certificate Holder and Lender's Loss Payee.
+   - Business interruption: Certificate Holder and Lender's Loss Payee.
+   - Workers Compensation: Certificate Holder.
+   - Builders Risk: Lender Loss Payee.
+
+   The lender also supplied a separate Carmel, Indiana mortgagee address for
+   real-estate/hazard insurance. The current proposal does not prove that the
+   required operative endorsements or correct addresses will be used.
+
+4. Landlord and contractual endorsements
+   Page 2 names NW Prime Properties, Inc. as additional insured, and the GL
+   schedule includes an automatic additional-insured form for qualifying
+   non-construction contracts. The package does not prove the requested
+   primary/noncontributory, waiver-of-subrogation, lender-loss-payee,
+   nonvitiation, or party-specific cancellation-notice endorsements. Obtain
+   the actual endorsements and COI.
+
+5. Surplus-lines acceptance
+   Both packages use non-admitted/surplus-lines insurance. If the lease
+   requires admitted Washington insurers, obtain written landlord acceptance
+   of the placement.
+
+6. Workers Compensation / Employers Liability
+   Neither package includes WC/EL or Washington stop-gap. These remain
+   separate compliance items.
+
+Binding status
+--------------
+- The Leavitt proposal is an application/quotation, not a binder.
+- Policy numbers are blank.
+- Signed forms and payment are required before Leavitt asks the carrier to
+  issue the policy and binder.
+- Do not treat the proposal, signature request, or premium-finance agreement
+  as proof that coverage is effective.
+
+Recommended decision
+--------------------
+Do not sign or pay the current Leavitt package until Leavitt supplies a
+revised, binder-ready package that:
+
+1. Uses one consistent effective date.
+2. Quotes $100,000 BPP and $32,000 signs, or documents why lower limits are
+   sufficient and accepted.
+3. Adds Equipment Breakdown with BI/EE.
+4. Prices a $100,000/$100,000 Assault-and-Battery sublimit.
+5. Prices reducing the GL deductible to $1,500 or less.
+6. Corrects the franchisor name.
+7. Implements Quaint Oak's exact coverage-specific roles and addresses.
+8. Provides the actual AI, primary/noncontributory, waiver, loss-payee and
+   cancellation endorsements.
+9. Resolves the Sexual Misconduct inconsistency.
+10. Confirms BI waiting periods and Utility Services terms.
+11. Uses a defensible sales estimate and complete activity classification.
+12. Supplies final cash and financing totals with and without terrorism.
+
+Decision threshold
+------------------
+The present cash-price advantage is $1,000.53. If the additional premium to
+make Leavitt materially equivalent exceeds $1,000.53, the nominal cash saving
+disappears. Even if corrections cost less, compare exclusions and endorsement
+wording, not only price: the prior package has an unfavorable theft exclusion
+and material GL/excess exclusions, while Leavitt has the gaps identified
+above.
+
+Sources
+-------
+Updated Leavitt:
+/Users/bmysoren/Downloads/26_27_Proposal-Smash_District_LLC_DBA_iSMASH_of_Everett_eff_12_07_26/Smash District LLC Proposal.pdf
+/Users/bmysoren/Downloads/26_27_Proposal-Smash_District_LLC_DBA_iSMASH_of_Everett_eff_12_07_26/Smash District LLC Financing Option.pdf
+
+Prior Insurance Allies/SPG:
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Insurance Proposal.PDF
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Finance Agreement.PDF
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refresh Prop Quote SPG.PDF
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed GL Quote SPG.PDF
+/Users/bmysoren/prep/ismash/evidence/insurance/2026-11-22_operational_review/2026-2027 Refreshed Excess Quote SPG.PDF
+
+Lender and lease:
+/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-03/2026-12-03_Quaint_Oak_Insurance_Clauses.pdf
+/Users/bmysoren/Desktop/2026/iSmash/Lease-2025-SmashDistrictLLC.pdf
+

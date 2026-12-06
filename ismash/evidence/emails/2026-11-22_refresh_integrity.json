@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-22_refresh.json",
+    "sha256": "d2339d7e34ab82f105b85e23eab5e403514d221c732b31063757edc97c146f47",
+    "bytes": 172624
+  },
+  {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-22_refresh_summary.txt",
+    "sha256": "ca95d0ad4ac0032557ce9a582232fb9d65ee4035c4045af963508ceea0371387",
+    "bytes": 6204
+  },
+  {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-22/download_manifest.json",
+    "sha256": "bed4dc2737e9e13d169cb4572ec36b5099aa43bc9b892fe5d1dd313443f3ebe3",
+    "bytes": 6764
+  },
+  {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-22/local_reference_manifest.json",
+    "sha256": "a70d9c296a95c11548ec6c73804105046a3d8d8cb801b7b0b150ae11c3cf6b7c",
+    "bytes": 1266
+  }
+]

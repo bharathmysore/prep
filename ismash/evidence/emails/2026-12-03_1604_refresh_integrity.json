@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-04T00:07:10Z",
+  "algorithm": "SHA-256",
+  "checked_through_utc": "2026-12-04T00:07:10Z",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-03_1604_refresh.json",
+      "size_bytes": 172028,
+      "sha256": "13469aff052a280d9993bfa06054cfd54409b5aa6c5ba6b7e3b32ee3492af88d"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-03_1604_refresh_summary.txt",
+      "size_bytes": 3867,
+      "sha256": "38379581ff8470f2b9c832bbab2379f2d964ae3fabd5fd2f2e47bc02f9c1a25f"
+    }
+  ],
+  "notes": [
+    "The JSON archive preserves 19 selected Outlook messages with complete connector-provided bodies and headers.",
+    "Nine attachment records are preserved; four non-inline PDFs were connector-materialized and recorded by stable file ID.",
+    "Local binary copies of the four PDFs were not persisted because the required elevated download was not authorized in this refresh.",
+    "The final boundary check found one unrelated American Express marketing message and no newer project-relevant message.",
+    "No mailbox state was changed."
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "refresh_date_local": "2026-11-26",
+  "timezone": "America/Los_Angeles",
+  "retrieved_at_utc": "2026-11-26T19:38:55.770Z",
+  "previous_archive": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-25_refresh.json",
+  "previous_archive_retrieved_at_utc": "2026-11-25T16:43:13.659Z",
+  "overlap_start_utc": "2026-11-25T16:30:00Z",
+  "scope": "Read-only Outlook refresh covering Carney, Onesta LLC, iSmash corporate/operations, Alex/NW Prime and Motion Property Group, City of Everett, Quaint Oak, Ashley Michalson/Leavitt and other tracked insurance contacts, Bay Alarm, and project-matching procurement.",
+  "scan": {
+    "query": "received>=2026-11-25",
+    "pages": [
+      {
+        "page": 0,
+        "from_index": 0,
+        "count": 28,
+        "has_more": true,
+        "next_from_index": 28,
+        "latest": "2026-11-26T19:16:08Z",
+        "oldest": "2026-11-26T14:45:33Z"
+      },
+      {
+        "page": 1,
+        "from_index": 28,
+        "count": 30,
+        "has_more": true,
+        "next_from_index": 58,
+        "latest": "2026-11-26T14:15:53Z",
+        "oldest": "2026-11-26T07:02:25Z"
+      },
+      {
+        "page": 2,
+        "from_index": 58,
+        "count": 34,
+        "has_more": true,
+        "next_from_index": 92,
+        "latest": "2026-11-26T06:35:34Z",
+        "oldest": "2026-11-25T21:52:44Z"
+      },
+      {
+        "page": 3,
+        "from_index": 92,
+        "count": 33,
+        "has_more": true,
+        "next_from_index": 125,
+        "latest": "2026-11-25T21:35:02Z",
+        "oldest": "2026-11-25T17:59:14Z"
+      },
+      {
+        "page": 4,
+        "from_index": 125,
+        "count": 31,
+        "has_more": true,
+        "next_from_index": 156,
+        "latest": "2026-11-25T17:58:18Z",
+        "oldest": "2026-11-25T15:27:24Z"
+      },
+      {
+        "page": 5,
+        "from_index": 156,
+        "count": 30,
+        "has_more": true,
+        "next_from_index": 186,
+        "latest": "2026-11-25T15:12:26Z",
+        "oldest": "2026-11-25T11:48:37Z"
+      },
+      {
+        "page": 6,
+        "from_index": 186,
+        "count": 35,
+        "has_more": true,
+        "next_from_index": 221,
+        "latest": "2026-11-25T10:33:27Z",
+        "oldest": "2026-11-25T01:18:37Z"
+      },
+      {
+        "page": 7,
+        "from_index": 221,
+        "count": 4,
+        "has_more": false,
+        "next_from_index": null,
+        "latest": "2026-11-25T01:01:13Z",
+        "oldest": "2026-11-25T00:11:05Z"
+      }
+    ],
+    "unique_messages_scanned": 225,
+    "messages_after_prior_cutoff": 140,
+    "newest_scanned_utc": "2026-11-26T19:16:08Z",
+    "oldest_scanned_utc": "2026-11-25T00:11:05Z",
+    "pagination_complete": true
+  },
+  "full_relevant_message_count": 5,
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJg3ee2wAAAA==",
+      "subject": "Delivered: 2 \"OXRQ Door Draft Stopper,...\"",
+      "body": {
+        "contentType": "html",
+        "content": "![](https://www.amazon.com/gp/r.html?C=1KBAJVTP0X5EH&K=2MPZRZ1XHLT28&M=urn:rtn:msg:202611252317296fbe9cd360c140e1bffa6766cba0p0na&R=3RW6C3HP7NLIX&T=O&U=https%3A%2F%2Fimages-\nna.ssl-images-\namazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=O7Z1FXOX6M1DMQFL94UFTJKA4XAA&ref_=pe_148126100_1193965070_opens)\n\nDelivered: 2 \"OXRQ Door Draft Stopper,...\"͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏\n‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­\n\n| [![Amazon Business](https://m.media-amazon.com/images/G/01/outbound/OutboundTemplates/2024/AmazonBusiness_Logo_US_Light._CB1198675309_BG245,243,239_.png) ![Amazon Business](https://m.media-amazon.com/images/G/01/outbound/OutboundTemplates/2024/AmazonBusiness_Logo_US_Dark._CB1198675309_.png) ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D1KBAJVTP0X5EH%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A202611252317296fbe9cd360c140e1bffa6766cba0p0na%26R%3D26NB4DRGGR8RH%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252F%253Fref_%253Dpe_148126100_1193965070_TNL_00_00_IMG_00%26H%3DEQLQXJCKG724XDSBKRR8OHAGWEQA%26ref_%3Dpe_148126100_1193965070_TNL_00_00_IMG_00&data=05%7C02%7C%7C015e5eee7a8f4afbda7408df4b4a476c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312454523199333%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=yO4VVzpHba%2BYp51776wwy8CM%2BTQ8A%2FFCP87R%2FwRyspc%3D&reserved=0)| | [**Your Orders**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D1KBAJVTP0X5EH%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A202611252317296fbe9cd360c140e1bffa6766cba0p0na%26R%3D2NHIOK8NICE7D%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fcss%252Forder-history%253Fref_%253Dpe_148126100_1193965070_TNL_00_02_BT_00_b2b_e_tno_your_orders%26H%3DBWPQAEM2TXQNS7D1QLUTKQADHUMA%26ref_%3Dpe_148126100_1193965070_TNL_00_02_BT_00_b2b_e_tno_your_orders&data=05%7C02%7C%7C015e5eee7a8f4afbda7408df4b4a476c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312454523220095%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BX%2BLWBTrS2dvOnIDEF9vfuFz71LuRyPCjpcgVIUtHPc%3D&reserved=0)  \n---  \n  \n| | \n\n##  Bharath, your Black Friday Deals package is here!  \n  \n---  \n  \n|  \n---  \n  \n| | | | | | | Delivered today  \n---  \nYour package was left near the front door or porch.  \n  \n**Bharath - BOTHELL, WA - On behalf of Smash District LLC**  \nOrder # ‫112-0473576-5960215  \n| | |    \n---  \n| [Track\npackage](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D1KBAJVTP0X5EH%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A202611252317296fbe9cd360c140e1bffa6766cba0p0na%26R%3DHSIHFO7A1EUP%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fprogress-\ntracker%252Fpackage%253F_encoding%253DUTF8%2526orderId%253D112-0473576-5960215%2526packageIndex%253D0%2526shipmentId%253DN4W8ngNNS%2526vt%253DNOTIFICATIONS%2526ref_%253Dpe_148126100_1193965070_p_btn_fed_track_package%26H%3DTYZK1AA9LRKUAUK74GH14THEBZQA%26ref_%3Dpe_148126100_1193965070_p_btn_fed_track_package&data=05%7C02%7C%7C015e5eee7a8f4afbda7408df4b4a476c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312454523232209%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Zs62B%2Br3YYCa4Gcxm2l0a%2FiBoNOJi%2FVrMLRCKHDOjvA%3D&reserved=0)  \n---  \n  \n  \n| [![](https://us-prod-\ntemp.s3.amazonaws.com/imageId-e0d10a7f-8048-1f4a-f225-e1c21e24a455?X-Amz-\nAlgorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261125T231729Z&X-Amz-\nSignedHeaders=host&X-Amz-Credential=AKIAXUXWSAWCKTELGY6X%2F20261125%2Fus-\neast-1%2Fs3%2Faws4_request&X-Amz-Expires=259200&X-Amz-\nSignature=1dc17c2c024a93b82b035469654ca1efb1ab5a28417a3aea37c71fcb5c1704b2)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D1KBAJVTP0X5EH%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A202611252317296fbe9cd360c140e1bffa6766cba0p0na%26R%3D11R8Z4MP4KT1G%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fprogress-\ntracker%252Fpackage%253F_encoding%253DUTF8%2526orderId%253D112-0473576-5960215%2526packageIndex%253D0%2526shipmentId%253DN4W8ngNNS%2526vt%253DNOTIFICATIONS%2526ref_%253Dpe_148126100_1193965070_pod_fed_track_package%26H%3DGYXWBAWQDHHDGJPLX87QZOAVDJYA%26ref_%3Dpe_148126100_1193965070_pod_fed_track_package&data=05%7C02%7C%7C015e5eee7a8f4afbda7408df4b4a476c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312454523243360%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=E7QkxmdvkDGFFQEjfEJNcWn76UX2izk7ECeqx3y2A9s%3D&reserved=0)  \n---  \n  \n| | | | | | [![OXRQ Door Draft Stopper, Door Sweep for Bottom of Door, Weather Stripping Door Seal Gap Filler Bottom Blocker Soundproof Cold Air Insulation Save Energy Installs Quickly and Easily \\(Black, 78‘’\\)](https://m.media-amazon.com/images/I/61TshjkW5LL._SS90_.jpg)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D1KBAJVTP0X5EH%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A202611252317296fbe9cd360c140e1bffa6766cba0p0na%26R%3D22O6NCXDABKIX%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fdp%252FB0D4QCKF4F%253Fref_%253Dpe_148126100_1193965070_i_fed_asin_title%26H%3DXPW6BKDRFT04DGAREVPQRDGTJDWA%26ref_%3Dpe_148126100_1193965070_i_fed_asin_title&data=05%7C02%7C%7C015e5eee7a8f4afbda7408df4b4a476c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312454523254604%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=v8XJE8ncRRRHpLE%2B6G8hT0CV2wKV4749WX6cnr0BRJk%3D&reserved=0)  \n---  \n  \n  \n| | |    \n---  \n  \n| | | | | ![info icon](https://m.media-amazon.com/images/G/01/Sonar/infoIcon.png)| Return or replace items in [Your Orders](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D1KBAJVTP0X5EH%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A202611252317296fbe9cd360c140e1bffa6766cba0p0na%26R%3D14HNMOI41Q8R6%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fyour-orders%252Forders%253Fref_%253Dpe_148126100_1193965070_pdc_yo%26H%3DVWAMXMKKITTL9VQGF6UVBBLAHTSA%26ref_%3Dpe_148126100_1193965070_pdc_yo&data=05%7C02%7C%7C015e5eee7a8f4afbda7408df4b4a476c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312454523265277%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=kpWlNvVM7Kg4hv8ykytq74PdTkGb6G%2FWRhkOAzfpYT8%3D&reserved=0).  \n---|---  \n  \n---  \n  \n| | ©2026 Amazon.com, Inc. or its affiliates. Amazon and all related marks are trademarks of Amazon.com, Inc. or its affiliates, Amazon.com, Inc. 410 Terry Avenue N., Seattle, WA 98109.[Privacy Notice ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D1KBAJVTP0X5EH%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A202611252317296fbe9cd360c140e1bffa6766cba0p0na%26R%3D1S94EI0DMQNJX%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fhelp%252Fcustomer%252Fdisplay.html%253FnodeId%253D468496%2526ref_%253Dpe_148126100_1193965070_TF_05_03_LNK_08%26H%3DNWJCGXOFSFDOO1IPU5XEAKVVOTYA%26ref_%3Dpe_148126100_1193965070_TF_05_03_LNK_08&data=05%7C02%7C%7C015e5eee7a8f4afbda7408df4b4a476c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312454523277399%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=LPR9TK380yYsSyAmpxJUQxadthdf5DjmHG8SQRCo%2F%2Fs%3D&reserved=0)  \n---  \n[![Amazon.com](https://m.media-\namazon.com/images/G/01/outbound/OutboundTemplates/Smile_Logo_Light._BG240,242,242_.png)\n![Amazon.com](https://m.media-\namazon.com/images/G/01/outbound/OutboundTemplates/Smile_Logo_Dark.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D1KBAJVTP0X5EH%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A202611252317296fbe9cd360c140e1bffa6766cba0p0na%26R%3D1L59A68UQKKXL%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%253Fref_%253Dpe_148126100_1193965070_TF_05_04_LNK_08%26H%3DQIAGRZ29VDHOF1BGQWO4AOUPYCMA%26ref_%3Dpe_148126100_1193965070_TF_05_04_LNK_08&data=05%7C02%7C%7C015e5eee7a8f4afbda7408df4b4a476c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312454523288592%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=nEtuYTWKxoqQ6LZBxOnwOQkH7KIEcfE5D40WK7crHfg%3D&reserved=0)  \n  \n![](https://www.amazon.com/gp/r.html?C=1KBAJVTP0X5EH&K=2MPZRZ1XHLT28&M=urn:rtn:msg:202611252317296fbe9cd360c140e1bffa6766cba0p0na&R=33HR8WWQRUEJM&T=E&U=https%3A%2F%2Fimages-\nna.ssl-images-\namazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=3WPLBRANVJZBS6WOSF8YD0SETGMA&ref_=pe_148126100_1193965070_open)\n\n"
+      },
+      "bodyPreview": "Delivered: 2 \"OXRQ Door Draft Stopper,...\"͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌   ",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3ee2wAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "order-update@amazon.com",
+          "name": "Amazon.com"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-11-25T23:17:32Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3ee2wAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Delivered: 2 \"OXRQ Door Draft Stopper,...\""
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHTwAAAA==",
+      "subject": "RE: Final compliance/disbursement",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath,\n\n\n\nI thought we had the final invoice from Carney and were just waiting for your\nokay to pay. If that is not the case it probably warrants a discussion with\nyou, Ro & I. I am off on Friday but free on Monday any time after 10:30 EST.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7CE1.606795B0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C1a0285fd3bac4d93175508df4b2271aa%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312283441773962%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jyNRTkW4xTAwzYWyBOZkw0gwgyHF0viNKvp2Y27rS14%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C1a0285fd3bac4d93175508df4b2271aa%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312283441801693%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2FlWH9GOdPwT66En2wu5ftTneHWWJAydw%2F9hnAlAfXHA%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD7CE1.606795B0)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Wednesday, November 25, 2026 11:47 AM  \n**To:** Steven Willard <swillard@quaintoak.com>  \n**Cc:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Subject:** Re: Final compliance/disbursement\n\n\n\nHi Steven,\n\nThe pending final compliance is related to insurance. Is there anything else\nneeded ? We verified with the state and our current worker comp insurance is\ngood enough for the current quarter.\n\n\n\nIs there anything else pending for compliance ?\n\n\n\nRelated to disbursement, i am fine partial payment but Carney has not provided\nme with a number ? Is there anyway the amount to be transfered to the checking\naccount and it can pay it to Carney ?\n\n\n\nThanks\n\nBharath\n\n\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Wednesday, November 25, 2026 6:51 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Cc:** Rosemarie Moran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** Final compliance/disbursement\n\n\n\nBharath,\n\n\n\nPlease let us know when you approve the final disbursement due to Carney. The\nremaining loan funds need to be released prior to December 10, and are subject\nto receipt of the final compliance items. I know Ro is on top of this, so I am\njust following up as ‘belt & suspenders.’\n\n\n\nI hope you and your family have a wonderful Thanksgiving.\n\n\n\nBest Regards,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7CE1.606795B0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C1a0285fd3bac4d93175508df4b2271aa%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312283441818852%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=HsFazn%2BjXJRuPyIiGtCfZ3VL81a08uqByT%2Bf%2BG04sgE%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C1a0285fd3bac4d93175508df4b2271aa%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312283441830350%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=fyq5F3n1aHc3rwIefkoZfYahIG%2FtuOkV2sf1EdTQtRs%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD7CE1.606795B0)\n\n\n\n"
+      },
+      "bodyPreview": "Bharath,\r\n\r\nI thought we had the final invoice from Carney and were just waiting for your okay to pay. If that is not the case it probably warrants a discussion with you, Ro & I. I am off on Friday but free on Monday any time after 10:30 EST.\r\n\r\nSteven Wi",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHTwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-25T18:32:24Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHTwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Final compliance/disbursement"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJg3eewgAAAA==",
+      "subject": "Shipped: 2 \"OXRQ Door Draft Stopper,...\"",
+      "body": {
+        "contentType": "html",
+        "content": "![](https://www.amazon.com/gp/r.html?C=2C6047Q0RW2O1&K=2MPZRZ1XHLT28&M=urn:rtn:msg:20261125175909392df6e7fa8642f0874259e22230p0na&R=1BK8BRX7S9SGA&T=O&U=https%3A%2F%2Fimages-\nna.ssl-images-\namazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=5ARKRQAPONSPL1RIBAYXSWP5ZGEA&ref_=pe_123509780_1038749300_opens)\n\nShipped: 2 \"OXRQ Door Draft Stopper,...\"͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌   ­͏ ‌\n­͏ ‌   ­\n\n| [![Amazon Business](https://m.media-amazon.com/images/G/01/outbound/OutboundTemplates/2024/AmazonBusiness_Logo_US_Light._CB1198675309_BG245,243,239_.png) ![Amazon Business](https://m.media-amazon.com/images/G/01/outbound/OutboundTemplates/2024/AmazonBusiness_Logo_US_Dark._CB1198675309_.png) ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3D1S1HR9VBVMALI%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252F%253Fref_%253Dpe_123509780_1038749300_TNL_00_00_IMG_00%26H%3DS2NS3SLSCPNG6QZ8IZXJIPKY1E4A%26ref_%3Dpe_123509780_1038749300_TNL_00_00_IMG_00&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538083553%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=yO%2FLtXp7eO%2Fc3PTsmcKsDULr%2BWF%2FNODJKBsTh2nsmck%3D&reserved=0)| | [**Your Orders**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3DONPM8EJLDF9G%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fcss%252Forder-history%253Fref_%253Dpe_123509780_1038749300_TNL_00_02_BT_00_b2b_e_tno_your_orders%26H%3DFDBMDOF2WN0AUJFHLOAQESI2LFMA%26ref_%3Dpe_123509780_1038749300_TNL_00_02_BT_00_b2b_e_tno_your_orders&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538103123%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Zi6OtPqaBn6yIpJAmT12wy1IroCJjvSc2LDa78nvcts%3D&reserved=0)  \n---  \n  \n| | \n\n##  Bharath, your Black Friday Deals package is on the way!  \n  \n---  \n  \n| | |   \n---  \n| ![Completed](https://m.media-\namazon.com/images/G/01/outbound/etc/steptracker-checkmark._CB552848383_.png)  \n---  \n|  \n---  \nOrdered  \n| | |   \n---  \n| ![Completed](https://m.media-\namazon.com/images/G/01/outbound/etc/steptracker-checkmark._CB552848383_.png)  \n---  \n|  \n---  \nShipped  \n| | |   \n---  \n| ![Pending](https://m.media-amazon.com/images/G/01/outbound/etc/pixel.gif)  \n---  \n|  \n---  \nOut for delivery  \n| | |   \n---  \n| ![Pending](https://m.media-amazon.com/images/G/01/outbound/etc/pixel.gif)  \n---  \n|  \n---  \nDelivered  \n  \n|  \n---  \n  \n| | | | | | | Arriving today 3 PM – 6 PM  \n---  \n**Bharath - BOTHELL, WA - On behalf of Smash District LLC**  \nOrder # ‫112-0473576-5960215  \n| | |    \n---  \n| [Track\npackage](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3D1J9B7X3FX7ZOP%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fprogress-\ntracker%252Fpackage%253F_encoding%253DUTF8%2526orderId%253D112-0473576-5960215%2526packageIndex%253D0%2526shipmentId%253DN4W8ngNNS%2526vt%253DNOTIFICATIONS%2526ref_%253Dpe_123509780_1038749300_p_btn_fed_track_package%26H%3DSNETVNEEMZMV3JOLN2LKCKLAFFMA%26ref_%3Dpe_123509780_1038749300_p_btn_fed_track_package&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538114049%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Fi9r8vPKZuh0h5jRkTj8li14YcIdfpoVY6gRRQzpYys%3D&reserved=0)  \n---  \n  \n| | |    \n---  \n| | | | [![OXRQ Door Draft Stopper, Door Sweep for Bottom of Door, Weather Stripping Door Seal Gap Filler Bottom Blocker Soundproof Cold Air Insulation Save Energy Installs Quickly and Easily \\(Black, 78‘’\\)](https://m.media-amazon.com/images/I/61TshjkW5LL._SS90_.jpg)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3D2AQHXA6U0IDN%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fdp%252FB0D4QCKF4F%253Fref_%253Dpe_123509780_1038749300_i_fed_asin_title%26H%3DGEXL9STZHED9VAH1QSL8LT2IUUWA%26ref_%3Dpe_123509780_1038749300_i_fed_asin_title&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538124712%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=S7Ll7LUPsRZqA2q7NrDWDQ6Q5rwunCFfyqp0z8Qyhek%3D&reserved=0)  \n---  \n  \n| [OXRQ Door Draft Stopper, Door\nSwe...](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3D1UCG2VASZNOMD%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fdp%252FB0D4QCKF4F%253Fref_%253Dpe_123509780_1038749300_t_fed_asin_title%26H%3DJ7NWMJCBGEMBGBRVHBIZNCZYKZEA%26ref_%3Dpe_123509780_1038749300_t_fed_asin_title&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538135082%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=EnDR0SAlACgB6diVkjgCdO%2F78KQW2Ax6Pcex%2B8x8%2FcQ%3D&reserved=0)  \n---  \n  \nQuantity: 2  \n  \n$1359  \n  \n  \n|  \n---  \n| | |    \n---  \n| | | | Total| $28.54  \n---|---  \n  \n  \n|  \n---  \n| | |    \n---  \n  \n| | | | | ![info icon](https://m.media-amazon.com/images/G/01/Sonar/infoIcon.png)| View related transactions in [Your Transactions](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3D6ZDARJ9FQK46%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fcpe%252Fyourpayments%252Ftransactions%253FtransactionTag%253D112-0473576-5960215%2526ref_%253Dpe_123509780_1038749300_fed_sce_yt%26H%3DVRO4UHVWIKAWJ4Y0CU5FN17YG7WA%26ref_%3Dpe_123509780_1038749300_fed_sce_yt&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538146054%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=z55%2Fb42DusACikL6TBzPNc0qHssybX%2Bo4kCqNhA2tl8%3D&reserved=0).  \n---|---  \n  \n| | |    \n---  \n  \n| | | | | ![info icon](https://m.media-amazon.com/images/G/01/Sonar/infoIcon.png)| A delivery driver may contact you on the day of delivery. For everyone’s safety, ensure a clear, well-lit path and secure pets before arrival.  \n---|---  \n  \n---  \n  \n| | ©2026 Amazon.com, Inc. or its affiliates. Amazon and all related marks are trademarks of Amazon.com, Inc. or its affiliates, Amazon.com, Inc. 410 Terry Avenue N., Seattle, WA 98109.Your invoice can be accessed [here.](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3D1H7Q0JWEL7OM0%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fcss%252Fsummary%252Fprint.html%253ForderID%253D112-0473576-5960215%2526ref_%253Dpe_123509780_1038749300_fed_tlt_default_inv%26H%3DDA59S5XVYBRDXJMSL7NTBUAF3MIA%26ref_%3Dpe_123509780_1038749300_fed_tlt_default_inv&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538156695%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=QlomTT1607rhhOgALC7IDwOsXRn61jFgmxfEbPGqdpE%3D&reserved=0)Unless otherwise noted, items sold by Amazon are subject to sales tax in selected states or provinces in accordance with the applicable laws of that state. If your order contains one or more items from a seller other than Amazon, it may be subject to local and state or province tax, depending upon the sellers business policies and the location of their operations. For more information, go to [tax and seller information](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3D1VQCNKP7P2CS7%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fhelp%252Fcustomer%252Fdisplay.html%252Fref%253Dpe_123509780_1038749300_fed_tlt_default_sba%253Fie%253DUTF8%2526nodeId%253D200962600%26H%3DAC8H5HCWYNDNXAERYSJGRQEVQPYA%26ref_%3Dpe_123509780_1038749300_fed_tlt_default_sba&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538167478%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0gxKzw2WfOvlBOEwdOhfiyDa0zpjxRcIG1JA3WcdSIw%3D&reserved=0).[Privacy Notice ](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3DTB36YNV7O5DM%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%252Fgp%252Fhelp%252Fcustomer%252Fdisplay.html%253FnodeId%253D468496%2526ref_%253Dpe_123509780_1038749300_TF_05_03_LNK_08%26H%3DXXALS8RLR0XLHLE1OKEAAVPMMIYA%26ref_%3Dpe_123509780_1038749300_TF_05_03_LNK_08&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538185662%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jZAQQE9ojw6UwwGTDpPt4zsP95dvOPlIEYnLnCDVgeg%3D&reserved=0)  \n---  \n[![Amazon.com](https://m.media-\namazon.com/images/G/01/outbound/OutboundTemplates/Smile_Logo_Light._BG240,242,242_.png)\n![Amazon.com](https://m.media-\namazon.com/images/G/01/outbound/OutboundTemplates/Smile_Logo_Dark.png)](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Ff.html%3FC%3D2C6047Q0RW2O1%26K%3D2MPZRZ1XHLT28%26M%3Durn%3Artn%3Amsg%3A20261125175909392df6e7fa8642f0874259e22230p0na%26R%3D2GAORDRID4512%26T%3DC%26U%3Dhttps%253A%252F%252Fbusiness.amazon.com%252Fabredir%253Fref_%253Dpe_123509780_1038749300_TF_05_04_LNK_08%26H%3DBSMMTWLTLD3NJ71NHALMD8NBHTIA%26ref_%3Dpe_123509780_1038749300_TF_05_04_LNK_08&data=05%7C02%7C%7C1c8e6db9c1bd44b572f208df4b1dcea0%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312263538210068%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=tJH3W7jNg8YDg1WTrO2NpN4ioOPuqdKJ5m5cPyrp9As%3D&reserved=0)  \n  \n![](https://www.amazon.com/gp/r.html?C=2C6047Q0RW2O1&K=2MPZRZ1XHLT28&M=urn:rtn:msg:20261125175909392df6e7fa8642f0874259e22230p0na&R=24NU56SWCCJOK&T=E&U=https%3A%2F%2Fimages-\nna.ssl-images-\namazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=Y7JXL9E4RTVAWTDXPWNUCPOVAHYA&ref_=pe_123509780_1038749300_open)\n\n"
+      },
+      "bodyPreview": "Shipped: 2 \"OXRQ Door Draft Stopper,...\"͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ­͏ ‌     ",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eewgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "shipment-tracking@amazon.com",
+          "name": "Amazon.com"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEKAAAA",
+      "receivedDateTime": "2026-11-25T17:59:14Z",
+      "isRead": false,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eewgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Shipped: 2 \"OXRQ Door Draft Stopper,...\""
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJg3eHSAAAAA==",
+      "subject": "26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath & Divya-\n\n\n\nThank you for the opportunity to provide insurance options for your Everett\nlocation. Below is a summary of the proposed coverage.\n\n** **\n\n**Total Annual Premium**\n\n**$13,890.29**\n\n**Payment Options Available**\n\n** **\n\n**_Property Coverage_**\n\n**607 SE Everett Mall Way, Suite 1, Everett, WA 98208**\n\n  * Tenant Improvements & Betterments: **$500,000**\n  * Business Personal Property/Stock: **$50,000**\n  * Business Income & Extra Expense: **$100,000**\n  * Property coverage is written on a Special Cause of Loss basis\n  * Replacement Cost coverage applies to the Business Personal Property/Stock and Tenant Improvements & Betterments\n  * **Deductible: $1,000**\n\n** **\n\n**_General Liability_**\n\n  * Each Occurrence: **$1,000,000**\n  * General Aggregate: **$2,000,000**\n  * Products/Completed Operations Aggregate: **$2,000,000**\n  * Personal & Advertising Injury: **$1,000,000**\n  * Damage to Premises Rented to You: **$100,000**\n  * Medical Payments: **Excluded**\n  * **Deductible: $2,500 per claim**\n\n** **\n\n**_Excess Liability_**\n\n  * Each Occurrence: **$2,000,000**\n  * Annual Aggregate: **$2,000,000**\n\n** **\n\n**Key Coverage Highlights**\n\n  * **$500,000** in coverage for tenant improvements and betterments\n  * **$100,000** in Business Income and Extra Expense coverage\n  * Replacement Cost coverage on Business Personal Property/Stock and Tenant Improvements & Betterments\n  * **$2,000,000 Excess Liability** layer above the underlying liability coverage\n  * Automatic Additional Insured coverage when required by qualifying non-construction contracts or agreements\n  * Sexual Misconduct Liability is included in the General Liability program\n\n\n\nPlease review the coverage and let me know if you have any questions or would\nlike to discuss the payment options. We would be happy to walk through\neverything with you.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD7CC8.CBA9CFF0)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-\nmichalson@leavitt.com](mailto:ashley-michalson@leavitt.com)|\n![](cid:image002.jpg@01DD7CC8.CBA9CFF0)|  \n---|---|---|---  \n  \n** **\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n"
+      },
+      "bodyPreview": "Bharath & Divya-\r\n\r\nThank you for the opportunity to provide insurance options for your Everett location. Below is a summary of the proposed coverage.\r\n\r\nTotal Annual Premium\r\n$13,890.29\r\nPayment Options Available\r\n\r\nProperty Coverage\r\n607 SE Everett Mall",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHSAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "ashley-michalson@leavitt.com",
+          "name": "Ashley Michalson"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "wa01@ismashusa.com",
+            "name": "wa01@ismashusa.com"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "staysha-wilson@leavitt.com",
+            "name": "Staysha Wilson"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-11-25T17:37:19Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3eHSAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJg3fV5gAAAA==",
+      "subject": "Re: Final compliance/disbursement",
+      "body": {
+        "contentType": "html",
+        "content": "Hi Steven,\n\nThe pending final compliance is related to insurance. Is there anything else\nneeded ? We verified with the state and our current worker comp insurance is\ngood enough for the current quarter.\n\n  \n\nIs there anything else pending for compliance ?\n\n  \n\nRelated to disbursement, i am fine partial payment but Carney has not provided\nme with a number ? Is there anyway the amount to be transfered to the checking\naccount and it can pay it to Carney ?\n\n  \n\nThanks\n\nBharath\n\n  \n\n* * *\n\n**From:** Steven Willard <swillard@quaintoak.com>  \n**Sent:** Wednesday, November 25, 2026 6:51 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Cc:** Rosemarie Moran <RMoran@quaintoak.com>  \n**Subject:** Final compliance/disbursement\n\n\n\nBharath,\n\n\n\nPlease let us know when you approve the final disbursement due to Carney. The\nremaining loan funds need to be released prior to December 10, and are subject\nto receipt of the final compliance items. I know Ro is on top of this, so I am\njust following up as ‘belt & suspenders.’\n\n\n\nI hope you and your family have a wonderful Thanksgiving.\n\n\n\nBest Regards,\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD7CC2.916FB620)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7Caeb6cd53d5b04eb76f0308df4b03a05c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312151099025882%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0VXnu7nHtxhlGkb1cIfs6OQQ7WYLygDiKNu9jj13ayc%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7Caeb6cd53d5b04eb76f0308df4b03a05c%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639312151099072526%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=hbdelVmpkZ3%2FDFKL%2F5aCm6tljAsIvQqAt%2FEFHU2P1zc%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD7CC2.916FB620)\n\n\n\n"
+      },
+      "bodyPreview": "Hi Steven,\r\nThe pending final compliance is related to insurance. Is there anything else needed ? We verified with the state and our current worker comp insurance is good enough for the current quarter.\r\n\r\nIs there anything else pending for compliance ?",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3fV5gAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-11-25T16:46:39Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJg3fV5gAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Final compliance/disbursement"
+    }
+  ],
+  "substantive_findings": {
+    "quaint_oak": {
+      "owner_message": "Owner asked whether any compliance item other than insurance remains, said current Washington workers compensation is adequate for the current quarter, expressed conditional willingness to make a partial payment, stated Carney had not provided a number, and asked whether funds could be deposited to the checking account for owner payment.",
+      "bank_response": "Steven said he believed the bank had Carney's final invoice and was only waiting for owner approval to pay. If that is incorrect, he proposed a discussion with Rose and the owner, and offered Monday after 10:30 AM Eastern.",
+      "interpretation": "No exact partial-payment amount was authorized, no instruction to disburse the full invoice was given, and the bank did not answer whether funds can be deposited to the owner's checking account."
+    },
+    "leavitt_insurance_offer": {
+      "annual_premium": 13890.29,
+      "comparison_to_prior_quoted_annual_total": {
+        "prior_total": 15303.2,
+        "nominal_difference_lower": 1412.91,
+        "caution": "Not confirmed as an apples-to-apples comparison because carrier names, forms, fees, exclusions and endorsements were not supplied in the email."
+      },
+      "property": {
+        "tenant_improvements_and_betterments": 500000,
+        "business_personal_property_and_stock": 50000,
+        "business_income_and_extra_expense": 100000,
+        "deductible": 1000,
+        "valuation": "Replacement Cost for BPP/Stock and TI&B",
+        "cause_of_loss": "Special Cause of Loss"
+      },
+      "general_liability": {
+        "each_occurrence": 1000000,
+        "general_aggregate": 2000000,
+        "products_completed_operations_aggregate": 2000000,
+        "personal_and_advertising_injury": 1000000,
+        "damage_to_premises_rented": 100000,
+        "medical_payments": "Excluded",
+        "deductible_per_claim": 2500
+      },
+      "excess_liability": {
+        "each_occurrence": 2000000,
+        "annual_aggregate": 2000000
+      },
+      "key_cautions": [
+        "The email is a coverage summary, not a binder or policy.",
+        "The quoted TI limit is $25,000 below the owner's earlier $525,000 request.",
+        "The quoted business-income limit is $150,000 below the owner's earlier $250,000 comparison request and does not state 12-month actual-loss-sustained coverage.",
+        "No carrier identities, policy forms, full exclusions, fee breakdown, financing terms, lender/landlord/franchisor endorsements, theft treatment or equipment-breakdown terms were provided.",
+        "The email says coverage cannot be bound or changed by email without carrier knowledge and consent."
+      ]
+    },
+    "procurement": {
+      "order_number": "112-0473576-5960215",
+      "item": "OXRQ Door Draft Stopper",
+      "quantity": 2,
+      "total": 28.54,
+      "status": "Delivered November 25; left near the front door or porch at the Bothell delivery address.",
+      "interpretation": "Delivery is established; installation or store use is not."
+    }
+  },
+  "party_activity": {
+    "carney_contracting": "No new direct message after the prior archive cutoff.",
+    "onesta_llc": "No new direct message.",
+    "ismash_corporate_operations": "No new project-specific operational response.",
+    "city_of_everett": "No new direct message.",
+    "alex_nw_prime_motion": "No new HVAC repair ETA, appointment, completion confirmation or Alex response.",
+    "quaint_oak": "Owner and Steven exchanged messages about compliance and disbursement; Steven believes the final Carney invoice is already held and suggested a Monday discussion if not.",
+    "ashley_leavitt": "Ashley sent a $13,890.29 annual insurance offer summary. No binder or complete quote forms were attached.",
+    "insurance_allies": "No new message or successful resend.",
+    "bay_alarm": "No new payment acknowledgement or monitoring-reinstatement confirmation."
+  },
+  "attachment_count": 0,
+  "safeguards": {
+    "mailbox_mutated": false,
+    "email_sent": false,
+    "payment_authorized": false,
+    "disbursement_confirmed": false,
+    "insurance_bound_or_changed": false,
+    "monitoring_reinstated": false,
+    "prior_records_deleted": false
+  }
+}
+
+

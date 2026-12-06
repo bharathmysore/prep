@@ -1,0 +1,124 @@
+{
+  "generated_at_utc": "2026-11-25T07:46:22.128Z",
+  "archive": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-24_refresh.json",
+    "sha256": "b7c9586bbbf5e390d33dcb5ec7c2112ca11caa02aa356bd77a48d1ac17352d4f",
+    "bytes": 271013,
+    "hash_exit": 0,
+    "wc_exit": 0
+  },
+  "summary": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-11-24_refresh_summary.txt",
+    "sha256": "485b54777fa6baa6a1819da8ae05026b670fa397db10d4191c3a8985be79a18b",
+    "bytes": 3899,
+    "hash_exit": 0,
+    "wc_exit": 0
+  },
+  "attachment_manifest": {
+    "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/download_manifest.json",
+    "sha256": "8cc558e98d6a1bf853349078ec690c686e1b8ac766a87939282690215a0f96cf",
+    "bytes": 16093,
+    "hash_exit": 0,
+    "wc_exit": 0
+  },
+  "message_integrity_note": "Complete email bodies are contained in the raw connector archive; the archive SHA-256 protects that set as a whole.",
+  "attachments": [
+    {
+      "name": "L and I certificate.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/L and I certificate.pdf",
+      "size_bytes": 97569,
+      "sha256": "edb38bd87dc11c39b5b819ec5aef873071f3475ef62da1b8a9e5c0d17318e6a4"
+    },
+    {
+      "name": "iSmash of Everett Supp App INSURED.docx",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/iSmash of Everett Supp App INSURED.docx",
+      "size_bytes": 41214,
+      "sha256": "e38162c3f7f3dd3a07a101f716ca34870e656179f7782c7982e431d1a287518c"
+    },
+    {
+      "name": "Invoice_23255235_20261003080116315.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Invoice_23255235_20261003080116315.pdf",
+      "size_bytes": 16400,
+      "sha256": "94a7d5f761c46ddefdfd4f91b2f651832b7d1b90e58b23a230e191d4002f6a15"
+    },
+    {
+      "name": "Invoice_23292723_20261016094543868.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Invoice_23292723_20261016094543868.pdf",
+      "size_bytes": 16430,
+      "sha256": "d6d7f2339bb5548828e7c747101092d5092e3ef57696b36610d3a0429250e186"
+    },
+    {
+      "name": "Invoice_23292828_20261016094543028.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Invoice_23292828_20261016094543028.pdf",
+      "size_bytes": 16487,
+      "sha256": "448d1fc62ada0ebcdae27f93248f802355439622ef60cad2c57046205598abd0"
+    },
+    {
+      "name": "Invoice_23231406_20260929072647097.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Invoice_23231406_20260929072647097.pdf",
+      "size_bytes": 16404,
+      "sha256": "cdcbdfaff0688ba31c754847c9526a5bf902b0f98edc84584eb666fc97d9464c"
+    },
+    {
+      "name": "Lease-2025-SmashDistrictLLC.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Lease-2025-SmashDistrictLLC.pdf",
+      "size_bytes": 28276045,
+      "sha256": "ef42bb75c32bac8442bdaabcafc07080b044ee3000777a3e24dbdd4e97660eda"
+    },
+    {
+      "name": "25-26 GL COI (NW Prime Properties Inc).pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/25-26 GL COI (NW Prime Properties Inc).pdf",
+      "size_bytes": 61162,
+      "sha256": "507bdfba0752e45ebc67e97b87f8b527fbf7ef0befbc29b5ee614a5363c4238d"
+    },
+    {
+      "name": "25-26 GL COI (Quaint Oak Bank its successors and or assigns).pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/25-26 GL COI (Quaint Oak Bank its successors and or assigns).pdf",
+      "size_bytes": 61265,
+      "sha256": "137f69f812395117d24f2ae993338ff464f0f182c4fbec8cefb024a682585077"
+    },
+    {
+      "name": "25-26 GL COI (Smash Franchising LLC).pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/25-26 GL COI (Smash Franchising LLC).pdf",
+      "size_bytes": 61162,
+      "sha256": "e9f577b35bf02c747808016ac41748cbc1f615202c7e5ad43e6f71619d6f5edb"
+    },
+    {
+      "name": "2025-2026 Builders Risk Evidence of Property Insurance.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/2025-2026 Builders Risk Evidence of Property Insurance.pdf",
+      "size_bytes": 41441,
+      "sha256": "107d6a1b1b8a718a4e4f2b73e043e929e7cf6fefb04161579bf9d707f324b567"
+    },
+    {
+      "name": "2026 3 Mo Builders Risk Evidence of Property Insurance.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/2026 3 Mo Builders Risk Evidence of Property Insurance.pdf",
+      "size_bytes": 41795,
+      "sha256": "987655d2972068ddae6c23016aef6812d929da640c16bd64a8560052086b5677"
+    },
+    {
+      "name": "2026 3mo GL COI (NW Prime Prop Inc).pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/2026 3mo GL COI (NW Prime Prop Inc).pdf",
+      "size_bytes": 60338,
+      "sha256": "8c064d50a48e91e59cebaf621b4e1cb12231fcde3f7a12a723f974053befa03f"
+    },
+    {
+      "name": "2026 3mo GL COI (Quaint Oak Bank its successors and or assigns).pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/2026 3mo GL COI (Quaint Oak Bank its successors and or assigns).pdf",
+      "size_bytes": 61272,
+      "sha256": "5aee267b9d23324bc7c99382c242b20bd762127a7d0a388dcdc10d98f4e8dc7c"
+    },
+    {
+      "name": "2026 3mo GL COI (Smash Franchising).pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/2026 3mo GL COI (Smash Franchising).pdf",
+      "size_bytes": 60342,
+      "sha256": "edf8f6b054c774f09da8d0ee027352b103585867bcfa452512730957f3414696"
+    },
+    {
+      "name": "Washington State Employers’ Guide to Workers’ Compensation Insurance.pdf",
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-24/Washington State Employers’ Guide to Workers’ Compensation Insurance.pdf",
+      "size_bytes": 4656065,
+      "sha256": "6ae0ddc00c3777a4b3365c975a47b5b08ff68bdee6a4a023c376b669bf419a4e"
+    }
+  ]
+}
+
