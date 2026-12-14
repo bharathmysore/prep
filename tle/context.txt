@@ -1,31 +1,85 @@
 TLE franchise refund context
-Checkpoint: October 18, 2026 (America/Los_Angeles)
+Checkpoint: December 11, 2026 (America/Los_Angeles), before scheduled delivery
 
 USER OBJECTIVE AND STATUS
 Recover the remaining franchise fee / Site Development Service Charge (SDSC)
 amounts held by The Learning Experience (TLE). User requested email review,
-review of the signed FDD, and a refund-request email draft. As of the October
-18 refresh, the refund request remains in Outlook Drafts and is scheduled for
-later delivery; it has not been sent. No email or formal courier/certified-mail
-termination notice, complaint, or release is known to have been delivered or
-executed.
+review of the signed FDD, and refund-request emails. The original request was
+delivered in October and user followed up November 9. Jacob has replied;
+his latest refund-thread reply estimates a first installment on December 15,
+2026, subject to approval. No final amount, full payment schedule, or executed
+termination/release is established by the reviewed correspondence. Formal
+courier/certified-mail notice remains unverified.
 
-LATEST DRAFT STATUS
-- October 18, 2026, 11:41 AM PDT is the Outlook draft's saved-message
-  timestamp, not a verified send time. The scheduled draft is addressed to
-  Jacob Lefkowitz and David Slavny, copying J. Stahl and C. Weissman, with
-  subject "Request for Refund of Franchise Fees."
-- The draft requests termination of the franchise arrangements; refund of the
-  franchise fee and SDSC amounts held by TLE; an accounting of payments and
-  remaining balance; written confirmation of the proposed refund and payment
-  schedule; and the required termination and refund documents. It requests a
-  response within seven business days.
-- The draft does not state the approximate partial refund previously received.
-  No incoming TLE response was found in the October 18 refresh, which is
-  expected because the request has not yet been delivered.
-- When sent, the email will open the refund discussion but should not by
-  itself be treated as proof that any contractually prescribed
-  termination-notice method was met.
+The user now requests a SINGLE full payment ASAP rather than another 12 months
+of installments. Following two separate explicit confirmations, Codex queued
+the exact approved escalation email for December 11, 2026 at 1:45 PM PST
+(21:45 UTC), to David and Jacob only. Scheduling succeeded; actual delivery
+has NOT yet been verified. Do not schedule a duplicate or call it sent.
+
+LATEST CORRESPONDENCE AND QUEUE STATUS
+- Original subject: "Request for Refund of Franchise Fees"; addressed to
+  Jacob Lefkowitz and David Slavny, copying Josh Stahl and Chad Weissman.
+  Requests termination, an accounting, refund amount/schedule and documents;
+  asks for a response within seven business days. It is no longer a draft.
+- Date discrepancy: original message receivedDateTime is October 22, 2026
+  16:32:25 UTC; Jacob's quoted thread says October 22, 12:32 PM (Eastern).
+  Graph sentDateTime now reports October 18, 18:46:15 UTC, apparently retaining
+  an earlier timestamp. Preserve discrepancy; use October 22 as the referenced
+  request date without presenting the original submission timestamp as certain.
+- October 23, 2026 at 11:39 AM PDT: Jacob acknowledges receipt and says it
+  will be handled/processed "upon approval"; someone will contact user within
+  the next few weeks regarding termination and refund amount/schedule.
+  This is conditional acknowledgment, not unconditional refund approval.
+- November 9, 2026 at 12:10 PM PST: user's sent follow-up requests the owner
+  and specific dates for termination agreement, final accounting and schedule.
+- November 10, 2026 at about 2:49 AM PST: Jacob says he cannot provide an exact
+  date legal will send the termination addendum. Legal will request accounting
+  information and provide a full schedule. His exact operative statement is:
+  "The estimated date the initial installment will begin following approval
+  is 12/15/26. This is the next soonest date our outgoing payments will be sent."
+  Treat December 15 as an ESTIMATE contingent on approval, not a payment receipt,
+  a guaranteed date, or a confirmed full-refund amount/installment count.
+- November 11, 2026 at 2:11 PM PST: TLE Notifications / Daniele Augusto,
+  Director, Contracts Administration, sends "Notice Regarding your Franchise
+  Agreement", describing an administrative update. Attachment metadata verified:
+  "Notice Regarding Franchise Agreement.pdf", 187,392 bytes. CONTENT UNREVIEWED;
+  do not assume it is termination paperwork or that it changes refund rights.
+- December 11 refresh found no later incoming TLE messages in the bounded
+  searches for tlecorp since November 9 and the refund-subject threads.
+- Today's queued subject: "Request to Expedite Termination and Full Refund of
+  Remaining Fees". To dslavny@tlecorp.com and jlefkowitz@tlecorp.com;
+  no CC, BCC, or attachments. Future delivery: 2026-12-11T13:45:00-08:00.
+- schedule_email returned scheduled_send_time 2026-12-11T21:45:00Z and message_id:
+  AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0ARPm-s742-kq1G05hoJ2zSAAJjjwrbQAA
+- Search independently located the matching queued message as isDraft=true.
+  Its received/sent timestamps around 09:12 AM PST are NOT actual delivery times.
+  Search message ID (may differ from the scheduling API ID):
+  AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEPAAAARPm-s742-kq1G05hoJ2zSAAJjjoSaQAAAA==
+- Scheduling does not itself prove contractual termination notice was served.
+- The five-business-day response request is a proposed correspondence deadline,
+  not a deadline already established by the FDD or accepted by TLE.
+
+GRAHAM ISSUE AND CREDIT: EVIDENCE LIMITS
+- February 26, 2024: Phillip says prior Graham franchisee backed out following
+  a rent increase; offers user and Suraj first opportunity at the site.
+- March 5, 2024 afternoon: Phillip explicitly confirms TLE is matching them to
+  Graham; additional counties would be added if Graham did not proceed.
+- March 27, 2024: David thanks user for understanding with Graham, says new
+  agreements will include the discussed $10k credit and offers replacement search.
+- April 2, 2024: David clarifies the credit is for marketing/initial enrollment;
+  also mentions an unspecified extra goodwill gesture near opening, not something
+  he could put in a legal document. Do not assign a cash value to that gesture.
+- User recalls Graham was taken away because the other franchisee had not signed
+  paperwork. Targeted searches did NOT find that precise explanation in writing;
+  it may have been given on the March 27 call. Today's approved email avoids
+  asserting that unverified mechanism and says Graham became unavailable.
+- Separately, March 5 morning email offered six additional months of rent
+  concessions BEFORE the later Graham issue; do not label that as compensation
+  for the withdrawal. The $10k marketing credit is the documented later offer.
+- No evidence establishes that the marketing credit is cash-refundable; today's
+  email asks how it will be addressed in the resolution rather than adding it
+  automatically to an unverified cash balance.
 
 MONEY: VERIFIED VS UNVERIFIED
 - User reports receiving a partial refund: "i believe around 55k-60k".
@@ -71,7 +125,17 @@ Do not copy bank account numbers, credentials, or DocuSign access codes.
 - June 8, 2026: David's unmatched-franchisee incentive email says search continues.
   This supports ongoing-search context but is not conclusive legal proof of breach.
 
-KEY EMAIL LINKS
+LATEST VERIFIED EMAIL LINKS (DECEMBER 11 REFRESH)
+Request to Expedite Termination and Full Refund of Remaining Fees (2026-12-11T17:12:47Z):
+https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEPAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoSaQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem
+
+Notice Regarding your Franchise Agreement (2026-11-11T22:12:12Z):
+https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAGRg%2FnVgAAAET5v7O%2BNv5KtRtOYaCds0gACYCTKt0AAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+
+Re: Request for Refund of Franchise Fees (2026-11-10T10:49:21Z):
+https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAGRg%2FnVgAAAET5v7O%2BNv5KtRtOYaCds0gACYCTKtwAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
+
+KEY HISTORICAL EMAIL LINKS
 May 14 refund scheduling:
 https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAGRg%2FnVgAAAET5v7O%2BNv5KtRtOYaCds0gAB0LkpcIAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem
 July 12 wire verification:
@@ -148,45 +212,53 @@ https://app.leg.wa.gov/RCW/default.aspx?cite=19.100.180
 https://dfi.wa.gov/complaint
 Washington DFI accepts franchise-seller complaints; does not act as user's lawyer.
 
-REFUND EMAIL DRAFT PRESENTED TO USER — NOT SENT
-Subject: Request for Refund of Remaining Franchise Fees
+APPROVED EMAIL QUEUED FOR DECEMBER 11, 2026, 1:45 PM PST — DELIVERY UNVERIFIED
+To: David Slavny <dslavny@tlecorp.com>; Jacob Lefkowitz <jlefkowitz@tlecorp.com>
+CC/BCC/attachments: none
+Subject: Request to Expedite Termination and Full Refund of Remaining Fees
 
 Hi David and Jacob,
 
-Following the Graham location falling through in March 2024, we agreed to
-continue working with TLE to find a replacement location. We appreciate the
-partial refund previously issued.
+I’m following up on our October 22 refund request and November 9 follow-up. We would like to finalize the termination and receive the remaining funds as soon as possible.
 
-Despite our continued participation, site submissions, and follow-ups, we have
-not secured a suitable replacement location. More than 24 months have now passed
-since the March 2024 franchise agreement and April 2024 addendum.
+We signed up specifically for Graham. In Phillip’s March 5, 2024 email, he confirmed that TLE was matching us to that location. After Graham became unavailable to us, we agreed to continue working with TLE to find a replacement.
 
-We are requesting termination of our franchise arrangements and a refund of the
-remaining franchise fee and Site Development Service Charge amounts held by TLE.
+In your March 27, 2024 email, David, you thanked us for our understanding regarding Graham and confirmed a $10,000 credit in the replacement agreements. Your April 2 email clarified that this was a marketing credit and mentioned an additional goodwill gesture near opening.
 
-Please provide:
-- An accounting of all payments received, the partial refund issued, and the remaining balance.
-- Written confirmation of the amount TLE will refund and the proposed payment schedule.
-- The documents needed to complete the termination and refund.
+Despite our continued participation, site submissions, and follow-ups, we have not secured a suitable replacement location. We have already waited more than two years since the Graham issue.
 
-If TLE believes it has satisfied its Site Location Obligation, please identify
-the qualifying sites, presentation dates, and supporting lease or LOI documents.
+Given these circumstances, we are requesting a single payment of all remaining franchise fee and SDSC amounts held by TLE, rather than repayment over another 12 months. Please also confirm how the promised $10,000 marketing credit will be addressed as part of the resolution.
 
-Please respond within 10 business days so we can resolve this promptly and amicably.
+Please provide within five business days:
 
-Regards,
+- A final accounting showing payments received, the partial refund already issued, and the remaining balance.
+- The termination agreement and a firm date for completing it.
+- Confirmation of expedited approval and the earliest date for full payment of the remaining balance.
+
+We have been patient and cooperative throughout this process and would appreciate your help bringing it to a prompt, amicable conclusion.
+
+Thanks,
 Bharath Mysore
-Mysore Enterprises, Inc.
 
-DRAFT QUALIFICATIONS AND NEXT STEPS
+OPEN QUALIFICATIONS AND NEXT STEPS
 1. Confirm no replacement site has since been secured; user has not explicitly
    confirmed this after the May 2025 correspondence. Draft assumes it.
 2. Obtain/read signed March 2024 franchise and SDSC agreements, Washington rider,
    April 2024 addendum, and any partial-refund agreement or release.
 3. Verify exact original payment, refund amount/date, fee allocation and remaining balance.
 4. Evaluate each proposed site's contractual qualifications and written acceptances.
-5. Confirm whether any formal termination notice was already served; none known.
+5. Confirm whether any formal courier/certified-mail termination notice was served;
+   email requests are now verified but prescribed formal service remains unverified.
 6. Email draft alone may not constitute formal notice. Verify signed notice terms
    and consider counsel review before serving termination or signing broad release.
-7. User has authorized drafting and saving context, not sending the email or notice.
-   Obtain required explicit authorization before any external communication.
+7. User explicitly authorized and twice confirmed scheduling the exact email
+   reproduced above to David and Jacob, no CC or attachments, December 11 at
+   1:45 PM PST; scheduling completed successfully. This does not authorize
+   additional messages, edits, re-scheduling, formal notices or release execution.
+8. Verify actual scheduled-message delivery after 1:45 PM PST and track TLE's reply.
+   Do not re-send merely because the queued message is currently a draft.
+9. Review November 11 administrative-notice attachment before drawing conclusions
+   about its impact. Determine approval/addendum status and whether December 15's
+   estimated first installment is still expected; no payment receipt verified.
+10. No new legal research was performed for this checkpoint. FDD analysis above
+    remains a review of sample terms; signed 2024 agreements are still outstanding.
