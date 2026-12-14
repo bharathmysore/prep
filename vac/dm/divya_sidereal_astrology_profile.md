@@ -574,6 +574,65 @@ The apparent contradiction is central: from 30 October through 24 January, Jupit
 - Saturn turns direct on 10 December. Its direct cusp/ascendant-axis recrossing occurs 18 February; its 3rd aspect exactly reaches natal Mars around 4–5 March and natal Sun around 6 March. Read this as responsibility, authority scrutiny, and stamina pressure—not a medical or calamity prediction.
 - Jupiter enters Leo on 30 October, turns retrograde on 12 December, and returns to Cancer on 24 January. The return restores its 11th-house support from Virgo Lagna, though results still require work because it is 6th from the Moon.
 
+### 9 December 2026 update — Saturn direct, Jupiter retrograde, and the nodal sign change
+
+**Question and analysis date:** What is the combined impact on Divya of Saturn turning direct, Jupiter turning retrograde, and Rahu–Ketu changing signs? Analyzed on 9 December 2026 for well-being and the business fields `1/2/5/6/7/10/11/12`, using Everett/Bothell Pacific time. The natal Virgo Lagna remains primary for material delivery, the Aquarius Moon for lived experience, and the Scorpio Arudha Lagna only for public response.
+
+#### Verified Lahiri-sidereal timing
+
+| Change | Pacific timing and position | Convention |
+|---|---|---|
+| Saturn direct | **10 Dec 2026, about 3:31 PM PST**, near **Pisces 13°42′**, Uttara Bhadrapada | Swiss Ephemeris/Astrodienst station; Indian calendars label this 11 Dec because of the time-zone difference |
+| Jupiter retrograde | **12 Dec 2026, about 4:57 PM PST**, near **Leo 2°47′**, Magha | It returns to sidereal Cancer around noon PST on **24 Jan 2027** and remains retrograde until about **12 Apr 2027, 7:11 PM PDT** |
+| True Rahu/Ketu ingress | **25 Nov 2026, about 4:16 AM PST**: Rahu Aquarius → Capricorn; Ketu Leo → Cancer | This is the canonical convention in this profile |
+| Mean Rahu/Ketu ingress | **5 Dec 2026, about 9:02 AM PST** | Included only to explain the later date shown by many panchangas; as of 9 Dec both node conventions agree on the signs |
+
+The exact minute of a slow station can differ modestly by ephemeris and root-finding method; its interpretive effect is a multi-week concentration, not an instantaneous switch. Reproducibility anchors: [Astrodienst Saturn phenomena](https://www.astro.com/swisseph/saturn1600.pdf#page=35), [Swiss-Ephemeris-based Jupiter station table](https://omenme.com/retrograde/jupiter/2026), and [Lahiri true/mean node ingress table](https://astroscorpio.com/transits/rahu-ketu/2026).
+
+#### Parashara and reference-frame reading
+
+- **Saturn direct in Pisces:** Pisces is the 7th whole sign from Virgo, the 2nd from the Aquarius Moon, and the 5th from Scorpio AL. Vendors, contracts, customers, franchisor relationships, cash discipline, family security, and strategic growth start moving from review toward execution. Saturn remains in Divya's final Sade-sati phase; direct motion does **not** end Sade-sati or remove duty. Natal Saturn is exalted but owns both the 5th and 6th, so it can create durable strategy and resources through service, compliance, correction, and persistent work. D10 Saturn in the 2nd supports institutional durability, while D4 continues to show premises progress only after expense and correction.
+- **Jupiter retrograde in early Leo:** Leo is 12th from Virgo, 7th from the Moon, and 10th from AL. The material expression is continued startup cost, backstage work, revision, and the possibility of margin leakage; the Moon/AL frames can still bring partners, customers, advisers, and visibility. Retrograde motion is therefore better for revisiting pricing, packages, promotions, customer experience, working capital, and partnership terms than for assuming that visibility equals profit.
+- **Rahu Capricorn/Ketu Cancer:** From Virgo, Rahu moves `6 → 5` and Ketu `12 → 11`: less emphasis on merely fighting obstructions, more creative promotion and experimentation, but greater risk of speculative spending, over-promotion, and irregular gains. From the Aquarius Moon, Rahu moves `1 → 12` and Ketu `7 → 6`: some identity/emotional fog can ease, while sleep, private worry, expenses, staffing, and routine still need care. From Scorpio AL, Rahu moves `4 → 3` and Ketu `10 → 9`, favoring bolder local outreach and communication while making advisers, franchisor guidance, and public direction more selective.
+
+#### Bhava Chalit correction
+
+- Transit Saturn at Pisces 13°42′ is still **before the natal 7th cusp at Pisces 17°41′**, so it operates in the **6th Chalit bhava** until its direct cusp crossing around **18 Feb 2027**. December through mid-February therefore emphasizes staff routines, compliance, maintenance, disputes, workload, and operational correction more than effortless vendor/customer closure. The February crossing makes the contract/customer axis more explicit.
+- Early-Leo Jupiter remains in Divya's **11th Chalit bhava**, because her 12th cusp is Leo 17°22′. This preserves leads, networks, and customer support even while the whole-sign 12th warns that gains may be delayed, renegotiated, or recycled into the business.
+- Rahu in Capricorn and Ketu in Cancer occupy the 5th and 11th Chalit bhavas respectively. Creative campaigns can generate attention, but collected cash, repeat visits, contribution margin, and channel attribution are better measures than crowds or social engagement.
+
+#### KP and BNN reconciliation
+
+The relevant KP promise houses for business income and career are `2/6/10/11`, with `8/12` showing restructuring, capital use, risk, and leakage. Mercury, the active mahadasha lord, owns `1/10` and occupies Chalit 8; Saturn, the active antardasha and pratyantardasha lord, is in Mars's star/Venus's sub, occupies Chalit 1, owns `5/6`, and connects both pressure and result houses. Natal Jupiter is the 11th-cusp sub-lord, so Jupiter's retrograde does not cancel gains; it makes delivery dependent on advisers, customers, partners, service execution, and a corrected revenue mechanism. Saturn's direct crossing of the Mercury-ruled Revati 7th cusp in February is stronger KP confirmation for formal vendor/customer/contract outcomes than the December station alone.
+
+The BNN chains converge on Saturn:
+
+- `Saturn → Venus → Moon → Saturn`
+- `Jupiter → Mars/Sun → Venus → Moon → Saturn`
+- `Mercury → Mars/Sun → Venus → Moon → Saturn`
+- Rahu in Saturn's Capricorn and Ketu in Moon's Cancer both feed the same money–profession–customer–routine loop.
+
+The shared instruction is **standardize, measure, correct, then scale**. Saturn direct moves the loop outward; Jupiter retrograde repeats and corrects the leadership, cost, premises, and customer chain; the nodes amplify experimentation while pruning unproductive channels.
+
+#### Dasha, store overlay, and practical windows
+
+On 9 December the approximate period is **Mercury/Saturn/Saturn/Sun** through about 15 December, with roughly one-day boundary uncertainty. The Sun fine period emphasizes authorities, leadership, policies, formal decisions, and expenditure; it also rules the Leo sign where Jupiter stations, so the Jupiter review is especially relevant now. The 13 November store-opening chart places Saturn in its 11th and Jupiter in its stressed Leo premises cluster: Saturn direct favors gradual gains through repeatable systems, while Jupiter retrograde requires close control of equipment, room resets, breakage, safety, insurance, maintenance, and premises cost. The node shift moves more emphasis toward training, waivers/policies, local promotion, franchisor guidance, and staff scripts.
+
+| Window | Best use and caution |
+|---|---|
+| 10–15 Dec | Formal decisions, SOP approval, vendor accountability, pricing controls, and authority discussions; movement may first appear as more work. |
+| 15–28 Dec | Daily operations, customers, staff, and emotional fluctuation dominate; protect sleep and recovery. |
+| 28 Dec–6 Jan | Higher urgency and conflict risk; avoid rushed scaling and unnecessary escalation. |
+| 6–24 Jan | Test inventive promotion with capped budgets and measurable conversion; do not treat a traffic spike as proven profitability. |
+| 24 Jan onward | Jupiter's return to Cancer restores whole-sign 11th-house support from Virgo, though it remains 6th from the Moon and still requires operational work. |
+| 29 Jan–8 Feb | Cleanest combined near-term window for advisers, customer programs, agreements, and measured financial improvement. |
+| 9 Feb–3 Mar | Mercury retrograde: audit POS, bookings, waivers, payroll, invoices, and marketing attribution. |
+| Around 18 Feb | Saturn's direct crossing of the natal 7th cusp concentrates contract, vendor, and customer accountability. |
+| 4–10 Mar | Heavier authority, rework, and stamina pressure; stabilize rather than expand. |
+| After about 19 Mar | Better diplomacy, customer response, and financial stabilization under the Venus fine period. |
+
+**Graded conclusion:** Saturn direct is **moderately constructive but work-heavy**; Jupiter retrograde is **mixed and corrective**; the nodal shift is **mixed-positive for emotional separation and marketing initiative, but demanding for sleep, expenses, and consistency of gains**. Combined support is **moderate**, improving most clearly from late January into early February if actual unit economics and operating controls confirm it. This is a traditional symbolic planning framework, not a financial or medical prediction.
+
 ### Four-method reconciliation
 
 - **Parashara and vargas:** D1 Mercury as 1st/10th lord in the 8th makes transformation and correction the route to career progress. Exalted Saturn in the 2nd supports durable resources but brings 6th-house duty. D10 remains constructive—Moon–Jupiter in its ascendant, Sun–Mars in its 10th, and Saturn in its 2nd—while D4 shows premises gains after corrections and expenditure. D6/D30 support disciplined maintenance and timely professional help; they do not diagnose illness.
@@ -1509,6 +1568,7 @@ Append new entries chronologically. A status snapshot is not the same as a compl
 | Reported 28 Nov 2026; planned ceremony scope confirmed | The intended store ceremony is **non-homa Ganapati, Vastu, and Ashta Lakshmi pooja**. | User-supplied ceremony-plan clarification | Planned, not completed. This supersedes the earlier assumption that Navagraha Shanti was a required component. The exact ceremony date remains unconfirmed. The non-homa format removes the fire-ritual/Agnivasa issue but does not remove the other Panchanga or election-chart cautions; venue safety rules still govern lamps, incense, camphor, smoke, wiring, egress, and occupancy. |
 | Reported 28 Nov 2026; ceremony flame/smoke feasibility update | The user reports that diya, camphor, incense, and an oil lamp can be used for the planned non-homa store ceremony. | User-supplied feasibility/permission statement; official Everett open-flame guidance checked 28 Nov 2026 | Planned use, not a completed event. The authorizing party, written landlord/insurer approval, Fire Marshal determination or permit, alarm-monitoring coordination, device specifications, and actual use remain unreported. Oil lamps are explicitly treated as open-flame devices by Everett; camphor/incense are prudently treated as flame/ember/smoke sources pending Fire Marshal confirmation. The report does not authorize disabling detectors or obstructing egress. |
 | Reported 29 Nov 2026; proposed for 30 Nov 2026 at 11:30 AM PST | An 11:30 AM formal start is being evaluated for the non-homa Ganapati, Vastu, and Ashta Lakshmi pooja. | User-supplied candidate time; analysis derived from the saved Lahiri election, local panchanga, Bhava Chalit, KP, BNN, dasha/transits, and the confirmed store-opening chart | Candidate only, not confirmed or completed. The time is not recommended because it falls in Yamaganda after Ashtami begins and has a weaker event chart. A ceremony truthfully begun at 10:24 may continue through 11:30; otherwise use the lower-ranked 2:42 PM same-day fallback or select another date. |
+| Analyzed 9 Dec 2026; transit events on 25 Nov, 10 Dec, and 12 Dec 2026 PST | Divya requested the combined impact of Rahu–Ketu moving to Capricorn–Cancer, Saturn stationing direct in Pisces, and Jupiter stationing retrograde in Leo. Under the profile's true-node convention, the nodal ingress occurred 25 Nov at about 4:16 AM PST; Saturn's station is 10 Dec at about 3:31 PM; Jupiter's station is 12 Dec at about 4:57 PM. | User-requested transit analysis; timing verified against Astrodienst/Swiss-Ephemeris station tables and a Lahiri true/mean-node ingress table | The nodal sign change is a completed astronomical event; the two stations are scheduled astronomical events as of the analysis date, not reported personal or business outcomes. Overall reading: moderately constructive but work-heavy Saturn, corrective Jupiter, and a mixed node shift favoring measured marketing and pruning while requiring expense, sleep, and gain-consistency controls. |
 
 ## 16. How to use this profile for later questions
 
@@ -1517,6 +1577,134 @@ For a future reading, follow the full standing analysis contract near the beginn
 No response may claim that dasha or transit alone creates an event absent from the natal promise. Ask for dated life events before attempting birth-time rectification or narrow timing, and express outcomes as favorable, mixed, or demanding windows with practical decision criteria—never as certainties.
 
 Useful future inputs include dated education milestones, career changes, promotions, marriage/relationship milestones, relocations, major property transactions, and major financial changes. Sensitive medical events should not be used to make unsupported health forecasts.
+
+### Full December 2026 reading — recorded 9 December 2026
+
+This reading uses Divya's Virgo Lagna, Aquarius Moon, Scorpio Arudha Lagna, natal Bhava Chalit cusps, KP tables, BNN chains, and the approximate Vimshottari sequence `Mercury/Saturn/Saturn`. It is a traditional interpretive framework, not a scientific forecast or a substitute for financial, legal, operational, or medical advice.
+
+#### Verified Lahiri transit frame
+
+- Under this profile's **true-node** convention, Rahu entered Capricorn and Ketu entered Cancer on **25 November 2026 at about 4:16 AM PST**. Calendars using the mean node place the ingress near 5 December; this convention difference explains the conflicting published dates.
+- Saturn stations direct at approximately **13°42′ Pisces** on **10 December at about 3:31 PM PST**.
+- Jupiter stations retrograde at approximately **2°47′ Leo** on **12 December at about 4:57 PM PST**.
+- The Sun moves from Scorpio to Sagittarius around **15 December**; Mercury moves from Libra to Scorpio around 2 December and from Scorpio to Sagittarius around 21 December. Venus remains in its own sign Libra throughout December. Mars remains in Leo, moving from about 7°36′ to 15°29′.
+
+At **12:00 PM PST on 9 December 2026**, the only classical Vedic navagraha in Pisces is **Saturn at approximately 13°41′–13°42′ Pisces**, Uttara Bhadrapada pada 4, still technically retrograde and nearly stationary. Saturn begins December near 13°47′ Pisces retrograde and ends near 14°02′ Pisces direct. Modern outer-planet tables also place Neptune near 7°23′ Pisces, but Neptune is excluded from the agreed Parashara, KP, and BNN analysis. Divya's natal Pisces sign is empty; this Saturn placement is a transit.
+
+#### Dasha and monthly rhythm
+
+Divya remains in approximate **Mercury/Saturn/Saturn** until 19 February 2027. Mercury rules the Virgo ascendant and 10th house but occupies the natal and Chalit 8th; the period therefore links identity and career to correction, shared capital, insurance, tax, risk, research, and business transformation. Exalted natal Saturn supports endurance and durable finances, but its 6th-house lordship adds staff, service, disputes, repetitive work, and accountability. This is a system-building period rather than an instant-expansion period.
+
+The fourth-level sequence, with about ±1 day boundary uncertainty, is:
+
+- **Venus through about 7 December:** diplomacy, pricing, vendor reconciliation, branding, goodwill, and financial organization. Transit Venus in own-sign Libra supports these themes.
+- **Sun about 7–15 December:** owner decisions, authorities, franchisor/vendor accountability, policy, and formal action. Saturn's direct station and Jupiter's retrograde station make 10–13 December a pivot, but not a clean overnight breakthrough.
+- **Moon about 15–28 December:** employees, customers, daily workload, service quality, emotional variability, and fluctuating receipts. Judge the business through multi-day metrics rather than one busy or quiet day.
+- **Mars from about 28 December:** decisive execution, repairs, technical action, and escalation potential. Avoid rushed purchases, arguments, unsafe shortcuts, or aggressive expansion.
+
+#### Parashara and Bhava Chalit
+
+- **Saturn:** Pisces is 7th from Virgo Lagna and 2nd from the Aquarius Moon, emphasizing contracts, spouse/partners, vendors, clients, speech, family security, and money. However, 13°42′ Pisces is still before Divya's 7th cusp at Pisces 17°41′, so Saturn remains in the **6th Bhava Chalit** during December. Its direct motion therefore delivers first through staff, routines, service, compliance, correction, and dispute resolution—not effortless partnership gains. It also maintains the final sign-based phase of Sade-sati.
+- **Jupiter:** Leo is 12th from Virgo and 7th from the Moon, bringing expense, investment, behind-the-scenes work, partners, advisers, and customers into review. Yet Jupiter at 2°–3° Leo remains in the **11th Bhava Chalit**, so returning customers, referrals, networks, or partner help can improve gross activity even while net profit remains constrained by expense. Retrograde motion favors renegotiation and correction rather than assuming expansion.
+- **Mars:** Mars in Leo is likewise 12th by whole sign but remains in the **11th Bhava Chalit** through December. This can produce intense team/network activity and sales effort together with advertising, repair, payroll, or other outflow. Channel it into measured execution and safety controls.
+- **Rahu–Ketu:** Rahu in Capricorn activates the 5th from Virgo and 12th from the Moon, supporting technology, entertainment, creative promotion, and experimentation, but increasing speculative-spending and sleep/mental-overload risk. Ketu in Cancer activates the 11th from Virgo and 6th from the Moon: gains and networks can be selective or uneven, while low-value promotions, unreliable contacts, and operational obstacles can be pruned.
+- **Venus:** Venus in own-sign Libra is 2nd from Virgo and 9th from the Moon, the month's clearest supportive background for pricing, customer diplomacy, reputation, family/business resources, and goodwill. It improves the quality of commercial decisions but does not cancel Jupiter/Mars expenditure or guarantee profit.
+
+#### KP, BNN, and Arudha reconciliation
+
+- **KP:** The `Mercury/Saturn/Saturn` combination activates approximately `1/2/6/8/10` more strongly than a clean `2/10/11` profit pattern. Mercury is Venus-star/Ketu-sub in the 8th Chalit; Saturn is Mars-star/Venus-sub and shifts to the natal 1st Chalit. This favors documented procedures, payroll and cash control, insurance, corrections, service delivery, and personal accountability. Saturn's station is a timing trigger only; it cannot create revenue without the relevant promise and operating results.
+- **BNN:** Mercury's chain runs through `Mars/Sun → Venus → Moon → Saturn`; Jupiter and Saturn also feed the Venus–Moon–Saturn resource/service loop. Transit Saturn in Jupiter's Pisces, Jupiter in the Sun's Leo, Rahu in Saturn's Capricorn, Ketu in the Moon's Cancer, and Venus strong in its own Libra make December a closed chain of owner action, commercial goodwill, customer service, expenses, and disciplined resources. The constructive expression is repeatable systems and controlled cost; the difficult expression is overextension and emotional fatigue.
+- **Arudha Lagna:** From Scorpio AL, Jupiter in Leo is 10th, so public image and career/business direction are visible but being reviewed. Rahu in Capricorn is 3rd from AL, favoring persistent local outreach, social media, technology, and repeated messaging. Ketu in Cancer is 9th from AL, so franchisor, mentor, or adviser guidance should be verified rather than accepted solely on authority.
+
+#### December outcome by life area
+
+- **Career and authority — about 6/10:** Increased accountability and visible decision-making are more likely than an easy promotion or sudden recognition. Good month for setting policy, resolving ownership, documenting responsibilities, and strengthening professional credibility.
+- **Franchise operations — about 6/10:** Saturn direct can improve vendor/staff accountability after mid-month. Rahu supports creative local/digital marketing, especially relevant to an entertainment business, but Ketu can make gains uneven. Track booking conversion, labor utilization, refunds, repeat visits, reviews, and safety incidents.
+- **Cash flow and net profitability — about 4.5–5/10:** Gross activity may improve through Chalit 11th-house Jupiter/Mars and strong Venus, but expenses, early-stage inefficiency, payroll, promotion, repairs, and vendor obligations can absorb gains. December is better for discovering the true break-even model than for assuming stable owner income.
+- **Well-being and general life — about 4.5–5/10:** The final Sade-sati phase, Rahu 12th from the Moon, and Jupiter/Mars 12th from Lagna can correlate symbolically with fatigue, sleep disruption, worry, or feeling that effort exceeds reward. Protect rest, delegate, keep a predictable routine, and seek qualified care for persistent symptoms rather than attributing them to astrology.
+
+#### Practical conclusion
+
+December is **mixed-to-moderately constructive for stabilization, but weak for rapid profit or aggressive scaling**. Use it to establish weekly cash-flow reporting, written vendor terms, labor scheduling, pricing tests, customer follow-up, local digital marketing, and safety/maintenance controls. Do not treat Saturn's direct station as a switch that instantly removes delays, and do not interpret Jupiter retrograde as automatic loss. Together they favor moving corrected structures forward while revisiting assumptions. Avoid speculative investment or a second-location commitment until the Everett store demonstrates repeatable demand, contribution margin, and adequate working capital.
+
+Transit references: [Astrodienst 2026 Lahiri ephemeris](https://www.astro.com/swisseph/slae/2000/slae_2026d.pdf#page=13) and [December 2026 Lahiri event table](https://jagannathhora.com/vedic-planetary-positions-december-2026/).
+
+## 16A. Calendar 2027 — income, franchise profit, and well-being
+
+**Question recorded 12 December 2026:** How will 2027 be for Divya's income, business profit, and health? This is a prospective traditional reading for 1 January–31 December 2027, not a report of outcomes. No new sales, profit, cash-flow, owner-pay, symptom, diagnosis, or treatment data were supplied. iSMASH Everett is already operating, with user-confirmed commencement on 13 November 2026 at 5:30 PM PST; earlier not-yet-open scenarios are historical, not the current status.
+
+**Overall traditional judgment:** moderate for earned income and commercial development; mixed for retained business profit; demanding for workload and self-management. The year favors learning to operate a durable business more than effortless wealth or rapid multi-location expansion. Astrology cannot establish a profit amount, probability, percentage income change, disease, or medical prognosis. Earlier symbolic income bands, including the saved 2027 `+3% to +12%` range, and ten-point grades have no empirical calibration and must not be used as financial forecasts or probabilities. They are retained only as historical interpretation.
+
+### Verified timing basis — Pacific calendar dates
+
+Dates below were checked using existing local PySwisseph 2.10.3.2 / Swiss Ephemeris 2.10.03, Moshier engine, `SIDM_LAHIRI`, `FLG_MOSEPH | FLG_SIDEREAL | FLG_SPEED`, true nodes, and `America/Los_Angeles`. Numerical roots locate sign/cusp crossings and zero longitudinal speed. Published station clocks often use tropical rather than sidereal zero speed and can differ by minutes; day-level timing is sufficient for this annual interpretation. India calendars can also show the following date because of timezone conversion.
+
+| Transit | Pacific dates in 2027 | Virgo Lagna / Aquarius Moon / Scorpio AL |
+|---|---|---|
+| Jupiter in Leo, retrograde | Through 24 January | `12 / 7 / 10`: cost versus customers, advisers, and public visibility. |
+| Jupiter in Cancer, exalted by sign | 24 January–25 June; direct from 12 April | `11 / 6 / 9`: gains, referrals, and counsel alongside staff/service workload. Jupiter shares Cancer with Ketu by sign; selective gains and leakage remain possible. |
+| Jupiter in Leo, direct | 25 June–26 November | `12 / 7 / 10`: customer reach and public activity can improve while expenditure and reinvestment absorb receipts. |
+| Jupiter in Virgo | From 26 November | `1 / 8 / 11`: personal repositioning and visibility; shared finance and uncertainty remain important. Not an automatic profit or health improvement. |
+| Saturn in Pisces | Through 2 June; again from 19 October | `7 / 2 / 5`: contracts, customers, family/business resources, and the final Sade-sati stage. |
+| Saturn in Aries | 2 June–19 October | `8 / 3 / 6`: temporary Sade-sati break, but 8th-house restructuring from Lagna and ongoing operational effort. Not uniformly easy. |
+| Saturn retrograde / direct | Retrograde from 9 August; direct from 23 December | Revisit obligations and systems; stations alone do not guarantee an outcome. |
+| Rahu Capricorn / Ketu Cancer | Throughout 2027 | Lagna `5 / 11`; Moon `12 / 6`; AL `3 / 9`. Creative promotion, selective networks, expense control, and verification of adviser claims. |
+| Mars retrograde | 10 January–1 April, moving Leo back into Cancer | Review equipment, repairs, execution, and marketing spend; retrograde motion is not itself a prediction of accident or loss. |
+
+Saturn's temporary Sade-sati break is **2 June–19 October 2027 PDT**. The final exit remains approximately **23 February 2028**, not the end of 2027. Jupiter does not begin another retrograde during calendar 2027; its early-year retrograde began in December 2026 and its next begins in January 2028.
+
+### Vimshottari sequence
+
+Mercury mahadasha / Saturn antardasha continues throughout 2027. Approximate pratyantardasha boundaries follow the saved calculation and may differ by about one day across conventions:
+
+| Period | Approximate 2027 interval | Income / operating emphasis |
+|---|---|---|
+| Mercury/Saturn/Saturn | 1 January–19 February | Accountability, correction, reserve protection, staffing, and carrying the early operating burden. |
+| Mercury/Saturn/Mercury | 19 February–8 July | Bookings/POS, contracts, data, sales communication, accounting, and decisions. Mercury's natal 8th placement retains restructuring and shared-capital conditions. |
+| Mercury/Saturn/Ketu | 8 July–4 September | Simplification, pruning low-return work, verifying incomplete information, and controlling leakage. Not the cleanest aggressive-scaling interval. |
+| Mercury/Saturn/Venus | From 4 September through year-end | Comparatively supportive for customers, pricing, partnerships, reputation, and professional monetization. Venus's strength improves commercial opportunity; it does not guarantee net profit. |
+
+### Four-method and varga reconciliation
+
+**Parashara:** Money/career houses are `2/6/10/11`, customers/contracts `7`, premises `4`, and capital/leakage `8/12`. Natal 2nd/9th lord Venus in the 11th, Jupiter's aspect to Venus, and exalted 5th/6th lord Saturn in the 2nd support earned accumulation through service and discipline. Mercury, lord of `1/10`, occupies the 8th, keeping tax, insurance, shared funding, transformation, and risk central. D2's concentration does not quantify wealth; D4 Mercury in 11 with Saturn in 8/Jupiter in 12 mixes planned asset gains and expense. D10 Moon–Jupiter rising, Saturn in 2, and Venus in 7 support customer-facing responsibility. However, D10 Mars is debilitated in Cancer in the 10th, and natal Mars is tightly combust: the Sun–Mars pattern is not unqualified executive strength. D10 Moon in Lagna may satisfy cancellation criteria in some traditions, but must not erase execution pressure or be turned into a financial guarantee.
+
+**Bhava Chalit:** Natal Venus shifts `11 → 10`, Saturn `2 → 1`, Jupiter `3 → 2`, Rahu `10 → 9`, and Ketu `4 → 3`; Mercury stays in 8. Income therefore delivers through profession, personal discipline, counsel/counterparties, and communication rather than effortless gains. Applying the profile's fixed natal Placidus-cusp convention to transits: Saturn crosses the natal 7th cusp near **18 February**, moving from Chalit 6 to 7 and remaining in 7 for the rest of 2027, even during whole-sign Aries/8. Jupiter remains in Chalit 11 until crossing Leo 17°22′ near **18 September**, then operates in Chalit 12 for the rest of the year, including its early-Virgo phase. These are derived transit overlays, not changes to the natal chart. They temper claims that all of September–December is the strongest retained-profit period.
+
+**KP:** The 2nd-cusp sub-lord Sun works through Moon-star `6/11` but itself owns 12, joining receipts and outgo. The 6th/10th-cusp sub-lord Venus works through Saturn-star `1/5/6`, while Venus itself supplies `2/9/10`. The 11th-cusp sub-lord Jupiter works through Saturn-star `1/5/6`, its own `2/4/7`, and Moon-sub `6/11`: gains depend on customers/counterparties, premises, service, and follow-through. Active Mercury has Venus-star `2/9/10` plus self `1/8/10`; Saturn has Mars-star `3/8/9`, self `1/5/6`, and Venus-sub `2/9/10`. Their principal star/self sets do not supply a clean direct 11. Venus is a natal Chalit 10 occupant, not a direct KP 11 occupant. The result is a mixed earned-income pattern, not proof of either failure or automatic profitability. No horary number, exact ruling-planet judgment, or revenue evidence has been supplied, so an exact break-even date is **pending**, not established.
+
+**BNN:** `Mercury → Mars/Sun → Venus → Moon → Saturn → Venus` and `Jupiter → Mars/Sun → Venus → Moon → Saturn` make commercial results dependent on decisive execution, customer appeal, service, and disciplined resources. Saturn's Karma loop is `Saturn → Venus → Moon → Saturn`. Jupiter in Cancer activates natal Venus by sign and the water-sign relationship to natal Jupiter; Ketu in the same sign adds selectivity rather than cancelling every gain. Jupiter in Leo routes through the Sun and Venus chain, linking publicity/leadership with expenditure. Rahu in Saturn's Capricorn and Ketu in the Moon's Cancer feed the same resource/service loop. From Scorpio AL, Jupiter moves `10 → 9 → 10 → 11`; public progress can be stronger than retained cash.
+
+**Annual-chart corroboration:** The saved 2026–27 Tithi Pravesha applies until 28 May; the 2027–28 return then emphasizes customers, premises, visible execution, and financial review. The canonical 2027 annual ascendant is extremely near the Taurus/Gemini boundary, so its whole-sign lordships are not a high-confidence independent timing tool. The more stable Bothell overlay supports commercial activity but retains 8th/12th-house capital and expenditure conditions. Annual symbolism does not override natal KP limits or actual accounts.
+
+### Useful phases, not promised outcomes
+
+| Window | Traditional income / profit interpretation | Practical focus |
+|---|---|---|
+| January–mid-April | Mixed and review-heavy. Jupiter returns to Cancer on 24 January, but Jupiter and Mars remain retrograde until April. Support improves in stages rather than at one instant. | Reconcile costs and vendor balances, fix operating bottlenecks, measure promotions, and protect working capital. |
+| Mid-April–May, extending conditionally into early June | The clearest broad gain-oriented interval: Jupiter direct in Cancer/11th, Mercury PD, and Mars direct. Cancer is still 6th from Moon and contains Ketu, so this is not effortless. | Work toward repeat bookings, corporate/group demand, better pricing and margins. Test operating break-even against actual figures. |
+| June–early September | Mixed. Saturn's temporary Sade-sati exit can ease one Moon-based layer, but Saturn is 8th from Lagna, Jupiter moves to 12th, and Ketu PD begins in July. | Avoid extrapolating sales into profit; simplify, retain reserves, scrutinize capex/financing, and delegate sustainably. |
+| 4 September–early October | Comparatively constructive for customers, sales, partnerships, and commercial confidence under Venus PD. Jupiter's mid-September Chalit 11→12 shift keeps retained profit mixed. | Improve conversion, packages, repeat visits, local marketing, and labor productivity; do not assume a second site is funded. |
+| October–December | Continued Venus support, but renewed Saturn/Pisces obligations, Jupiter in Chalit 12, and late-November 8th-from-Moon Jupiter require financial discipline. | Contracts, cash collection, debt/tax/insurance planning, cost attribution, and reserves. Favor proven margins over rapid scaling. |
+
+### Income and profit — what can and cannot be concluded
+
+**Personal income:** moderate traditional support for gradual earned improvement, especially when Mercury/Venus themes are executed well. There is no salary, employment, or owner-pay baseline here, so neither job-income continuity nor any dollar/percentage increase can be forecast responsibly. Divya's personal cash income is salary/fees plus actual owner compensation or distributions, not the store's gross bookings or Bharath's capital contributions.
+
+**Business profit:** mixed but workable traditional symbolism. The chart supports customers, enterprise, service, and earned revenue more clearly than clean retained cash. Positive operating months may be achievable, but their timing and full-year profitability cannot be established from astrology. A profitable month also does not prove recovery of build-out investment or cash available after debt service, taxes, capex, and reserves. 2027 has many more trading months than the November–December 2026 launch period; a large store-sales YoY percentage alone would not prove stronger margins or higher personal income.
+
+For an evidence-based forecast, obtain monthly sales/collections, contribution margin, labor and occupancy costs, royalties/marketing fees, insurance, other overhead, debt service, tax provision, remaining one-time obligations, and working capital. Use a monthly P&L and a separate cash-flow forecast. The SBA recommends financial projections and break-even analysis built from actual costs and sales assumptions. No expansion or borrowing decision should rest on this astrology reading.
+
+### Health and well-being — non-diagnostic boundary
+
+The chart cannot determine whether Divya will be healthy, diagnose an illness, exclude a serious condition, or identify a safe medical-treatment date. Symbolically, natal Moon in 6, Mercury in 8, and the Saturn period favor workload management, rest, sustainable routines, and asking for support rather than pushing through every obligation. D6/D30 are secondary, birth-time-sensitive symbolic lenses: their Saturn-in-Aries placements caution against treating natal D1 exaltation as blanket protection, but are **not medical risk measurements**.
+
+The June–October Sade-sati break is not a medical recovery forecast; the October return is not a prediction of illness. Schedule routine preventive care based on age/history and clinician advice, protect sleep and recovery, share business responsibilities, and seek professional help if persistent low mood, anxiety, sleep trouble, or other symptoms affect daily functioning. The previously reported sadness in September 2026 is historical and is not assumed to be her current state. No treatment, fast, gemstone, or ritual is prescribed as a substitute for care.
+
+### Reconciled bottom line
+
+2027 is best described as **earned improvement with uneven retained cash and a need for sustainable workload**, not an assured windfall or an assured loss. Mid-April–May is the clearest broad gain-oriented phase; September–early October is comparatively constructive for customer-facing monetization. July–early September and the later-year expense/obligation pattern call for caution, not fatalism. The success criterion is repeatable positive cash generation and personal well-being, not astrology scores or an increase in gross sales alone.
+
+References checked 12 December 2026: [Swiss Ephemeris calculation documentation](https://www.astro.com/swisseph/swephprg.htm); [Astrodienst Jupiter phenomena](https://www.astro.com/swisseph/jupiter1600.pdf#page=36); [Astrodienst Saturn phenomena](https://www.astro.com/swisseph/saturn1600.pdf#page=35); [Drik Panchang Jupiter ingress dates, India timezone](https://www.drikpanchang.com/planet/transit/guru-transit-date-time.html?year=2027); [SBA business plans and break-even analysis](https://www.sba.gov/counseling/plan-your-business/); [NIMH stress guidance](https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet). Sidereal ingress/cusp dates above are local calculations, not direct quotations of tropical ephemeris signs or clocks.
 
 ## 17. Reproducibility and references
 
@@ -1530,4 +1718,4 @@ Interpretations use common Parashari whole-sign, graha-aspect, varga, and Vimsho
 
 ---
 
-Generated on 8 July 2026; last materially updated 29 November 2026. Recalculate if the recorded birth time or birthplace changes.
+Generated on 8 July 2026; last materially updated 12 December 2026. Recalculate if the recorded birth time or birthplace changes.

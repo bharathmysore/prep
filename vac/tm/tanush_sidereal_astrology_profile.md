@@ -1113,3 +1113,169 @@ Use **Saturday, November 14, 2026, 8:30–8:40 AM PST in Bothell** for the final
 This timing is a traditional symbolic preference, not scientific evidence or a guarantee of admission, direct entry to the desired subject, scholarship, or long-term fit. Academic preparation, essays, prerequisites, institutional capacity, cost and official rules determine the real outcome. At many U.S. institutions, “pre-med” is an advising track rather than an undergraduate major, so the actual major and any direct-admit process must be checked for the specific college.
 
 **References:** [Seattle Lahiri panchang for November 14](https://thetelugucalendar.com/panchangam/2026/seattle/november/14/); [Seattle Choghadiya for November 14](https://panchangtime.com/choghadiya/seattle?date=2026-11-14); [Astrodienst 2026 Lahiri ephemeris](https://www.astro.com/swisseph/slae/2000/slae_2026d.pdf); [Lahiri November transit stations](https://jagannathhora.com/vedic-planetary-positions-november-2026/).
+
+## 29. December 2026 Transit Pivot — Saturn Direct, Jupiter Retrograde, Rahu–Ketu Ingress
+
+### 1. Question and relevant houses/factors
+
+The question asks how three near-simultaneous Lahiri-sidereal changes affect Tanush: mean Rahu entering Capricorn and Ketu entering Cancer, Saturn stationing direct in Pisces, and Jupiter stationing retrograde in Leo. For the supplied Aries ascendant these activate houses 10/4, 12, and 5 respectively, with aspects and rulerships connecting houses 1/2/4/5/6/9/10/11/12. From the natal Libra Moon they operate through houses 4/10, 6, and 11. The principal topics are college and merit (5/9), competition and results (6/11), career/status (10), home/relocation (4/12), finances (2/8/12), and wellbeing/routine (6/12).
+
+Working Lahiri timing in Bothell is:
+
+- **Mean Rahu–Ketu ingress:** December 5, 2026 at approximately 9:02 AM PST; Rahu Aquarius→Capricorn and Ketu Leo→Cancer. The true-node convention gives November 25 at approximately 4:16 AM PST. This profile uses mean nodes, so December 5 is the continuity date.
+- **Saturn direct:** December 10, 2026 at approximately **3:31 PM PST**, near 13°42′ Pisces, using the exact Astrodienst UT phenomena table. Rounded Indian Lahiri tables label the same station December 11 at about 06:00 IST.
+- **Jupiter retrograde:** December 12, 2026 in the late afternoon PST, near 2°47′ Leo/Magha 1. Astrodienst's phenomena table gives about 4:57 PM PST; some Lahiri Vedic tables round nearer 4:30 PM.
+
+### 2. Parāśara
+
+**Saturn direct in Pisces:** Saturn is Tanush's 10th/11th lord in the natal 12th sign. Direct motion does not make the transit instantly benefic; it converts an internal review into slow external movement involving institutions, tuition, residence, paperwork, sleep and separation from familiar routines. Saturn aspects natal Taurus, Virgo and Sagittarius, pressing family finances, competitive discipline and higher education. From the Libra Moon it is in the 6th, which can help sustained effort and overcoming obstacles while increasing pressure and fatigue.
+
+**Jupiter retrograde in Leo:** Jupiter is Tanush's 9th/12th lord transiting the natal 5th sign and aspecting Sagittarius, Aquarius and Aries. Its support for merit, university, gains and identity remains, but retrograde motion favors reconsidering the college list, intended major, scholarship strategy and the meaning of prestige. A revised preference, second review, waitlist movement or delayed clarity is more consistent than a perfectly linear result. Jupiter re-enters Cancer retrograde on January 24, 2027 in Bothell (January 25 IST), bringing the local-versus-away, housing and family decision further forward.
+
+**Rahu in Capricorn/Ketu in Cancer:** the nodes have entered Tanush's natal nodal signs, opening a sign-level nodal-return chapter across the natal 10th–4th axis. Rahu in the 10th intensifies ambition, institutional status and desire for a visible result; Ketu in the 4th reduces attachment to the present home routine and permits dormitory life or greater independence. The exact degree return to natal Rahu 18°52′/Ketu 18°52′ occurs only around early July 2027 under the mean-node convention, so the December ingress opens the process rather than completing it.
+
+### 3. Bhava Chalit
+
+**Bhava Chalit verdict pending—verified Lahiri-sidereal Placidus cusp table unavailable.**
+
+The separately calculated Tithi Pravesha Chalit overlay is still useful but not a substitute for verified natal cusps: Mars–Jupiter shift into the annual 12th, Saturn remains near the annual 8th, Rahu operates in the annual 6th and Ketu in the annual 12th. This reinforces competitive admissions, tuition/aid restructuring, institutional residence and time away from home. It cannot identify a college, major or state.
+
+### 4. KP
+
+**KP verdict pending—required cusp data unavailable.**
+
+The sign transits stimulate the requested 4/9/11 admission and 6/11 competition zones, but they cannot certify admission, scholarship, the preferred subject or relocation without verified natal cusp sub-lords and ruling-planet timing.
+
+### 5. BNN
+
+Jupiter as **Jīva** retrogrades in the natal 5th sign, making Tanush revisit merit, identity and subject choice while maintaining a 1–5–9 trinal flow to natal Sagittarius and Aries. Saturn as **Karma** turns direct in Jupiter's Pisces and transfers pressure into concrete plans, deadlines, financing and institutional requirements. Mercury as **Intellect** is the active pratyantardasha lord and must execute applications, correspondence and comparisons accurately; its natal deep combustion and 8th-house placement can produce anxiety, revision and hidden-detail risk.
+
+The BNN synthesis is: **Jīva revises the educational goal; Karma makes it practical; Intellect must execute it accurately.**
+
+### 6. Dasha
+
+Tanush remains in **Saturn–Venus–Mercury** until approximately February 19, 2027. The direct station of the mahadasha lord therefore matters more than a generic transit: Saturn pushes credentials and delayed gains toward formal action; Venus ties resources to higher education; Mercury handles applications and decisions.
+
+From approximately **February 19–April 27, 2027**, Saturn–Venus–Ketu activates the new nodal 4th–10th axis during the principal admission-decision season. It can coincide with a changed first choice, a less conventional offer, waitlist movement, housing/relocation decisions or detachment from an initially prestigious preference. Saturn–Sun begins around April 27, close to the expected commitment period, shifting emphasis to identity, authority and the final declared direction.
+
+### 7. Transit and Tithi Pravesha
+
+The transit pivot occurs immediately after the working Tithi Pravesha on December 7, 2026. The annual birthplace chart is robustly Leo rising: Jupiter–Mars occupy the whole-sign 1st, Saturn the 8th, Rahu the 6th and Ketu the 12th. Jupiter's retrograde therefore reopens identity and subject choice; Saturn direct slowly moves financial, administrative or hidden decision factors; Rahu in the annual 6th can support competition but amplifies stress; Ketu in the 12th increases expenses, institutional separation and the possibility of living away.
+
+Practical effects by area:
+
+- **College/studies:** progress is supported, but through review, staged decisions and disciplined follow-up rather than a guaranteed straight-line acceptance.
+- **Major/career:** medicine, science, research and specialized technical paths remain symbolically compatible; avoid locking into a major purely for prestige, and remember that pre-med is often an advising track rather than a major.
+- **Finance:** compare written net-cost and aid packages. Rahu in the 10th can tempt overpayment for name recognition, while Saturn/annual 8th–12th themes make tuition, debt and housing material.
+- **Home/relocation:** Ketu in the natal 4th and annual 12th emphasis increase independence or dormitory potential but do not prove another state.
+- **Wellbeing/family:** routines can improve as Saturn moves forward, but sleep pressure, emotional distance and arguments about college may rise. Use scheduled, factual conversations rather than interpreting silence or disagreement as destiny.
+
+### 8. Reconciliation
+
+The three changes work together rather than canceling each other:
+
+1. **Saturn direct:** stalled practical matters begin moving, slowly.
+2. **Jupiter retrograde:** the educational goal, major, aid strategy and first-choice college are reconsidered.
+3. **Rahu–Ketu on the natal 10th–4th signs:** ambition and public direction intensify while attachment to the current home routine decreases.
+
+The strongest combined reading for December 2026 through spring 2027 is progress through revisions: additional documents, changing preferences, financial comparisons, waitlists or an offer that is better in fit than in name recognition. Exact outcomes remain dependent on written admissions and aid decisions.
+
+### 9. Conclusion
+
+This is a consequential but not inherently negative transition. Saturn direct favors formal movement after delay; Jupiter retrograde asks Tanush to reconsider what and where he should study; Rahu–Ketu begin a nodal-return chapter centered on career/status versus home and independence. The constructive expression is disciplined application follow-up, an evidence-based major choice, conservative education financing, multiple live college options and calmer family communication.
+
+No new personal life event was supplied in this query, so the Canonical Event Ledger was not changed. The planetary events and forecast are recorded here as transit context, not as observed outcomes. Astrology is a symbolic interpretive framework, not a scientifically validated predictor of admission, health, finances or family events.
+
+**Transit references:** [Astrodienst 2026 Lahiri ephemeris](https://www.astro.com/swisseph/slae/2000/slae_2026d.pdf#page=13); [Astrodienst Saturn phenomena](https://www.astro.com/swisseph/saturn1600.pdf#page=35); [December 2026 Lahiri station table](https://jagannathhora.com/vedic-planetary-positions-december-2026/); [mean-versus-true Rahu–Ketu dates](https://astroscorpio.com/transits/rahu-ketu/2026); [Jupiter retrograde loop](https://vedicsiddhanta.in/2026/12/jupiter-station-leo-2026.html); [Astrodienst 2027 Lahiri ephemeris](https://www.astro.com/swisseph/slae/2000/slae_2027d.pdf#page=8).
+
+## 30. December 2026 Monthly Reading and Pisces Transit Audit
+
+### 1. Question and relevant houses/factors
+
+This reading uses the response date **December 9, 2026 in Bothell, Washington**, the supplied Aries ascendant and Libra Moon, the working Vimshottari sequence, the December 7 Tithi Pravesha, and Lahiri-sidereal geocentric transits. The principal houses are 1/6/12 for wellbeing and routine, 2/8/12 for money and education cost, 4/9/11 for university placement, 5/9 for study and merit, 6/11 for competition and results, 10/11 for career and status, and 4/10/12 for home, independence, and possible relocation.
+
+**Planets in Pisces on December 9, 2026:**
+
+| Framework | Body | Lahiri-sidereal position | Motion and status | Use in this reading |
+|---|---|---:|---|---|
+| Classical Vedic/navagraha | **Saturn** | **about 13°42′ Pisces** | Retrograde and virtually stationary; Uttara Bhadrapada pada 4 | Primary Parāśara, KP, and BNN transit |
+| Optional modern overlay | **Neptune** | **about 7°23′ Pisces** | Retrograde and virtually stationary; Uttara Bhadrapada pada 2 | Context only; not used as a classical Vedic significator |
+
+No other classical graha or node is in Pisces on December 9. Mean Rahu and Ketu are in Capricorn and Cancer. The Moon temporarily crosses Pisces from approximately **December 16, 7:43 PM PST to December 19, 2:28 AM PST**, but it is not there on the response date. Saturn remains close to 14° Pisces throughout December, moving from 13°47′ retrograde at the start of the month to about 14°02′ direct on December 31. Neptune stays near 7°23′ Pisces.
+
+### 2. Parāśara finding
+
+For the supplied Aries ascendant, Saturn is the 10th/11th lord transiting the 12th sign. Its direct station does not instantly remove delays; it gradually externalizes matters involving institutions, expenses, residence, sleep, separation from familiar routines, and long-range career planning. Saturn's special aspects fall on natal Taurus, Virgo, and Sagittarius, linking family finances, disciplined competition, and higher education. From the Libra Moon, Saturn is in the 6th, supporting sustained effort and obstacle management while increasing pressure and fatigue.
+
+Jupiter, the 9th/12th lord, is nearly stationary in Leo, the natal 5th sign, and aspects the natal Sagittarius 9th, Aquarius 11th, and Aries ascendant. This remains broadly supportive for learning, mentors, applications, and gains. Its December retrograde station favors reviewing the major, college list, aid strategy, and the balance between prestige and fit; retrograde motion does not itself mean rejection.
+
+Mean Rahu in Capricorn and Ketu in Cancer activate the natal 10th–4th signs. Rahu increases ambition and concern with reputation; Ketu increases restlessness with the current home routine. This can support greater independence or residential planning, but it does not prove a move. Mars in Leo adds drive to the 5th-house study zone but can also produce impatience. Venus remains in its own Libra sign and can help counseling, negotiation, and cooperative support. Mercury is combust under the working 14-degree convention and moves from Scorpio to Sagittarius late in the month, so portals, aid forms, emails, and attachments need deliberate checking.
+
+Area synthesis:
+
+- **Studies and college:** moderately supportive, but revision-heavy. Follow-up, corrections, essays, and realistic school/major comparisons are more productive than passive waiting.
+- **Career and status:** ambition rises, yet December is better for defining direction than claiming a final public result.
+- **Money and aid:** tuition, housing, aid documents, and net cost become central. Written aid terms should outrank the prestige of the institution.
+- **Wellbeing:** sleep, mental pacing, and a stable daily routine matter. Repeated portal checking can amplify anxiety.
+- **Family and home:** the career-versus-home axis is sensitive. Short, scheduled, fact-based conversations are more constructive than repeated arguments.
+
+### 3. Bhava Chalit finding
+
+**Bhava Chalit verdict pending—verified Lahiri-sidereal Placidus cusp table unavailable.**
+
+The separately calculated Tithi Pravesha Chalit estimate is a secondary annual overlay, not a substitute for verified natal cusps. In that estimate Mars–Jupiter shift toward the annual 12th, Saturn stays near the annual 8th, Rahu operates in the annual 6th, and Ketu in the annual 12th. This reinforces competitive admissions, education expenses, financial restructuring, institutional residence, and time away from home, but it cannot identify a college, state, scholarship, or admission outcome.
+
+### 4. KP finding
+
+**KP verdict pending—required cusp data unavailable.**
+
+The question invokes the locked 4/9/11 houses for university placement and 6/11 for competitive success, with 2/8/12 also relevant to tuition and aid. December's planetary activity keeps those themes active, but planetary positions alone do not replace verified cusp sub-lords, star-lord chains, and complete significator tables. No acceptance, scholarship, preferred major, or relocation can be called KP-confirmed from the available data.
+
+### 5. BNN finding
+
+Jupiter as **Jīva** is nearly stationary in the natal 5th sign and maintains a 1–5–9 trinal flow from Leo to natal Sagittarius and the Aries ascendant. Its retrograde turn asks Tanush to reconsider what kind of education and subject genuinely fit him. Saturn as **Karma** turns direct in Pisces and directs that review into practical institutional requirements, costs, schedules, and residence planning. Mercury as **Intellect** is the active pratyantardasha lord; it transits the natal 8th sign before entering the 9th and must handle essays, portals, correspondence, and hidden details accurately.
+
+The BNN synthesis is: **Jīva revises the goal; Karma formalizes the process; Intellect must execute it carefully.**
+
+### 6. Dasha finding
+
+Tanush remains in **Saturn mahadasha – Venus antardasha – Mercury pratyantardasha** throughout December 2026. The working boundaries are Saturn–Venus–Mercury from approximately September 8, 2026 to February 19, 2027, with about ±3.65 days of uncertainty from the supplied Moon precision.
+
+- **Saturn:** formal institutions, credentials, long-term career direction, delayed gains, and disciplined work.
+- **Venus:** resources, support, counselors, negotiation, higher-education opportunity, and financial terms; natal Venus is with Jupiter by sign in the 9th.
+- **Mercury:** applications, writing, tests, emails, documents, and competitive administration; its natal deep combustion and 8th-house placement increase revision and hidden-detail risk.
+
+This dasha is appropriate for an application and decision cycle, but it rewards accuracy and persistence more than speed. The following Saturn–Venus–Ketu period, beginning around February 19, 2027, may coincide with a changed preference, waitlist development, unconventional route, or residence decision; that remains a timing hypothesis, not a guaranteed event.
+
+### 7. Transit finding
+
+| Bothell period | Verified Lahiri transit | Monthly reading |
+|---|---|---|
+| December 1–6 | Mean Rahu–Ketu cross into Capricorn/Cancer on December 5; Mercury becomes combust on December 6 under the cited 14-degree convention | Career ambition and home restlessness rise. Avoid prestige-only decisions and double-check application details. |
+| December 7–12 | Tithi Pravesha year begins December 7; New Moon occurs at 22°42′ Scorpio on December 8 at about 4:52 PM PST; Saturn stations direct on December 10 at about 3:31 PM PST, near 13°42′ Pisces | This is the most compressed and psychologically intense part of the month. Treat anxiety as a signal to organize, not as proof of a negative outcome. Saturn's forward motion is gradual. |
+| December 12–16 | Neptune stations direct December 12 at about 2:17 PM PST in the optional modern overlay; Jupiter stations retrograde the same day at about 4:56 PM PST near 2°47′ Leo; Venus clears its retrograde shadow December 15; Sun enters sidereal Sagittarius December 15 at about 8:55 PM PST | Practical matters can move while educational goals and financial assumptions are reviewed. The late-period Sun shift increases emphasis on higher education, mentors, and long-range direction. |
+| December 16–21 | Moon briefly crosses Pisces; Mercury enters sidereal Sagittarius December 21 at about 6:10 PM PST while still combust | Emotional sensitivity, sleep pressure, and institutional concerns may peak briefly. Higher-education correspondence becomes more prominent, but every field and attachment should be verified. |
+| December 23–31 | Full Moon at 7°59′ Gemini on December 23 at about 5:28 PM PST; Saturn slowly advances and Jupiter slowly retreats | Communications or clarity may culminate, but not necessarily an admission decision. The period is best used for January follow-ups, comparing net costs, and keeping multiple viable options active. |
+
+From the Aries ascendant, the main slow transits are Saturn in the 12th, Jupiter and Mars in the 5th, Rahu in the 10th, and Ketu in the 4th. From the Libra Moon they are Saturn in the 6th, Jupiter and Mars in the 11th, Rahu in the 4th, and Ketu in the 10th. The combined symbolism supports disciplined study, application review, career/home reorientation, and possible independence, but it cannot prove admission, scholarship, or relocation.
+
+### 8. Reconciliation
+
+The apparently mixed motions describe one coherent process:
+
+1. **Saturn direct:** delayed practical work begins moving, slowly.
+2. **Jupiter retrograde:** the educational goal, major, college fit, and aid assumptions are reconsidered.
+3. **Rahu–Ketu on the 10th–4th axis:** status ambition intensifies while attachment to the current home routine weakens.
+4. **Sun and Mercury moving toward the 9th sign:** late December emphasizes higher-education planning and communication, with Mercury's combustion requiring careful review.
+
+Parāśara and BNN agree on **progress through revision**. The Tithi overlay also emphasizes competition, expenses, and institutional separation. KP and natal Bhava Chalit cannot confirm an outcome because the required cusp data are unavailable. Neptune is not allowed to override the classical navagraha reading.
+
+### 9. Conclusion
+
+The December 2026 outlook is **moderately constructive but not final**. It is strongest for application follow-up, corrections, essays, aid paperwork, financial comparison, clearer academic direction, and planning for greater independence. It is weaker for demanding immediate certainty or treating a station date as a guaranteed admission or scholarship date.
+
+The most useful actions are to check admissions and financial-aid portals weekly, respond promptly to missing-item requests, compare written net cost rather than headline scholarship, keep several strong-fit options active, protect sleep and study routine, and use scheduled factual family discussions. Astrology cannot guarantee admission, funding, medicine, relocation, health, or status; written institutional decisions and real-world evidence remain decisive.
+
+No new concrete personal event was supplied in this query, so the Canonical Event Ledger was not changed. This monthly analysis and its transit dates are recorded as forecast context, not observed outcomes.
+
+**Transit references:** [Astrodienst December 2026 Lahiri ephemeris](https://www.astro.com/swisseph/slae/2000/slae_2026d.pdf#page=13); [Astrodienst Saturn phenomena](https://www.astro.com/swisseph/saturn1600.pdf#page=35); [Astrodienst Jupiter phenomena](https://www.astro.com/swisseph/ae/jupiter2000.pdf#page=3); [Astrodienst Neptune phenomena](https://www.astro.com/swisseph/ae/neptune1600.pdf#page=40); [December 2026 Lahiri daily table and ingress times](https://jagannathhora.com/vedic-planetary-positions-december-2026/).
