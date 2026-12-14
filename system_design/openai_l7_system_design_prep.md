@@ -16,6 +16,7 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
 * OpenAI repetitive workflow automation note: https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex
 * OpenAI Agents API public beta: https://openai.com/index/introducing-the-agents-api/
 * OpenAI API changelog: https://developers.openai.com/api/docs/changelog
+* OpenAI Agent Builder retirement and migration guidance: https://developers.openai.com/api/docs/guides/agent-builder
 * OpenAI WebMCP Challenge: https://openai.com/webmcp-challenge/
 * OpenAI Workspace Agents help: https://help.openai.com/en/articles/20001143/
 
@@ -1490,6 +1491,7 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
   * Fan out independent investigation, implementation, validation, or review work to bounded subagents and merge their evidence into one run result.
   * Persist commands, decisions, artifacts, status, approvals, failures, and final summaries for future runs.
   * Support resume, cancellation, retries, notifications, and human review before consequential actions.
+  * Migrate a workflow between supported authoring or execution surfaces without losing its versioned instructions, policy history, approval records, or durable artifacts.
 
   **Non Functional Requirements**
   * Strong sandboxing and least-privilege tool access.
@@ -1522,6 +1524,7 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
     +--> Sandbox / Shell / Browser / Partner Runtime
     +--> Approval + Notification Service
     +--> Run Log / Notebook / Trace Store
+    +--> Workflow Definition + Capability Manifest
     |
   Shared Artifacts / Google Drive / Repo / Ticket / Dashboard
   ```
@@ -1535,10 +1538,12 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
   * Subagent Coordinator splits independent work, gives each subagent scoped context and tool grants, tracks child status, and merges findings with citations or artifacts.
   * Sandbox Runtime isolates shell, filesystem, browser, network access, secrets, packages, files, skills, and plugins according to workflow policy; the implementation can run in a hosted sandbox, customer infrastructure, or a partner environment.
   * Run Log and Notebook Store keep reviewed commands, outputs, decisions, artifacts, and a compact index that future agents can search.
+  * Workflow Definition and Capability Manifest store the portable intent (instructions, input/output contract, policy, approvals, and artifact schema) separately from a surface-specific adapter and its supported tool/runtime features.
 
   **Explain The Control Flow**
   * Platform owners define global permission classes, sandbox profiles, network policies, retention rules, and approval requirements.
   * Workflow authors capture a repeatable procedure as instructions plus tool grants, test it in review mode, then publish a version. A tool-list update is a new policy revision, not an implicit additive grant: validation must reject an accidental removal of required tools and audit the old and new complete lists.
+  * When an authoring surface is retired or a tenant moves execution environments, a migration controller translates the pinned workflow into a target adapter, produces a capability-difference report, and requires review before widening tool grants, retention, or side-effect authority.
   * Schedules, CI jobs, or API callers start pinned workflow versions by creating a session with explicit task, model, tools, environment, vaults, maximum subagent concurrency, and a synchronous or bounded background execution window.
   * The harness loads compact context, searches for relevant tools, runs programmatic tool calls in parallel where safe, and delegates independent branches to subagents with bounded assignments.
   * Policy decides which steps run automatically, which require approval, and which are blocked.
@@ -1579,6 +1584,10 @@ Use this document as a 45-60 minute whiteboard answer skeleton. The question cou
     * Full automation reduces toil but can mutate the wrong target when input discovery or policy is stale.
     * Review-only automation is safe but may not remove enough operational load.
     * Recommendation: use graduated autonomy: read-only discovery by default, automatic low-risk edits in named scopes, and fresh human approval for external writes, destructive actions, broad target sets, or ambiguous state.
+  * **Question: How do you migrate workflows when an authoring surface or managed runtime is retired?**
+    * A vendor-specific export is quick to build, but it can silently change tool availability, sandbox behavior, data retention, or approval semantics.
+    * A portable core definition plus adapter-specific manifests makes differences explicit, but it requires maintaining compatibility tests and accepting that some features will not translate exactly.
+    * Recommendation: preserve a canonical workflow ID, immutable historical revisions, artifact URIs, and approval/audit chain. Generate a target capability diff, replay read-only fixtures, and require a new reviewed release for any behavior or permission expansion; never automatically resume an in-flight run on a different runtime.
 
 ---
 

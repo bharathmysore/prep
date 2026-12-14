@@ -8,6 +8,7 @@ Useful public references:
 - Google Cloud TPU7x / Ironwood architecture: https://docs.cloud.google.com/tpu/docs/tpu7x
 - Google Cloud TPU Cluster Director overview: https://docs.cloud.google.com/tpu/docs/all-capacity-overview
 - Google Cloud TPU collection scheduling for inference workloads: https://docs.cloud.google.com/tpu/docs/collection-scheduling
+- Google Cloud AI infrastructure update (November 2026): https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month
 
 ## 1. Design Google Search
 
@@ -1824,12 +1825,13 @@ Alert engine -> Notification system
 
 * Answer
   * Scope
-    * Focus on reservations, topology-aware placement, slice allocation, health visibility, maintenance, inference availability, workload admission, and operator control.
+    * Focus on reservations, topology-aware placement, slice allocation, health visibility, maintenance, inference availability, workload admission, elastic slice reconfiguration, and operator control.
     * Treat low-level accelerator firmware, compiler internals, and model code as external dependencies.
 
   * Functional Requirements
     * Let tenants reserve accelerator capacity by duration, topology, accelerator type, and workload class.
     * Allocate single-slice, multi-slice, and inference replica collections.
+    * Form, resize, suspend, and resume logical slices without treating a pre-provisioned node pool as the only allocation unit.
     * Expose physical topology, health, utilization, maintenance, and fault state to trusted operators.
     * Place tightly coupled jobs near required interconnect domains.
     * Support preemption, lower-priority backfill, planned maintenance, repair, and replacement workflows.
@@ -1851,6 +1853,7 @@ Tenant/API -> Reservation service -> Reservation DB
                                            |              |
 Operator UI -> Topology/health service ----+              v
 Maintenance UI -> Maintenance coordinator -> Cluster state store
+Fabric manager <-> Slice topology controller -------------+
                                                             |
                                                             v
 Data plane:
@@ -1870,6 +1873,7 @@ Scheduler/GKE -> Allocation API -> Slice/collection allocator -> TPU/GPU hosts
       * Placement solver maps jobs onto contiguous topology blocks, cubes, pods, racks, or failure domains.
       * Topology/health service stores physical layout, host state, interconnect health, utilization, and maintenance eligibility.
       * Slice/collection allocator creates concrete accelerator slices or inference collections and binds them to scheduler objects.
+      * Slice topology controller owns versioned logical-to-physical slice mappings; it asks the fabric manager to create, split, or stitch compatible topology only after admission commits.
       * Health agents publish host, accelerator, interconnect, thermal, and goodput signals.
       * Maintenance coordinator drains, fences, repairs, and returns capacity in waves.
 
@@ -1886,9 +1890,13 @@ Scheduler/GKE -> Allocation API -> Slice/collection allocator -> TPU/GPU hosts
         * Invariant: an allocation contains only healthy or explicitly tolerated degraded hosts from one compatible accelerator generation and isolation domain.
       * Slice and collection allocator
         * For training, allocates topology shapes that match distributed-collective requirements and exposes hostfiles, mesh coordinates, service accounts, and network policy.
-        * For inference, groups replicas into availability collections so maintenance and faults do not drain every replica at once.
+        * For inference, groups replicas into availability collections so maintenance and faults do not drain every replica at once; it preserves prefix/KV-cache affinity when that improves time-to-first-token, but permits a bounded fallback to a healthy compatible collection.
         * Tracks allocation lifecycle: `Queued -> Placed -> Provisioning -> Running -> Draining -> Released`.
         * Invariant: released capacity must pass cleanup, credential revocation, and health reconciliation before it returns to allocatable inventory.
+      * Slice topology controller
+        * Separates a tenant-facing logical slice identity from the physical hosts and fabric paths currently backing it. `ReconfigureSlice(slice_id, desired_shape, expected_version)` performs a compare-and-swap against the allocation and topology version.
+        * Uses a prepare/commit/activate protocol: reserve compatible capacity, program and validate the fabric, publish a new version to the scheduler, then release the old mapping only after workload acknowledgement or rollback timeout.
+        * Invariant: a workload never observes a partially programmed topology as ready; any failed reconfiguration leaves either the prior committed mapping or a fenced, non-runnable allocation.
       * Topology/health service
         * Stores cluster, block, cube, host, chip, interconnect, and maintenance state with versioned updates from agents and repair systems.
         * Separates hard faults from degraded interconnect paths; degraded capacity may be eligible for lower-priority backfill but not latency-critical training.
@@ -1903,6 +1911,7 @@ Scheduler/GKE -> Allocation API -> Slice/collection allocator -> TPU/GPU hosts
       * Quota/admission checks tenant limits, accelerator generation, duration, region, and workload class.
       * Capacity planner decides whether to admit now, queue, offer a smaller topology, or suggest a future reservation.
       * Placement solver selects a topology-compatible slice and commits it atomically.
+      * For elastic workloads, the topology controller validates a versioned fabric change before the allocator publishes the new slice mapping to the scheduler.
       * Allocator provisions host access, network policy, service identities, and scheduler objects.
       * Maintenance coordinator later drains or repairs capacity using checkpoint, replica, and priority information.
 
@@ -1911,6 +1920,7 @@ Scheduler/GKE -> Allocation API -> Slice/collection allocator -> TPU/GPU hosts
       * Metrics and goodput streams feed autoscaling, fragmentation reporting, and tenant dashboards.
       * Scheduler launches workloads against allocated hosts; workload status flows back to allocation state.
       * Repair events update cluster state, trigger placement invalidation, and notify affected tenants.
+      * Cache-affinity and request-priority signals remain advisory inputs to inference placement: a stale cache directory may lower efficiency, but it must not override quota, isolation, or hard health fencing.
 
   * Deep dive topics and questions -> Explain the problem and suggest solutions
     * Topic: topology-aware placement versus fleet utilization
@@ -1945,6 +1955,16 @@ Scheduler/GKE -> Allocation API -> Slice/collection allocator -> TPU/GPU hosts
         * Pros: Groups replicas so enough remain available during faults and maintenance.
         * Cons: Adds scheduling constraints and may reduce packing efficiency.
       * Suggested solution: Use raw topology slices for tightly coupled training and availability collections for inference serving replicas.
+
+    * Topic: static node pools versus dynamically formed slices
+      * Problem: Pre-provisioned pools simplify inventory but can strand scarce topology and make recovery slow when a workload needs a different shape.
+      * Option 1: Fixed physical node pools.
+        * Pros: Straightforward ownership, debugging, and stable failure domains.
+        * Cons: Fragmentation and long provisioning or recovery paths when demand shifts between topology shapes.
+      * Option 2: Dynamically form logical slices over a fabric-aware physical pool.
+        * Pros: Improves elastic placement, enables controlled resize and replacement, and can reduce startup or recovery delay.
+        * Cons: Adds a fabric-programming dependency, compatibility gates, and a new partial-activation failure mode.
+      * Suggested solution: Keep the physical topology inventory stable, but expose versioned logical slices. Use a two-phase fabric change with explicit validation, scheduler acknowledgement, timeout, and rollback; reserve dynamic reconfiguration for workloads whose framework and checkpoint semantics support it.
 
     * Topic: failure and maintenance semantics
       * Problem: Accelerator failures are expensive because they can waste hours of training or reduce inference capacity abruptly.
