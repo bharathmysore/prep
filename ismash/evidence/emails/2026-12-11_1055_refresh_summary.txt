@@ -1,0 +1,27 @@
+iSmash incremental Outlook refresh — December 11, 2026, 10:55 AM PST
+
+Coverage
+- Baseline: evidence/emails/2026-12-11_1028_refresh.json, SHA-256 39e35daa3454009b2a56afc00620eff6e865f5f69250c3504281823b05b917cd.
+- Reviewed the December 11 mailbox plus targeted Carney, Onesta, Quaint Oak, NW Prime and iSmash searches.
+- Selected two sent or received project messages after the 10:27:06 AM PST boundary.
+- Final targeted recheck at approximately 10:55 AM PST found no later project response.
+
+Material developments
+- At 10:50:49 AM PST, Bharath told Steven Willard that an unconditional waiver from the local GC exists, asked whether it protects against a lien, and reported that Carney wants $40,000 released.
+- At 10:53:41 AM PST, Steven replied: “Either Carney failed to pay them, or they’re running some game. Do you want to authorize payment of the $40K?”
+- Steven’s reply is a request for Bharath’s payment authorization. It is not confirmation that the bank released funds and does not establish that $40,000 will resolve Onesta’s threatened claim.
+- Steven did not answer whether the November 16 Onesta waiver protects against the alleged approximately $30,000 claim.
+- No Onesta-authored response, lien notice, recorded lien, recording number, invoice reconciliation, zero-balance confirmation or no-filing commitment was received.
+- No new Carney response was received after Troy’s 10:27:06 AM PST request for $40,000.
+- No new Alex/NW Prime or iSmash response was found.
+
+Mailbox note
+- An empty unsent draft titled “Partial ” exists, addressed to Steven Willard and Troy Fink. It was not sent and was excluded from the evidence-message selection.
+
+Current decision point
+- Quaint Oak is waiting for an explicit yes/no instruction on the proposed $40,000 disbursement.
+- The evidence still does not connect that payment to an Onesta release, a no-lien promise or resolution of the alleged Onesta balance.
+
+Authoritative evidence
+- Archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1055_refresh.json
+- This refresh performed no mailbox mutations.

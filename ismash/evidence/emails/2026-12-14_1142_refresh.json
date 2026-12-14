@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.1",
+  "archive_type": "incremental_outlook_refresh",
+  "generated_at_utc": "2026-12-14T19:42:06Z",
+  "generated_at_local": "2026-12-14T11:42:06-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_1057_refresh.json",
+    "verified_sha256": "d6e4c11683375249fa52397d005a9ee02ba5992f8cca956b67c8c2bb016e7958",
+    "received_boundary_utc": "2026-12-14T18:57:18Z",
+    "received_boundary_local": "2026-12-14T10:57:18-08:00",
+    "note": "The prior authoritative archive and integrity record were used as the boundary. All earlier evidence remains preserved."
+  },
+  "discovery": {
+    "broad_query": "received>=2026-12-14",
+    "broad_pages_scanned": 4,
+    "broad_provider_results_scanned": 92,
+    "messages_after_baseline_boundary": 9,
+    "selected_relevant_count": 2,
+    "excluded_message_count": 7,
+    "focused_query_results": {
+      "wa01@ismashusa.com": {
+        "pages": 1,
+        "day_results": 1,
+        "post_boundary_results": 1,
+        "selection_note": "Included only because the APFC financing message is materially related to the Everett store."
+      },
+      "leavitt.com": {
+        "pages": 1,
+        "day_results": 2,
+        "post_boundary_results": 2
+      },
+      "quaintoak.com": {
+        "pages": 1,
+        "day_results": 0,
+        "post_boundary_results": 0
+      },
+      "innovfs.net": {
+        "pages": 1,
+        "day_results": 0,
+        "post_boundary_results": 0
+      },
+      "ismashfranchise.com": {
+        "pages": 1,
+        "day_results": 0,
+        "post_boundary_results": 0
+      },
+      "rollerdigital.com": {
+        "pages": 1,
+        "day_results": 0,
+        "post_boundary_results": 0
+      },
+      "bayalarm.com": {
+        "pages": 1,
+        "day_results": 0,
+        "post_boundary_results": 0
+      },
+      "jhkelly.com": {
+        "pages": 1,
+        "day_results": 0,
+        "post_boundary_results": 0
+      },
+      "omnimechusa.com": {
+        "pages": 1,
+        "day_results": 0,
+        "post_boundary_results": 0
+      },
+      "ucs-corp.com": {
+        "pages": 1,
+        "day_results": 1,
+        "post_boundary_results": 0
+      },
+      "snopud.com": {
+        "pages": 1,
+        "day_results": 0,
+        "post_boundary_results": 0
+      }
+    },
+    "final_boundary_recheck": {
+      "checked_through_utc": "2026-12-14T19:42:06Z",
+      "checked_through_local": "2026-12-14T11:42:06-08:00",
+      "newest_mailbox_message_utc": "2026-12-14T19:36:41Z",
+      "newest_mailbox_message_local": "2026-12-14T11:36:41-08:00",
+      "newest_mailbox_message_subject": "OPEN FOR MORE MERRY CHRISTMAS COUPONS!",
+      "newer_message_count_after_194126_utc": 0,
+      "newer_project_relevant_count": 0
+    }
+  },
+  "selection": {
+    "selected_message_count": 2,
+    "oldest_selected_utc": "2026-12-14T19:12:05Z",
+    "newest_selected_utc": "2026-12-14T19:25:58Z",
+    "scope": "Store-specific insurance financing and optional employers-liability coverage.",
+    "excluded": "Seven unrelated marketing, travel, education, job-alert or personal messages."
+  },
+  "reconciliation": {
+    "supersedes_for_handoff": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_1057_refresh.json",
+    "note": "This is the next authoritative incremental handoff. Earlier archives remain unchanged."
+  },
+  "findings": [
+    "Allegiance Premium Finance finalized Smash District LLC account 185086. The down payment was paid to Leavitt, but remaining installments must be paid directly to APFC. The first payment is due January 9, 2027 and subsequent payments are due on the ninth of each month through October 9, 2027. Automatic EFT is optional.",
+    "Visual review of the APFC coupon packet confirms ten installments of $1,145.27. Each coupon lists a $57.26 late charge and a $1,202.53 payment amount after the late charge. The optional blank EFT authorization form states that APFC charges a $5.00 fee for ACH payments.",
+    "Ashley Michalson offered to obtain pricing for optional Stop Gap Employers Liability. She explained that Washington state Workers' Compensation may not protect the business from employer-liability lawsuits outside state benefits. The proposed coverage could be added to General Liability and coordinated with Excess Liability, but no premium or binding terms were supplied.",
+    "The APFC message copied wa01@ismashusa.com and was retained because it is materially related to the Everett store. No unrelated wa01 match was selected."
+  ],
+  "explicit_non_findings": [
+    "No new Carney post-meeting memorandum, indemnity or defense commitment, lien-resolution plan, revised invoice, closeout response, payment allocation or payment request appeared after the baseline.",
+    "No new Onesta payoff, zero-balance confirmation, waiver, no-file promise, notice of intent or recorded-lien evidence appeared after the baseline.",
+    "No new Quaint Oak instruction, hold release, payment authorization or disbursement confirmation appeared after the baseline.",
+    "No new NW Prime/Motion, iSmash corporate or City of Everett construction/compliance communication appeared after the baseline.",
+    "No new store-related message from iSmash corporate/support, Quaint Oak, IFS, ROLLER, Bay Alarm, JH Kelly, Omni Mechanical, UCS or Snohomish PUD appeared after the baseline.",
+    "No Stop Gap quote, premium, endorsement, binder or bound-coverage confirmation was supplied.",
+    "No APFC payment was yet due or documented as paid; the email states the first installment is due January 9, 2027.",
+    "No mailbox state was changed and no prior evidence was deleted."
+  ],
+  "attachment_inventory": {
+    "attachment_records": 4,
+    "inline_attachment_metadata_count": 2,
+    "non_inline_material_attachment_count": 2,
+    "locally_persisted_material_attachment_count": 2,
+    "visual_review": [
+      "The seven-page coupon packet renders ten payment coupons; pages 2, 4 and 6 are blank pagination pages in the source document.",
+      "The one-page EFT authorization form is blank and optional; it states a $5.00 fee for ACH payments."
+    ],
+    "local_paths": [
+      "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-14/2026-12-14_APFC_payment_coupons_Smash_District_LLC.pdf",
+      "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-14/2026-12-14_APFC_optional_EFT_form.pdf"
+    ]
+  },
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only search, fetch and attachment materialization. No email was sent, drafted, moved, deleted, marked, categorized or otherwise modified."
+  },
+  "provenance_notes": [
+    "The archive preserves complete connector-provided message bodies and headers for the two selected messages.",
+    "Expired signed download URLs are intentionally omitted; stable connector file IDs, Outlook attachment IDs, local paths and SHA-256 hashes are preserved.",
+    "wa01@ismashusa.com was used only as a store-related signal, consistent with the standing scope restriction."
+  ],
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAA==",
+      "subject": "2026-2027 [APFC] Finance Information: Smash District, LLC  Account# 185086",
+      "body": {
+        "contentType": "html",
+        "content": "Hello Bharath & Divya-\n\n\n\nThis is a courtesy email --- the loan through Allegiance Premium Finance was\nfinalized today.\n\n\n\nYou paid the down payment directly to our Leavitt office for binding, now the\nremaining installments will need to be paid directly to Allegiance Premium\nFinance (_please do not send the remaining payments to us_).\n\n\n\nI have included an EFT form to complete if you want automatic payments set up,\nthis is __optional__.****\n\n\n\nAllegiance Premium Finance will email you the monthly statements, the first\npayment to APFC is due on **_01/09/2027_** , and then the due date will\ncontinue to be the **9 th **of each month through **10/09/2027**.  Your\naccount number with Allegiance is # 185086  \nPlease pay attention to the due dates, the late fees are VERY hefty.  I have\nincluded your payment coupons here for convenience.\n\n**_Ways To Pay:  \n_ Online:**\n[https://apfc.leavitt.com/](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fapfc.leavitt.com%2F&data=05%7C02%7C%7C36d34e2259b44f24a20208df5a15ef20%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639328723256698979%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=1xN%2FNAXPbA2BKZJDkp0d1cdTa63Riwp0H5E0eqNkPjI%3D&reserved=0)  \n**By Check:** Allegiance Premium Finance Company, PO Box 1750, Cedar City, UT\n84721  \n**Account#** : **185086**\n\n\n\n\n\nFeel free to contact me if you have any questions or concerns\n\n*****Upcoming Out of Office Dates*****\n\nDecember 23rd, office will be closing at 12PM MST, the 24th & 25th: Office\nwill be closed for Christmas Holiday****\n\n\n\n\n\nThank you,\n\n\n\n![](cid:image001.png@01DD8BC4.0F054F40)| **Staysha Wilson** | **Insurance Executive Account Manager** ****942 14 th St, Sturgis, SD 57785**  \n**Call/Text/Fax: 605-423-4343[ staysha-wilson@leavitt.com](mailto:staysha-wilson@leavitt.com)| |    \n---|---|---|---  \n  \n![](cid:image002.jpg@01DD8BC4.0F054F40)****\n\n**Other coverage options to consider:**\n\n  * **Business Income:**    You can purchase your full gross receipts worth of business income.  This would protect your business against loss of revenues and employees in the event of a catastrophic or partial loss to your property.  \n  * **Worker’s compensation:**   Work campers would be considered employees by virtually all states. Failure to carry worker’s compensation can open you up to penalties as high as $300,000 and prison time up to 3 years, depending on your state!   We have a program which is very competitive and would love to quote your policy. \n  * **Employment Practices Liability:**   This gives you coverage for employment related claims, such as wrongful termination, discrimination, and harassment as well as third-party claims such as violation of the Americans with Disabilities Act.  You would have no coverage under your current General Liability for defense or settlement of those suits. \n  * **Cyber Liability:**    This would involve the digital theft of customer’s Personal Private Information.  The big loss here is the duty to notify and do credit reporting on all the customer’s listed in your files which runs over $100 per customer per year.  For example: if you had 1,000 customers, that would be $100,000 in reporting and monitoring per year alone, not including any negligence-based suits. \n\n** **\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.****\n\n\n\n\n\n\n\n"
+      },
+      "bodyPreview": "Hello Bharath & Divya-\r\n\r\nThis is a courtesy email --- the loan through Allegiance Premium Finance was finalized today.\r\n\r\nYou paid the down payment directly to our Leavitt office for binding, now the remaining installments will need to be paid directly t",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJkwk7xAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "staysha-wilson@leavitt.com",
+          "name": "Staysha Wilson"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "staysha-wilson@leavitt.com",
+          "name": "Staysha Wilson"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAA6uOcFx9Ee1tg3mKYYSzlA=",
+      "internetMessageId": "<DS2PR19MB36375115BEB63247DB0ACD49278A502@DS2PR19MB363751.namprd19.prod.outlook.com>",
+      "sentDateTime": "2026-12-14T19:10:17Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "divya83bkmn@outlook.com",
+            "name": "divya83bkmn@outlook.com"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "wa01@ismashusa.com",
+            "name": "wa01@ismashusa.com"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-14T19:12:05Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": true,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJkwk7xAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "2026-2027 [APFC] Finance Information: Smash District, LLC  Account# 185086",
+      "attachments": [
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAA==",
+          "source_subject": "2026-2027 [APFC] Finance Information: Smash District, LLC  Account# 185086",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAAESABAAD3YS2lRdTkecs7wmgO7NVQ==",
+          "name": "image001.png",
+          "content_type": "image/png",
+          "size_bytes_graph": 9334679,
+          "is_inline": true,
+          "content_id": "image001.png@01DD8BC4.0F054F40",
+          "last_modified_date_time": "2026-12-14T19:14:40Z",
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "connector_payload_status": "metadata_only",
+          "preservation_status": "inline_metadata_only"
+        },
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAA==",
+          "source_subject": "2026-2027 [APFC] Finance Information: Smash District, LLC  Account# 185086",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAAESABAAhsuZ3Ljofk_bsgB_8nuK5Q==",
+          "name": "image002.jpg",
+          "content_type": "image/jpeg",
+          "size_bytes_graph": 16979,
+          "is_inline": true,
+          "content_id": "image002.jpg@01DD8BC4.0F054F40",
+          "last_modified_date_time": "2026-12-14T19:12:05Z",
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "connector_payload_status": "metadata_only",
+          "preservation_status": "inline_metadata_only"
+        },
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAA==",
+          "source_subject": "2026-2027 [APFC] Finance Information: Smash District, LLC  Account# 185086",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAAESABAAH5aeRmBqTkObrLidqwW_yA==",
+          "name": "APFC payment coupons Smash District LLC.pdf",
+          "content_type": "application/pdf",
+          "size_bytes_graph": 194945,
+          "is_inline": false,
+          "content_id": "1DA52E6C7FFE8C489CA823EB820CD9A9@NAMP220.PROD.OUTLOOK.COM",
+          "last_modified_date_time": "2026-12-14T19:12:05Z",
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "connector_payload_status": "materialized",
+          "connector_file_id": "file_00000000a8c8820fbc52031b63b7dc1f",
+          "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-14/2026-12-14_APFC_payment_coupons_Smash_District_LLC.pdf",
+          "saved_size_bytes": 194521,
+          "sha256": "bc34ddf9e15a872b79be4a8128db1e4142c98728c5d539dee20d5ce33ba3271d",
+          "preservation_status": "locally_persisted_hashed_and_connector_file_id_preserved"
+        },
+        {
+          "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAA==",
+          "source_subject": "2026-2027 [APFC] Finance Information: Smash District, LLC  Account# 185086",
+          "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xAAAAAESABAAwQO4JvcfrEq8chPPxksSzQ==",
+          "name": "OPTIONAL - EFT Form.pdf",
+          "content_type": "application/pdf",
+          "size_bytes_graph": 115284,
+          "is_inline": false,
+          "content_id": "D888E1E9715EB84DB790F8A702A8A28A@NAMP220.PROD.OUTLOOK.COM",
+          "last_modified_date_time": "2026-12-14T19:12:05Z",
+          "attachment_type": "fileAttachment",
+          "payload_fetch_supported": true,
+          "connector_payload_status": "materialized",
+          "connector_file_id": "file_000000004f70820fb0ec9393b13d9803",
+          "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-14/2026-12-14_APFC_optional_EFT_form.pdf",
+          "saved_size_bytes": 114940,
+          "sha256": "4891663417b8b2ddeda73cfcf6a9abb62368e10506fa3b2ec419c5498dd2bae2",
+          "preservation_status": "locally_persisted_hashed_and_connector_file_id_preserved"
+        }
+      ]
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7xgAAAA==",
+      "subject": "Optional Coverage to Consider: Stop Gap Employers Liability for Smash District LLC",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath & Divya-\n\n\n\nAfter reviewing your Workers’ Compensation documentation, I wanted to make you\naware of an additional coverage option called Stop Gap Employers Liability.\n\n\n\nBecause Washington is a state where Workers’ Compensation is provided through\nthe state system, that coverage generally pays for an employee’s medical care\nand lost wages following a covered work-related injury. However, it does not\nnecessarily protect your business if an injured employee brings a lawsuit\nagainst you for damages that fall outside the Workers’ Compensation benefits.\n\n\n\n_Stop Gap coverage is designed to help fill that gap_**.** For example, if an\nemployee is injured at work and sues the business alleging that unsafe working\nconditions caused the injury, Stop Gap coverage may help with legal defense\ncosts and covered damages, subject to the policy terms.\n\n\n\nThis is separate from your state Workers’ Compensation coverage and would be\nan additional cost. I have confirmed with our underwriter that we can explore\nadding it to your General Liability policy and coordinating it with your\nExcess Liability coverage, but the additional premium has not yet been\ndetermined.\n\n\n\nWould you like me to obtain pricing for this coverage? If so, just let me know\nand I’ll continue working with the underwriter on the additional premium.\nThere is no obligation to purchase it simply by requesting a quote.\n\n\n\nThank you,\n\n\n\n![Portrait](cid:image001.png@01DD8BC6.3A07AD30)| **Ashley Michalson, CISR** | **Insurance Agent****942 14 th St, Sturgis, SD 57785  \n**CA License#4272865Call/Text/Fax: 605-423-4344[ashley-\nmichalson@leavitt.com](mailto:ashley-michalson@leavitt.com)|\n![](cid:image002.jpg@01DD8BC6.3A07AD30)|  \n---|---|---|---  \n  \n** **\n\n**_**I will be out of the office December 24 th-January 3rd**_**\n\n\n\nBINDING NOTICE: Insurance coverage cannot be bound or changed via an e-mail\nmessage without knowledge and consent from the insuring carrier.\nCONFIDENTIALITY NOTICE: The information contained in this communication,\nincluding attachments, is privileged and confidential. It is intended only for\nthe exclusive use of the addressee. If the reader of this message is not the\nintended recipient, or the employee or agent responsible for delivering it to\nthe intended recipient, you are hereby notified that any dissemination,\ndistribution, or copying of this communication is strictly prohibited. If you\nhave received this communication in error, please notify us by telephone\nimmediately.\n\n\n\n\n\n"
+      },
+      "bodyPreview": "Bharath & Divya-\r\n\r\nAfter reviewing your Workers’ Compensation documentation, I wanted to make you aware of an additional coverage option called Stop Gap Employers Liability.\r\n\r\nBecause Washington is a state where Workers’ Compensation is provided through",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJkwk7xgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "ashley-michalson@leavitt.com",
+          "name": "Ashley Michalson"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "ashley-michalson@leavitt.com",
+          "name": "Ashley Michalson"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAAnAKLuCu0zOmkjkhNuKDMw=",
+      "internetMessageId": "<CH4PR19MB2987351E7359B556F18DC8CCA095502@CH4PR19MB298735.namprd19.prod.outlook.com>",
+      "sentDateTime": "2026-12-14T19:25:40Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "bharathkumarmn@hotmail.com"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "divya83bkmn@outlook.com",
+            "name": "divya83bkmn@outlook.com"
+          }
+        }
+      ],
+      "ccRecipients": [
+        {
+          "emailAddress": {
+            "address": "staysha-wilson@leavitt.com",
+            "name": "Staysha Wilson"
+          }
+        }
+      ],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-14T19:25:58Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJkwk7xgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Optional Coverage to Consider: Stop Gap Employers Liability for Smash District LLC",
+      "attachments": []
+    }
+  ]
+}

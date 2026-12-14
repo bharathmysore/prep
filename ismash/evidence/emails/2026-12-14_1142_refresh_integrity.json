@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "verified_at_utc": "2026-12-14T19:42:06Z",
+  "verified_at_local": "2026-12-14T11:42:06-08:00",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_1057_refresh.json",
+      "size_bytes": 2502,
+      "sha256": "d6e4c11683375249fa52397d005a9ee02ba5992f8cca956b67c8c2bb016e7958",
+      "role": "baseline"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_1142_refresh.json",
+      "size_bytes": 24261,
+      "sha256": "953fc2808f50be1c18b7cf4cadecc135ec2f2290517a990159c2403bececd148",
+      "role": "incremental_archive"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_1142_refresh_summary.txt",
+      "size_bytes": 2156,
+      "sha256": "a60da93a36798a2a4ff223797b5728d6670a01ceb8f3e31fe403b591ba35f606",
+      "role": "human_readable_summary"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-14/2026-12-14_APFC_payment_coupons_Smash_District_LLC.pdf",
+      "size_bytes": 194521,
+      "sha256": "bc34ddf9e15a872b79be4a8128db1e4142c98728c5d539dee20d5ce33ba3271d",
+      "role": "material_attachment"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-14/2026-12-14_APFC_optional_EFT_form.pdf",
+      "size_bytes": 114940,
+      "sha256": "4891663417b8b2ddeda73cfcf6a9abb62368e10506fa3b2ec419c5498dd2bae2",
+      "role": "material_attachment"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "broad_pages_scanned": 4,
+    "broad_provider_results_scanned": 92,
+    "post_boundary_message_count": 9,
+    "selected_message_count": 2,
+    "archived_message_count": 2,
+    "attachment_metadata_count": 4,
+    "locally_persisted_attachment_count": 2,
+    "prior_files_modified": false,
+    "mailbox_mutations_performed": false
+  },
+  "notes": [
+    "Both materialized APFC PDFs were verified as valid PDF files and hashed after local preservation.",
+    "All pages of both APFC PDFs were rendered and visually inspected. The coupons confirm ten $1,145.27 installments, a $57.26 late charge, and $1,202.53 due after that charge; the optional blank EFT form states a $5.00 ACH fee.",
+    "The APFC message was selected despite copying wa01@ismashusa.com because it is materially related to the Everett store.",
+    "The final boundary recheck found no message after 2026-12-14T19:41:26Z through 2026-12-14T19:42:06Z.",
+    "No prior evidence was deleted."
+  ]
+}

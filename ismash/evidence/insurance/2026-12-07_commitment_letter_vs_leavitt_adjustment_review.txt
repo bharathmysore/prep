@@ -1,0 +1,77 @@
+Quaint Oak commitment letter vs. Leavitt operational insurance review
+Review date: December 7, 2026
+
+Documents compared
+
+- Signed Quaint Oak commitment letter, updated February 18, 2026.
+- Quaint Oak insurance clauses supplied December 3, 2026.
+- Leavitt proposal dated December 3, 2026.
+- Leavitt premium-finance agreement.
+- Executed NW Prime lease insurance provisions.
+- Executed iSmash franchise agreement and applicable 2024 FDD.
+- Washington L&I certificate dated November 20, 2026.
+
+Conclusion
+
+The commitment letter does not support a major reduction in the current
+operational package. The safest identified savings are rejecting optional
+terrorism coverage, paying the annual premium in full instead of financing,
+requesting a $5,000 GL-deductible alternative, and right-sizing contents and
+plate-glass limits only from documented replacement-cost schedules.
+
+The current Leavitt proposal is not lender- or lease-complete. Before binding,
+the following require correction or written confirmation:
+
+1. Quaint Oak must be shown as certificate holder/additional insured for GL,
+   certificate holder/Lender's Loss Payee for contents and BI, and certificate
+   holder for workers' compensation. The proposal currently lists the bank only
+   as Mortgagee.
+2. Actual lender-loss-payable, non-invalidation and cancellation-notice
+   endorsements must be provided.
+3. Flood is excluded even though the commitment requires flood verification for
+   both collateral locations and the lease requires flood-related BI coverage.
+   Obtain the bank's written flood determination or waiver for each address.
+4. Workers' compensation is excluded from the proposal. The Washington L&I
+   account is current, but separate $1 million employer-liability/stop-gap
+   evidence may be needed to meet the lease and franchise requirements.
+5. The $177,500 BI/EE limit has a 1/6 monthly indemnity. The bank requires BI for
+   the life of the loan but does not prescribe 12 months or a dollar limit.
+   Reduction should occur only after a BI worksheet confirms compliance with
+   the lease and franchise requirements.
+6. The $50,000 contents limit exceeds the lender's $41,652 minimum, but the
+   commitment and lease also require full replacement value. Do not reduce it
+   unless a current asset inventory supports the lower value.
+7. GL $1 million/$2 million and the $2 million excess cannot be reduced because
+   the lease sets those limits. The excess exclusions require confirmation that
+   the policy actually satisfies the lease's follow-form requirement.
+8. The proposal uses inconsistent November 30 and December 7 effective dates
+   and is a quotation rather than a binder.
+9. Confirm Washington-admitted status and A-/VII rating or obtain the landlord's
+   written acceptance of any variance.
+
+Known savings or quote alternatives
+
+- Reject terrorism: approximately $138 plus related taxes/fees.
+- Pay in full: avoid the $838.20 premium-finance charge.
+- Quote GL deductible at $5,000 instead of $2,500; this remains within the
+  lease's stated maximum without landlord consent.
+- Quote higher property deductibles, subject to bank and landlord acceptance.
+- Obtain a plate-glass replacement quote and insure the documented full value
+  rather than an arbitrary limit.
+- Confirm with Quaint Oak that professional and liquor liability are not
+  applicable if the store provides no professional services and serves no
+  alcohol. Address hired/non-owned auto separately rather than buying owned-auto
+  coverage if the store owns no vehicles.
+
+Do not reduce or omit merely to save premium
+
+- $1 million/$2 million GL limits.
+- $2 million umbrella/excess.
+- Tenant improvements below documented replacement cost.
+- BI before completion of a worksheet and review of lease/franchise minimums.
+- Flood or workers' compensation without written bank acceptance/waiver.
+- Required lender, landlord and franchisor endorsements.
+
+The 1/6 monthly-indemnity term is a monthly recovery cap, not a statement that
+the policy provides exactly six months of revenue coverage. Actual policy forms
+and endorsements, not the proposal summary or certificate alone, control.

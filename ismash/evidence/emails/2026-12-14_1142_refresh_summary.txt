@@ -1,0 +1,19 @@
+Outlook refresh — December 14, 2026, 11:42 AM PST
+
+Two new store-related messages were found after the verified 10:57:18 AM PST boundary.
+
+1. APFC premium financing finalized
+Staysha Wilson confirmed that Allegiance Premium Finance finalized Smash District LLC account 185086. The down payment was paid to Leavitt; remaining installments must be paid directly to APFC. The first payment is due January 9, 2027, followed by payments on the ninth of each month through October 9, 2027. EFT is optional, and the email warns that late fees are substantial. The payment-coupon packet and optional EFT form were preserved locally and hashed. wa01@ismashusa.com was included only because this message is materially related to the Everett store.
+
+Visual review confirms ten payments of $1,145.27. Each coupon lists a $57.26 late charge and $1,202.53 due after that charge. The blank optional EFT authorization states that APFC charges a $5.00 fee for ACH payments.
+
+2. Optional Stop Gap Employers Liability
+Ashley Michalson offered to seek pricing for Stop Gap Employers Liability. She stated that Washington state Workers' Compensation may not cover employer-liability lawsuits outside state benefits and that Stop Gap may be added to General Liability and coordinated with Excess Liability. No premium, quote, endorsement or bound coverage was supplied.
+
+No post-boundary store-related email was found from iSmash corporate/support, Quaint Oak, IFS, ROLLER, Bay Alarm, JH Kelly, Omni Mechanical, UCS or Snohomish PUD.
+
+No post-boundary construction or lien response was found from Carney, Onesta, Quaint Oak, NW Prime/Motion, iSmash corporate or the City. There is still no Carney post-meeting MOU or lien-resolution commitment, no Onesta payoff/waiver/no-file confirmation, and no lender payment authorization or disbursement confirmation.
+
+The broad scan was fully paginated: 92 December 14 mailbox results across four pages, nine after the prior boundary, two selected and seven unrelated messages excluded. A final recheck found no message after 11:41:26 AM PST through 11:42:06 AM PST.
+
+Mailbox review was read-only. Nothing was sent, changed or deleted.

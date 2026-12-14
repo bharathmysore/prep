@@ -1,0 +1,95 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-11T19:08:28Z",
+  "generated_at_local": "2026-12-11T11:08:28-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1055_refresh.json",
+    "archive_sha256": "2ba521590998b429293e23cdd27fba21e14a9611102314bf8dcc033f766a02a4",
+    "received_boundary_utc": "2026-12-11T18:53:41Z",
+    "received_boundary_local": "2026-12-11T10:53:41-08:00",
+    "preservation_note": "Prior evidence remains unchanged; this archive records project-related sent or received mail after the verified boundary."
+  },
+  "discovery": {
+    "queries": [
+      "received>=2026-12-11",
+      "carneycontracting.com received>=2026-12-11",
+      "onestallc.com received>=2026-12-11",
+      "quaintoak.com received>=2026-12-11",
+      "nwprime.com received>=2026-12-11",
+      "ismashfranchise.com received>=2026-12-11",
+      "Lien on the property received>=2026-12-11"
+    ],
+    "selected_message_count": 3,
+    "final_recheck": {
+      "checked_through_utc": "2026-12-11T19:08:28Z",
+      "checked_through_local": "2026-12-11T11:08:28-08:00",
+      "newest_project_mail_utc": "2026-12-11T19:01:46Z",
+      "newest_project_mail_local": "2026-12-11T11:01:46-08:00"
+    }
+  },
+  "findings": [
+    "Bharath asked Steven Willard to join a call with Carney today about the lien/payment issue.",
+    "Steven replied 'Okay,' agreeing in principle, but no time, invitation, participant list or agenda was provided.",
+    "Steven's reply is not payment authorization and does not show that any funds were released.",
+    "No new Carney or Onesta response, lien notice, recording information, accounting or release commitment was found.",
+    "Motion Property Group requested water-heater photographs or confirmation that no water heater exists in the tenant space by December 14 for Washington State Clean Buildings compliance."
+  ],
+  "explicit_non_findings": [
+    "No Tyson/Onesta response.",
+    "No new Carney response.",
+    "No scheduled call time or meeting invitation.",
+    "No documentary proof that a lien has been recorded.",
+    "No payment authorization or disbursement confirmation.",
+    "No new Alex/NW Prime or iSmash response."
+  ],
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJjjkbRAAAAA==",
+      "subject": "REMINDER: 607 Building - Hot Water Tank Request",
+      "from": "katie@motionpg.com",
+      "sentDateTime": "2026-12-11T18:54:37Z",
+      "receivedDateTime": "2026-12-11T18:54:47Z",
+      "internetMessageId": "<01a901dd89a1$126cc0c0$37464240$@motionpg.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAIKT-vZ2UULGr9LtHDG-E4o=",
+      "has_attachments": false,
+      "body": "As part of the Washington State Clean Buildings compliance requirements, we are gathering information on the equipment located throughout the building. If you have a hot water tank or water heater within your tenant space, please email a picture of the entire water heater and a clear close-up of the manufacturer's label showing the manufacturer, model number, serial number and equipment specifications. Provide pictures for each water heater or confirm that none exists. Requested by Monday, December 14.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbRAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWYgAAAA==",
+      "subject": "Re: Lien on the property",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "swillard@quaintoak.com"
+      ],
+      "sentDateTime": "2026-12-11T18:56:59Z",
+      "receivedDateTime": "2026-12-11T18:57:01Z",
+      "internetMessageId": "<DS6P220MB538069A58EE5AC10CFD9127C36C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "has_attachments": false,
+      "body": "Can we get on a call with Carney about this today ?",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWYgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbRQAAAA==",
+      "subject": "RE: Lien on the property",
+      "from": "swillard@quaintoak.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "sentDateTime": "2026-12-11T19:01:40Z",
+      "receivedDateTime": "2026-12-11T19:01:46Z",
+      "internetMessageId": "<CH8PR05MB1116611376C2567B3DEABDE38DC532@CH8PR05MB11166.namprd05.prod.outlook.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "has_attachments": false,
+      "body": "Okay.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbRQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+  ],
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only search and review only."
+  }
+}

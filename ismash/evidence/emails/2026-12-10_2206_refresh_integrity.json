@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-11T06:07:02Z",
+  "algorithm": "SHA-256",
+  "checked_through_utc": "2026-12-11T06:06:33Z",
+  "checked_through_local": "2026-12-10T22:06:33-08:00",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_2206_refresh.json",
+      "size_bytes": 554403,
+      "sha256": "c909d90dd226683fbca48a8bc3be037cbc107d69b1c998d4871660da0716b359"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_2206_refresh_summary.txt",
+      "size_bytes": 4638,
+      "sha256": "2776225f697a1b42fe8e6af12e23ff78473030da0bbab381b94de94fcf20f713"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/insurance_attachment_manifest_2026-12-10.json",
+      "size_bytes": 7002,
+      "sha256": "43244c417bdd7f00d38fef7c2afc8a3dd8bf3485b93ac57b36a71468d9e3b617"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Bay_Alarm_Invoice_466660.pdf",
+      "size_bytes": 16071,
+      "sha256": "d8c58c665782c120d533ff0f8ac74005950fb918751bce9837fd0b182ce52df2"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Bay_Alarm_signed_emergency_notification_form.jpeg",
+      "size_bytes": 773426,
+      "sha256": "021231612feebc4c321baa2a5becaa968e35ee87293d41c718d703ff75164988"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Potential_Water_Leak_IMG_9885.jpeg",
+      "size_bytes": 91254,
+      "sha256": "4da9b9dd56b12232bc1acc0fca8ce88e53023f7165478428c88f29c75cedd189"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Potential_Water_Leak_IMG_9887.jpeg",
+      "size_bytes": 108348,
+      "sha256": "70e07d66c1827a4e39ee352e9336e2d6252610dfacd7e00c7f234d4655245922"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Bay_Alarm_heat_detector_quote.pdf",
+      "size_bytes": 662376,
+      "sha256": "39224b3cdccdaab1341ecfa0bf7d49a0aafd07bc571e4a9df91df1e2c1146158"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Initial_TBD_COI.pdf",
+      "size_bytes": 111050,
+      "sha256": "093b2a6773f96ad3938d1749eeba95e8f820b0eeb75f85f0667302b7bf51f104"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Initial_TBD_EPI.pdf",
+      "size_bytes": 106325,
+      "sha256": "861cc3f21e820dae526cf2b0d244d312bc85a376ecddf293a7b247f8eff8ee2f"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Quaint_Oak_Insurance_Clauses.pdf",
+      "size_bytes": 50031,
+      "sha256": "cb48608d9a9571645354c42e2334e2bbec5347d8ea25b268fb41062e6298dc79"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Signed_Smash_District_LLC_Financing_Option.pdf",
+      "size_bytes": 911685,
+      "sha256": "5956b875b38289eb01d2134549e2b4a667d8e799c758dc7942af57974092bde7"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Signed_Smash_District_LLC_Proposal.pdf",
+      "size_bytes": 2159199,
+      "sha256": "1dc9b2d7244efeee2bfd1a2584d079d649e3b4147a38212429d2c773458d2c35"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_WA_LI_certificate.pdf",
+      "size_bytes": 97333,
+      "sha256": "edb38bd87dc11c39b5b819ec5aef873071f3475ef62da1b8a9e5c0d17318e6a4"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_COI_Quaint_Oak_Bank.pdf",
+      "size_bytes": 110612,
+      "sha256": "7c78b71eb077c5aaff8f17cb284b0924bc81a3705cd5a359f6a0851b93fb1608"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_EPI.pdf",
+      "size_bytes": 106308,
+      "sha256": "a2ffd5187115a9f60babfa91be364f965f9189e8f503bd15c0c02fa695262c98"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Revised_TBD_COI.pdf",
+      "size_bytes": 111112,
+      "sha256": "8b92c562903c562273350ee004d90a5eaf0c59303d82c6f22f70dc80f2f7b5c2"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Revised_TBD_EPI.pdf",
+      "size_bytes": 106302,
+      "sha256": "96db67303630dd617bfee42c559aaa5ac7a2c335f74a7bd90c7ee316422666f6"
+    }
+  ],
+  "notes": [
+    "The JSON archive preserves forty selected Outlook messages with complete connector-provided bodies and headers.",
+    "Seventy-five attachment records are preserved: twenty-two non-inline attachments and fifty-three inline metadata records.",
+    "Fifteen non-inline attachments were locally persisted and hashed; seven additional message copies are preserved by stable connector file ID.",
+    "The separate insurance attachment manifest maps ten locally persisted insurance files to exact Outlook message and attachment IDs and records the visual review of the final COI/EPI.",
+    "The final EPI appears to show a 2027-2028 property-policy period inconsistent with the December 9, 2026 binding-effective date; no lender acceptance was found.",
+    "The prior baseline archive SHA-256 was reverified as f2ef843b192a1d9f0e1374ab1faf5feac3c38963d5360cbb2268b211d1ba7aeb.",
+    "The sealing recheck found four newer unrelated messages and zero newer project-relevant messages.",
+    "No mailbox state was changed during this refresh and no prior evidence was deleted."
+  ]
+}
+

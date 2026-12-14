@@ -1,0 +1,24 @@
+iSmash incremental Outlook refresh — December 11, 2026, 10:17 AM PST
+
+Coverage
+- Baseline: evidence/emails/2026-12-11_0928_refresh.json, SHA-256 7301df6b2b3225c3a881e2b2904f5dbb9c93397b0a05bfa69921750817beca7c.
+- Reviewed 101 provider results across four pages and 11 messages after the 9:27:38 AM PST boundary.
+- Selected seven sent or received project messages.
+- Final recheck through 10:16:35 AM PST found no later sent/received project message. An unsent reply draft was not treated as correspondence.
+
+Material developments
+- Quaint Oak confirmed it is holding approximately $51,000 for Carney's invoice. Steven Willard recommended determining and authorizing only the amount needed to prevent liens, while retaining the remaining balance until other Carney issues are resolved. He did not instruct Bharath to release $30,000 without documentation.
+- Bharath sent the joint Onesta/Carney verification demand at approximately 10:10 AM PST.
+- Troy replied at 10:15 AM PST. He blamed the threatened lien on withheld payment, said HVAC balancing was an out-of-scope concession, asserted that the final 10% is owed, and stated Carney will also file liens unless paid.
+- Troy did not answer whether Onesta has already recorded a lien and did not provide the requested accounting, lien documentation, proof of payment, waiver reconciliation or lien-free resolution.
+- No Onesta-authored reply or written evidence of a recorded lien was found.
+
+Current safe interpretation
+- There are now two threatened claims: Onesta's reported approximately $30,000 claim and Carney's express threat to file liens for its claimed final balance.
+- Quaint Oak has not released the approximately $51,000 and recommends a documented amount sufficient to prevent lien exposure, not an undocumented payment.
+- No payment should be authorized solely from the phone estimate. Any protective payment should identify the exact claim and be conditioned on dollar-for-dollar Carney credit and effective releases.
+
+Authoritative evidence
+- Archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1017_refresh.json
+- This refresh performed no mailbox mutations.
+

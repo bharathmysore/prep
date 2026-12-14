@@ -1,0 +1,338 @@
+{
+  "combined_pdf_pages" : 141,
+  "combined_pdf_sha256" : "dd6576902258b3106ca8aef45e461277a9cf963887558bb291c6deecf3a9fa62",
+  "email_archive_provenance" : [
+    {
+      "included_message_keys" : [
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJgJIIngAAAA=="
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-11-17_evening_refresh.json",
+      "sha256" : "9ce5e408339e1370a34979cb089bf92addea5b03be2224c760943ee100384755"
+    },
+    {
+      "included_message_keys" : [
+
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-11-30_refresh.json",
+      "sha256" : "40066fbbd291b758622e61f72691beb8e4531f5fe5a0ec04c89ea1ca34abe2f1"
+    },
+    {
+      "included_message_keys" : [
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJi57sKwAAAA=="
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-03_1610_refresh.json",
+      "sha256" : "442b957142f89d15e7b4d245ba7011a07611194e7c5e2100febc204a35bcb0e9"
+    },
+    {
+      "included_message_keys" : [
+        "<DS6P220MB538069B50ACDF23041839AD661C8572@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-08_0826_refresh.json",
+      "sha256" : "f2ef843b192a1d9f0e1374ab1faf5feac3c38963d5360cbb2268b211d1ba7aeb"
+    },
+    {
+      "included_message_keys" : [
+        "<DS6P220MB538069B390B053186A9E84E0C8C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>"
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-11_0928_refresh.json",
+      "sha256" : "7301df6b2b3225c3a881e2b2904f5dbb9c93397b0a05bfa69921750817beca7c"
+    },
+    {
+      "included_message_keys" : [
+        "<CH8PR05MB11166D2B210FC96112062DB39DC532@CH8PR05MB11166.namprd05.prod.outlook.com>",
+        "<DS6P220MB538069AFCB6B8C82B71C9F52E6C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<CH8PR05MB11166E1B968A1A59DA04FBD98DC532@CH8PR05MB11166.namprd05.prod.outlook.com>",
+        "<DS6P220MB538069BECEBDE74BF28F948FB9C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<DS6P220MB538069B562D0733AD9B4B2D3D8C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<CH8PR05MB111669ADD0C876A580F926938DC532@CH8PR05MB11166.namprd05.prod.outlook.com>",
+        "<LV2PR11MB3794632B79AB8B0178EC5A75E3D5532@LV2PR11MB379463.namprd11.prod.outlook.com>"
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-11_1017_refresh.json",
+      "sha256" : "ec81e723060b8858ab55a9a9e71b869ce9ab793f7fdfcea15957d4bdd7e5e38e"
+    },
+    {
+      "included_message_keys" : [
+        "<DS6P220MB538069E1026D6A3CC7C3E0BACBC8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<LV2PR11MB379463D7817F099020A11F324DD5532@LV2PR11MB379463.namprd11.prod.outlook.com>"
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-11_1028_refresh.json",
+      "sha256" : "39e35daa3454009b2a56afc00620eff6e865f5f69250c3504281823b05b917cd"
+    },
+    {
+      "included_message_keys" : [
+        "<DS6P220MB5380693CCC4C8708E7CF4B6E77C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<CH8PR05MB11166A57AEB4D7EF380A8F3E3DC532@CH8PR05MB11166.namprd05.prod.outlook.com>"
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-11_1055_refresh.json",
+      "sha256" : "2ba521590998b429293e23cdd27fba21e14a9611102314bf8dcc033f766a02a4"
+    },
+    {
+      "included_message_keys" : [
+        "<DS6P220MB538069A58EE5AC10CFD9127C36C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<CH8PR05MB1116611376C2567B3DEABDE38DC532@CH8PR05MB11166.namprd05.prod.outlook.com>"
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-11_1108_refresh.json",
+      "sha256" : "c3b1046d56501c7825293003f29236a31a2dfe325157674d55d729237c4e5532"
+    },
+    {
+      "included_message_keys" : [
+        "<DS6P220MB5380693249F7CC8A54C9979FDFC8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+        "<LV2PR11MB379463B44ABDE68B1388A425D6D5532@LV2PR11MB379463.namprd11.prod.outlook.com>"
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-11_1223_refresh.json",
+      "sha256" : "525bf566edd9349e8615c3b59365b7046c474037fc620442e0230af7e7938762"
+    },
+    {
+      "included_message_keys" : [
+        "<LV2PR11MB379463138C03FEB1BC42C35F1DD5532@LV2PR11MB379463.namprd11.prod.outlook.com>",
+        "<LV2PR11MB37946390087E7A42D4A557C4CCD5532@LV2PR11MB379463.namprd11.prod.outlook.com>"
+      ],
+      "path" : "ismash\/evidence\/emails\/2026-12-11_1256_refresh.json",
+      "sha256" : "270593a982a1d366abdb6caa54b7950355cdcdd20ab18da059b3bd07718aae54"
+    }
+  ],
+  "evidence_cutoff" : "2026-12-11 12:56 PM PT",
+  "limitations" : [
+    "No recorded Onesta lien, recording number, written Onesta invoice ledger or proof of service was located in the current records.",
+    "Telephone statements are expressly labeled owner-reported and unverified.",
+    "Draft emails, legal strategy notes, astrology, insurance and the full lease are excluded from the shareable packet.",
+    "The source PDFs are copied byte-for-byte; generated chronology and summary exhibits are identified as generated.",
+    "The selected-email JSON contains metadata and newly authored message text only; quoted reply chains and unrelated mailbox content are excluded."
+  ],
+  "original_source_files" : [
+    {
+      "bundled_path" : "source_files\/01_contract\/Exhibit_A_Signed_Carney_Agreement.pdf",
+      "exhibit" : "A",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/contracts\/2026-01-19_signed_carney_agreement.pdf",
+      "pages" : 52,
+      "sha256_bundled" : "08de1a50393213afba8eca7a3c2d73de9c931672df86f8b58f9561cf93b8ca3f",
+      "sha256_original" : "08de1a50393213afba8eca7a3c2d73de9c931672df86f8b58f9561cf93b8ca3f",
+      "title" : "Signed Carney Design-Build Agreement"
+    },
+    {
+      "bundled_path" : "source_files\/02_accounting\/Exhibit_B_Revised_Final_Invoice_51184.44.pdf",
+      "exhibit" : "B",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/contracts\/attachments\/2026-12-03\/CCS Invoice #5 iSmash Seattle $51,184.44 R.pdf",
+      "pages" : 3,
+      "sha256_bundled" : "9c3c94eb63964767b83e41c7bc340cd83ab5440aa104e7cebc70ad75fd39563e",
+      "sha256_original" : "9c3c94eb63964767b83e41c7bc340cd83ab5440aa104e7cebc70ad75fd39563e",
+      "title" : "Corrected Final Invoice, G702 and Carney Conditional Final Waiver"
+    },
+    {
+      "bundled_path" : "source_files\/03_closeout\/Exhibit_C_Corrected_Closeout_Packet.pdf",
+      "exhibit" : "C",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/emails\/attachments\/2026-11-17\/iSMASH_Everett_Closeout_Revised_Final.pdf",
+      "pages" : 37,
+      "sha256_bundled" : "daaf7a4c8119309c9d37bd48e57091ff0ad11dfe3dda09966922bd35ad55bd25",
+      "sha256_original" : "daaf7a4c8119309c9d37bd48e57091ff0ad11dfe3dda09966922bd35ad55bd25",
+      "title" : "Corrected Carney Closeout Packet and Lien Waivers"
+    },
+    {
+      "bundled_path" : "source_files\/04_change_orders\/Exhibit_D1_COs_1-4_Signed.pdf",
+      "exhibit" : "D1",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/payments\/2026-11-18\/COs_1-4_signed_source.pdf",
+      "pages" : 4,
+      "sha256_bundled" : "74c982044191cb7bc884dd2e426cbc29a3998da1fdd2caf5fdc55520f949e9ae",
+      "sha256_original" : "74c982044191cb7bc884dd2e426cbc29a3998da1fdd2caf5fdc55520f949e9ae",
+      "title" : "Signed Change Orders 1-4"
+    },
+    {
+      "bundled_path" : "source_files\/04_change_orders\/Exhibit_D2_CO5_Signed.pdf",
+      "exhibit" : "D2",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/payments\/2026-11-18\/CO5_structural_steel_signed.pdf",
+      "pages" : 1,
+      "sha256_bundled" : "9e5992e27c36c0417aa7d95a9f712393a9151c6c2235dfd0dde55458cbf893c5",
+      "sha256_original" : "9e5992e27c36c0417aa7d95a9f712393a9151c6c2235dfd0dde55458cbf893c5",
+      "title" : "Signed Change Order 5 - Structural Steel"
+    },
+    {
+      "bundled_path" : "source_files\/04_change_orders\/Exhibit_D3_CO6_Revised_Signed.pdf",
+      "exhibit" : "D3",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/payments\/2026-11-18\/CO6_revised_drilling_signed.pdf",
+      "pages" : 1,
+      "sha256_bundled" : "c22545b2eef629d462d1a6f7d20ed92f695dce70925c35c7ad461c400cdb3ad9",
+      "sha256_original" : "c22545b2eef629d462d1a6f7d20ed92f695dce70925c35c7ad461c400cdb3ad9",
+      "title" : "Signed Revised Change Order 6 - Drilling"
+    },
+    {
+      "bundled_path" : "source_files\/04_change_orders\/Exhibit_D4_COs_7-9_Signed.pdf",
+      "exhibit" : "D4",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/payments\/2026-11-18\/COs_7-9_permits_signed.pdf",
+      "pages" : 3,
+      "sha256_bundled" : "fcf0aa4901c573a0f941fb36e05a78f9b6a333aada057c0a4f8666ac776b4c0e",
+      "sha256_original" : "fcf0aa4901c573a0f941fb36e05a78f9b6a333aada057c0a4f8666ac776b4c0e",
+      "title" : "Signed Change Orders 7-9 - Permit Items"
+    },
+    {
+      "bundled_path" : "source_files\/04_change_orders\/Exhibit_D5_Latest_CO_Corrected.pdf",
+      "exhibit" : "D5",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/contracts\/Carney_Contracting_CO-iSmash-0017_Corrected.pdf",
+      "pages" : 1,
+      "sha256_bundled" : "85a67d2ed5c01056d23f5f5935708351e7b8340521692d73783565fda6b796d4",
+      "sha256_original" : "85a67d2ed5c01056d23f5f5935708351e7b8340521692d73783565fda6b796d4",
+      "title" : "Latest Corrected Change Order"
+    },
+    {
+      "bundled_path" : "source_files\/05_closeout\/Exhibit_E_Substantial_Completion_Certificate.pdf",
+      "exhibit" : "E",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/contracts\/Substantial Completion Certificate 11.18.2026.pdf",
+      "pages" : 1,
+      "sha256_bundled" : "088a73bbef375c6ce0d00522221c390fa9cf43017ee749330723576f736ec168",
+      "sha256_original" : "088a73bbef375c6ce0d00522221c390fa9cf43017ee749330723576f736ec168",
+      "title" : "Substantial Completion Certificate"
+    },
+    {
+      "bundled_path" : "source_files\/05_closeout\/Exhibit_F_Warranty_Letter.pdf",
+      "exhibit" : "F",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/contracts\/Warranty Letter 11.18.2026.pdf",
+      "pages" : 1,
+      "sha256_bundled" : "0281fa9faa09e3c7feafa0729a6e3c4a43ec913d956d9146bb3002ca76acebf2",
+      "sha256_original" : "0281fa9faa09e3c7feafa0729a6e3c4a43ec913d956d9146bb3002ca76acebf2",
+      "title" : "Warranty Letter"
+    },
+    {
+      "bundled_path" : "source_files\/06_communications\/Exhibit_G_Email_Chronology.pdf",
+      "exhibit" : "G",
+      "generated_from_current_records" : true,
+      "pages" : 18,
+      "sha256_bundled" : "650168dc053050cbcd5d95001a6b3d0c18086dce6e73bd97793eb7d042b2a1a1",
+      "title" : "Relevant Email Chronology"
+    },
+    {
+      "bundled_path" : "source_files\/07_call_notes\/Exhibit_H_Onesta_Call_Report.pdf",
+      "exhibit" : "H",
+      "generated_from_current_records" : true,
+      "pages" : 2,
+      "sha256_bundled" : "6bff077fe5c0b9d5a8221e68b6d218610393a37c7d2d3783bffb00cec2578784",
+      "title" : "Contemporaneous Onesta Call Report"
+    },
+    {
+      "bundled_path" : "source_files\/08_accounting\/Exhibit_I_Change_Order_Reconciliation.pdf",
+      "exhibit" : "I",
+      "generated_from_current_records" : true,
+      "pages" : 2,
+      "sha256_bundled" : "3be0a832094b62143143c36ac22be3c0f411ebaa7f15df23e1a09f2b8cf1b84a",
+      "title" : "Change-Order Payment Reconciliation"
+    },
+    {
+      "bundled_path" : "source_files\/06_communications\/Selected_Email_Records.json",
+      "content_scope" : "Metadata and newly authored text only; quoted reply chains excluded",
+      "exhibit" : "G",
+      "generated_from_current_records" : true,
+      "record_count" : 21,
+      "sha256_bundled" : "86e456f70b3f2fd2bc930a70678fa17714a6182d12125bcae8392a9c7a3117ad",
+      "title" : "Selected Email Records (machine-readable)"
+    },
+    {
+      "bundled_path" : "source_files\/07_call_notes\/2026-12-11_onesta_lien_call_report.txt",
+      "exhibit" : "H",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/calls\/2026-12-11_onesta_lien_call_report.txt",
+      "sha256_bundled" : "17785a35a2c782e2e13f2840aaef4976f17b71fc1977ff1ee3de4ac3c5ae8dd1",
+      "sha256_original" : "17785a35a2c782e2e13f2840aaef4976f17b71fc1977ff1ee3de4ac3c5ae8dd1",
+      "title" : "Underlying Onesta Call Report Text"
+    },
+    {
+      "bundled_path" : "source_files\/08_accounting\/change_order_payment_reconciliation.txt",
+      "exhibit" : "I",
+      "original_path" : "\/Users\/bmysoren\/prep\/ismash\/evidence\/payments\/2026-11-18\/change_order_payment_reconciliation.txt",
+      "sha256_bundled" : "f97e7fac58aa18879d64c7c208054beab5ff8f4f50bdabe3dbd785d5155eb4aa",
+      "sha256_original" : "f97e7fac58aa18879d64c7c208054beab5ff8f4f50bdabe3dbd785d5155eb4aa",
+      "title" : "Underlying Change-Order Reconciliation Text"
+    }
+  ],
+  "packet_title" : "iSmash Everett Lien and Disbursement Evidence Packet",
+  "page_map" : [
+    {
+      "exhibit" : "A",
+      "packet_end_page" : 55,
+      "packet_start_page" : 3,
+      "source_pages" : 52,
+      "title" : "Signed Carney Design-Build Agreement"
+    },
+    {
+      "exhibit" : "B",
+      "packet_end_page" : 59,
+      "packet_start_page" : 56,
+      "source_pages" : 3,
+      "title" : "Corrected Final Invoice, G702 and Carney Conditional Final Waiver"
+    },
+    {
+      "exhibit" : "C",
+      "packet_end_page" : 97,
+      "packet_start_page" : 60,
+      "source_pages" : 37,
+      "title" : "Corrected Carney Closeout Packet and Lien Waivers"
+    },
+    {
+      "exhibit" : "D1",
+      "packet_end_page" : 102,
+      "packet_start_page" : 98,
+      "source_pages" : 4,
+      "title" : "Signed Change Orders 1-4"
+    },
+    {
+      "exhibit" : "D2",
+      "packet_end_page" : 104,
+      "packet_start_page" : 103,
+      "source_pages" : 1,
+      "title" : "Signed Change Order 5 - Structural Steel"
+    },
+    {
+      "exhibit" : "D3",
+      "packet_end_page" : 106,
+      "packet_start_page" : 105,
+      "source_pages" : 1,
+      "title" : "Signed Revised Change Order 6 - Drilling"
+    },
+    {
+      "exhibit" : "D4",
+      "packet_end_page" : 110,
+      "packet_start_page" : 107,
+      "source_pages" : 3,
+      "title" : "Signed Change Orders 7-9 - Permit Items"
+    },
+    {
+      "exhibit" : "D5",
+      "packet_end_page" : 112,
+      "packet_start_page" : 111,
+      "source_pages" : 1,
+      "title" : "Latest Corrected Change Order"
+    },
+    {
+      "exhibit" : "E",
+      "packet_end_page" : 114,
+      "packet_start_page" : 113,
+      "source_pages" : 1,
+      "title" : "Substantial Completion Certificate"
+    },
+    {
+      "exhibit" : "F",
+      "packet_end_page" : 116,
+      "packet_start_page" : 115,
+      "source_pages" : 1,
+      "title" : "Warranty Letter"
+    },
+    {
+      "exhibit" : "G",
+      "packet_end_page" : 135,
+      "packet_start_page" : 117,
+      "source_pages" : 18,
+      "title" : "Relevant Email Chronology"
+    },
+    {
+      "exhibit" : "H",
+      "packet_end_page" : 138,
+      "packet_start_page" : 136,
+      "source_pages" : 2,
+      "title" : "Contemporaneous Onesta Call Report"
+    },
+    {
+      "exhibit" : "I",
+      "packet_end_page" : 141,
+      "packet_start_page" : 139,
+      "source_pages" : 2,
+      "title" : "Change-Order Payment Reconciliation"
+    }
+  ],
+  "prepared_date" : "2026-12-12"
+}

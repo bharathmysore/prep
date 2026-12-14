@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-08T16:30:17Z",
+  "algorithm": "SHA-256",
+  "checked_through_utc": "2026-12-08T16:30:17Z",
+  "checked_through_local": "2026-12-08T08:30:17-08:00",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0826_refresh.json",
+      "size_bytes": 181130,
+      "sha256": "f2ef843b192a1d9f0e1374ab1faf5feac3c38963d5360cbb2268b211d1ba7aeb"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0826_refresh_summary.txt",
+      "size_bytes": 3677,
+      "sha256": "696ce53d52ae90ebc2c49726fdf00631ab601e39d5a7524c7c2c1ca7b1f7b692"
+    }
+  ],
+  "notes": [
+    "The JSON archive preserves sixteen selected Outlook messages with complete connector-provided bodies, recipients and headers.",
+    "Four non-inline attachments were connector-materialized and are preserved by stable file ID in the archive; four inline images are preserved as metadata.",
+    "No new attachment binary was copied into the local filesystem or claimed as visually inspected in this refresh.",
+    "The authoritative December 5 baseline hash was reverified as b0fabaf9ab6f49f873c9407529f120ed3e54ac7cc20e9a30ed94e8fe66a22382.",
+    "No mailbox state was changed."
+  ]
+}

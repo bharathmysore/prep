@@ -1,0 +1,545 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-11T18:17:41Z",
+  "generated_at_local": "2026-12-11T10:17:41-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_0928_refresh.json",
+    "archive_sha256": "7301df6b2b3225c3a881e2b2904f5dbb9c93397b0a05bfa69921750817beca7c",
+    "received_boundary_utc": "2026-12-11T17:27:38Z",
+    "received_boundary_local": "2026-12-11T09:27:38-08:00",
+    "preservation_note": "Prior evidence remains unchanged; this archive records only sent or received mailbox material after the verified boundary."
+  },
+  "discovery": {
+    "broad_query": "received>=2026-12-11",
+    "broad_pages_scanned": 4,
+    "broad_provider_results_scanned": 101,
+    "messages_after_baseline_boundary": 11,
+    "broad_stop_reason": "pagination exhausted",
+    "tracked_participant_domain_results": {
+      "carneycontracting.com": {
+        "incoming": 1,
+        "outgoing_from_bharath": 1,
+        "subjects": [
+          "Urgent — Onesta payment claim and threatened lien — iSmash Everett"
+        ]
+      },
+      "onestallc.com": {
+        "incoming": 0,
+        "outgoing_from_bharath": 1,
+        "subjects": [
+          "Urgent — Onesta payment claim and threatened lien — iSmash Everett"
+        ]
+      },
+      "quaintoak.com": {
+        "incoming": 3,
+        "outgoing_from_bharath": 2,
+        "subjects": [
+          "Lien on the property"
+        ]
+      },
+      "nwprime.com": {
+        "incoming": 0,
+        "outgoing_from_bharath": 0
+      },
+      "ismashfranchise.com": {
+        "incoming": 0,
+        "outgoing_from_bharath": 0
+      }
+    },
+    "selected_message_count": 7,
+    "excluded_message_count": 4,
+    "final_recheck": {
+      "broad_query": "received>=2026-12-11",
+      "broad_results_reviewed": 31,
+      "targeted_sender_queries": 9,
+      "targeted_incoming_results": 4,
+      "checked_through_utc": "2026-12-11T18:16:35Z",
+      "checked_through_local": "2026-12-11T10:16:35-08:00",
+      "newest_mail_utc": "2026-12-11T18:16:35Z",
+      "newer_relevant_message_count": 0,
+      "note": "The newest mailbox item was an unsent reply draft and is not treated as correspondence."
+    },
+    "selection_method": "Fully paginated date scan, exact-boundary filtering, scoped participant/domain review, and final targeted sender recheck."
+  },
+  "selection": {
+    "received_after_utc": "2026-12-11T17:27:38Z",
+    "oldest_selected_utc": "2026-12-11T17:49:15Z",
+    "newest_selected_utc": "2026-12-11T18:15:20Z",
+    "selected_message_count": 7,
+    "new_material_attachment_count": 0,
+    "exact_duplicate_attachment_count": 0,
+    "inline_attachment_metadata_count": 0,
+    "locally_persisted_material_attachment_count": 0,
+    "connector_only_material_attachment_count": 0,
+    "scope": "Onesta/Carney lien threat, final payment and Quaint Oak lender coordination.",
+    "excluded_from_selected": "Unrelated messages and one unsent reply draft."
+  },
+  "reconciliation": {
+    "supersedes_for_handoff": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_0928_refresh.json",
+    "status": "Next authoritative incremental email-refresh handoff."
+  },
+  "findings": [
+    "Quaint Oak first told Bharath to determine the amount needed to clear the threatened lien.",
+    "Quaint Oak confirmed it is holding approximately $51,000 for Carney's invoice and suggested authorizing only an amount sufficient to prevent liens, while maintaining the hold on the remaining balance pending resolution of open items.",
+    "Quaint Oak clarified that Bharath should have another conversation with Carney to determine the required amount; the lender did not instruct Bharath to release $30,000 blindly.",
+    "Bharath sent a joint written demand to Onesta and Carney at approximately 10:10 AM PST requesting confirmation of lien status by 3:00 PM and supporting documentation by Monday morning.",
+    "Troy Fink replied at 10:15 AM PST, blamed the situation on withheld payment, disputed HVAC balancing scope, asserted that 10% of the final contract is owed, and stated that Carney will also file liens unless paid.",
+    "Troy did not state whether Onesta had already recorded a lien, did not reconcile the alleged $30,000 with the November 16 Onesta waiver, and did not provide the requested ledger, invoices, work dates, notices, recording details, proof of payment or proposed release.",
+    "No Onesta-authored response, written claim, invoice ledger, notice of intent, recorded claim of lien, recording number or proof of service was found."
+  ],
+  "explicit_non_findings": [
+    "No response from Tyson Ferreira or another Onesta representative.",
+    "No response from Alex/NW Prime or iSmash Franchising.",
+    "No recorded lien document or supporting attachment.",
+    "No lender disbursement authorization or payment confirmation."
+  ],
+  "attachment_inventory": [],
+  "pdf_inspection": {
+    "performed": false,
+    "reason": "No new material attachments or PDFs were present."
+  },
+  "provenance_notes": [
+    "Complete connector-returned bodies and headers for the seven selected sent/received messages are preserved below.",
+    "An unsent reply draft was excluded from correspondence findings.",
+    "Mailbox searches were read-only; no message, draft, read state, category, folder or attachment was changed."
+  ],
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only search and review only."
+  },
+  "mailbox_mutations": [],
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbNAAAAA==",
+      "subject": "RE: Lien on the property",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath,\n\n\n\nYou will need to determine the amount due needed to clear the lien.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD896D.FA251E00)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9db84f4cbb8f411e774908df57af10f5%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326081556814112%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ncuS7rh2SpGhurTE1kXXGUjyANdB9C27WL8lBOCkkow%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C9db84f4cbb8f411e774908df57af10f5%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326081556836166%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BBBHu%2FP6vHhUtojP30G8eCbxOUQlrr9n6iubcXe%2FxdE%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD896D.FA251E00)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 11, 2026 12:15 PM  \n**To:** Steven Willard <swillard@quaintoak.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Subject:** Lien on the property  \n**Importance:** High\n\n\n\nHi Guys,\n\nLocal GC (hired by Carney) is putting a lien on the property. I got a call\nfrom local GC about this. How should we proceed ?\n\n\n\nRegards\n\nBharath\n\n"
+      },
+      "bodyPreview": "Bharath,\r\n\r\nYou will need to determine the amount due needed to clear the lien.\r\n\r\nSteven Willard\r\nCommercial Relationship Manager/SBA Team Leader\r\nDelaware Valley Office (Corporate Office)\r\n501 Knowles Avenue\r\nSouthampton, PA 18966\r\nO: 215.364.4059\r\nM: 5",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbNAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "internetMessageId": "<CH8PR05MB11166D2B210FC96112062DB39DC532@CH8PR05MB11166.namprd05.prod.outlook.com>",
+      "sentDateTime": "2026-12-11T17:48:55Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-11T17:49:15Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbNAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Lien on the property"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWXAAAAA==",
+      "subject": "Re: Lien on the property",
+      "body": {
+        "contentType": "html",
+        "content": "I havent got any written confirmation but over phone they mentioned its about\n$30K.\n\n* * *\n\n**From:** Steven Willard <swillard@quaintoak.com>  \n**Sent:** Friday, December 11, 2026 9:48 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Subject:** RE: Lien on the property\n\n\n\nBharath,\n\n\n\nYou will need to determine the amount due needed to clear the lien.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD896D.FA251E00)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C9db84f4cbb8f411e774908df57af10f5%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326081556814112%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ncuS7rh2SpGhurTE1kXXGUjyANdB9C27WL8lBOCkkow%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C9db84f4cbb8f411e774908df57af10f5%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326081556836166%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BBBHu%2FP6vHhUtojP30G8eCbxOUQlrr9n6iubcXe%2FxdE%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD896D.FA251E00)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 11, 2026 12:15 PM  \n**To:** Steven Willard <swillard@quaintoak.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Subject:** Lien on the property  \n**Importance:** High\n\n\n\nHi Guys,\n\nLocal GC (hired by Carney) is putting a lien on the property. I got a call\nfrom local GC about this. How should we proceed ?\n\n\n\nRegards\n\nBharath\n\n"
+      },
+      "bodyPreview": "I havent got any written confirmation but over phone they mentioned its about $30K.\r\n________________________________\r\nFrom: Steven Willard <swillard@quaintoak.com>\r\nSent: Friday, December 11, 2026 9:48 AM\r\nTo: Bharath Mysore <bharathkumarmn@hotmail.com>;",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWXAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "internetMessageId": "<DS6P220MB538069AFCB6B8C82B71C9F52E6C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "sentDateTime": "2026-12-11T17:57:53Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-11T17:57:54Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWXAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Lien on the property"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbNQAAAA==",
+      "subject": "RE: Lien on the property",
+      "body": {
+        "contentType": "html",
+        "content": "We have a hold on app. $51K for the full amount due Carney per their invoice.\nI suggest that you authorize payment of an amount sufficient to ensure no\nliens are filed. Once you can determine that, we can maintain the hold on the\nbalance of the $51K until you work out the remaining issues with Carney.\n\n\n\nMake sense?  \n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD896F.C9980020)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C88e0ba9cd8934627460308df57b0db4b%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326089248520495%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=oj1pLZacblWOMjKyna2VYvV0mex6rel9XJInvS3ZPrg%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C88e0ba9cd8934627460308df57b0db4b%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326089251904144%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=951bV5N1fHIuiHltOGtddcCkK6K%2B7RhZl8awVxGOJcE%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD896F.C9980020)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 11, 2026 12:58 PM  \n**To:** Steven Willard <swillard@quaintoak.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Subject:** Re: Lien on the property\n\n\n\nI havent got any written confirmation but over phone they mentioned its about\n$30K.\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Friday, December 11, 2026 9:48 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>; Rosemarie\nMoran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** RE: Lien on the property\n\n\n\nBharath,\n\n\n\nYou will need to determine the amount due needed to clear the lien.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD896F.C9980020)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C88e0ba9cd8934627460308df57b0db4b%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326089251945079%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=8TvqTTzO6LueHyl9Sgmm70iaNlGurrn%2FdwbjYXGWd88%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C88e0ba9cd8934627460308df57b0db4b%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326089251988387%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jKboPGt4rAj10Q16E%2Bz7s8ifIAhgrZfZHM06UXrYY2I%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD896F.C9980020)\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Friday, December 11, 2026 12:15 PM  \n**To:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>; Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** Lien on the property  \n**Importance:** High\n\n\n\nHi Guys,\n\nLocal GC (hired by Carney) is putting a lien on the property. I got a call\nfrom local GC about this. How should we proceed ?\n\n\n\nRegards\n\nBharath\n\n"
+      },
+      "bodyPreview": "We have a hold on app. $51K for the full amount due Carney per their invoice. I suggest that you authorize payment of an amount sufficient to ensure no liens are filed. Once you can determine that, we can maintain the hold on the balance of the $51K until",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbNQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "internetMessageId": "<CH8PR05MB11166E1B968A1A59DA04FBD98DC532@CH8PR05MB11166.namprd05.prod.outlook.com>",
+      "sentDateTime": "2026-12-11T18:01:52Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-11T18:02:05Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbNQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Lien on the property"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWXQAAAA==",
+      "subject": "Urgent — Onesta payment claim and threatened lien — iSmash Everett",
+      "body": {
+        "contentType": "html",
+        "content": "Tyson, Troy, Jeff, Michael and Ron,\n\nThis morning, Tyson informed me by telephone that Carney allegedly owes Onesta\napproximately $30,000 and that Onesta intends to record a lien relating to the\niSmash Everett project.\n\nAs of this email, I have not received a written claim, invoice ledger, notice\nof intent or recorded lien. This email is intended to promptly verify and\nresolve the matter. Nothing in this email constitutes an admission regarding\nthe amount claimed, the validity of any lien, or any liability of Smash\nDistrict LLC or NW Prime.\n\nPlease confirm by 3:00 PM PT today whether any lien has already been recorded\nand whether Carney admits or disputes Onesta’s claimed balance. Please provide\nthe complete supporting documentation by 10:00 AM PT on Monday, December 14.\n\n  1. Onesta’s exact claimed balance, including an invoice-by-invoice breakdown of charges, payments, credits and any retention.\n  2. The applicable subcontract, approved change orders and corresponding work dates.\n  3. The first and last dates Onesta furnished labor, materials or equipment.\n  4. Copies of any preliminary notice, notice of intent, draft lien or recorded claim, including any recording number and proof of service.\n  5. Carney’s corresponding Onesta payment ledger and proof of payments made.\n  6. Carney’s written position stating whether it admits or disputes the claimed balance and the supporting basis.\n  7. An explanation reconciling the claimed balance with Onesta’s signed and notarized November 16, 2026 final-application waiver identifying $433,979.97 as the amount paid. Please specifically identify whether the claimed amount represents retention, work performed after November 16, unpaid earlier invoices or another category.\n  8. A proposed schedule for resolving the matter and providing a complete lien-free closeout.\n\nPending this reconciliation and appropriate lien protection, I have not\nauthorized release of the remaining Carney disbursement. This is a temporary\nprotective measure and is not a refusal to pay amounts properly due under the\nagreement.\n\nI am available for a Carney–Onesta–Smash District call. Any proposed joint\ncheck, escrow or direct-payment arrangement must be documented in writing,\ncredited dollar-for-dollar against Carney’s account, and accompanied by\nappropriate conditional and unconditional lien releases. If a lien has already\nbeen recorded, the resolution must also provide for its prompt recorded\nsatisfaction.\n\nPlease confirm whether any lien has already been recorded and provide the\nrequested information by the deadline above.\n\nRegards,  \nBharath\n\n  \n\n"
+      },
+      "bodyPreview": "Tyson, Troy, Jeff, Michael and Ron,\r\nThis morning, Tyson informed me by telephone that Carney allegedly owes Onesta approximately $30,000 and that Onesta intends to record a lien relating to the iSmash Everett project.\r\nAs of this email, I have not receiv",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWXQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABHKCk-M_gVJhmuTCtst828=",
+      "internetMessageId": "<DS6P220MB538069BECEBDE74BF28F948FB9C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "sentDateTime": "2026-12-11T18:00:32Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "tyson@onestallc.com",
+            "name": "Tyson Ferreira"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "troy@carneycontracting.com",
+            "name": "Troy Fink"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "mcarney@carneycontracting.com",
+            "name": "Michael Carney"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "jeff@carneycontracting.com",
+            "name": "Jeff Howe"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "ron@carneycontracting.com",
+            "name": "Ron Tobiasz"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-11T18:10:34Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWXQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Urgent — Onesta payment claim and threatened lien — iSmash Everett"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWXgAAAA==",
+      "subject": "Re: Lien on the property",
+      "body": {
+        "contentType": "html",
+        "content": "What does \"I suggest that you authorize payment of an amount sufficient to\nensure no liens are filed.\" mean ? Are they going to provide an invoice or I\nauthorize bank to release 30K to Carney ?\n\n* * *\n\n**From:** Steven Willard <swillard@quaintoak.com>  \n**Sent:** Friday, December 11, 2026 10:01 AM  \n**To:** Bharath Mysore <bharathkumarmn@hotmail.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Subject:** RE: Lien on the property\n\n\n\nWe have a hold on app. $51K for the full amount due Carney per their invoice.\nI suggest that you authorize payment of an amount sufficient to ensure no\nliens are filed. Once you can determine that, we can maintain the hold on the\nbalance of the $51K until you work out the remaining issues with Carney.\n\n\n\nMake sense?  \n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD896F.C9980020)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C88e0ba9cd8934627460308df57b0db4b%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326089248520495%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=oj1pLZacblWOMjKyna2VYvV0mex6rel9XJInvS3ZPrg%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C88e0ba9cd8934627460308df57b0db4b%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326089251904144%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=951bV5N1fHIuiHltOGtddcCkK6K%2B7RhZl8awVxGOJcE%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD896F.C9980020)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 11, 2026 12:58 PM  \n**To:** Steven Willard <swillard@quaintoak.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Subject:** Re: Lien on the property\n\n\n\nI havent got any written confirmation but over phone they mentioned its about\n$30K.\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Friday, December 11, 2026 9:48 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>; Rosemarie\nMoran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** RE: Lien on the property\n\n\n\nBharath,\n\n\n\nYou will need to determine the amount due needed to clear the lien.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD896F.C9980020)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C88e0ba9cd8934627460308df57b0db4b%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326089251945079%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=8TvqTTzO6LueHyl9Sgmm70iaNlGurrn%2FdwbjYXGWd88%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C88e0ba9cd8934627460308df57b0db4b%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326089251988387%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jKboPGt4rAj10Q16E%2Bz7s8ifIAhgrZfZHM06UXrYY2I%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD896F.C9980020)\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Friday, December 11, 2026 12:15 PM  \n**To:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>; Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** Lien on the property  \n**Importance:** High\n\n\n\nHi Guys,\n\nLocal GC (hired by Carney) is putting a lien on the property. I got a call\nfrom local GC about this. How should we proceed ?\n\n\n\nRegards\n\nBharath\n\n"
+      },
+      "bodyPreview": "What does \"I suggest that you authorize payment of an amount sufficient to ensure no liens are filed.\" mean ? Are they going to provide an invoice or I authorize bank to release 30K to Carney ?\r\n________________________________\r\nFrom: Steven Willard <swil",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWXgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "bharathkumarmn@hotmail.com",
+          "name": "Bharath Mysore"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "internetMessageId": "<DS6P220MB538069B562D0733AD9B4B2D3D8C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "sentDateTime": "2026-12-11T18:11:32Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "swillard@quaintoak.com",
+            "name": "Steven Willard"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "RMoran@quaintoak.com",
+            "name": "Rosemarie Moran"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEJAAAA",
+      "receivedDateTime": "2026-12-11T18:11:32Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWXgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Lien on the property"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbNgAAAA==",
+      "subject": "RE: Lien on the property",
+      "body": {
+        "contentType": "html",
+        "content": "It means that I think you need to have another conversation with Carney to\nfind out how much they need to receive so the local contractor does not file a\nlien. I know you don’t want to authorize payment in full until they have\ncompleted all of the work to your satisfaction but if a lien gets filed that\nis a major problem. That’s why we require lien waivers with every advance.  \n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD8971.9F6FD8C0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C2f52d88bfc9f45841fef08df57b2afba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326097113087748%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=D1q3MhqgZvBZOZvTpfzB2SHcXIELGaEF5%2BlpLM%2FB1Wc%3D&reserved=0)**\n__**\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C2f52d88bfc9f45841fef08df57b2afba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326097113129890%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Z6SYxBiUJL3d2GfdVPVwFI%2B2tT0GGi9qStIli8iKzSw%3D&reserved=0)\n__\n\n\n\n![](cid:image002.png@01DD8971.9F6FD8C0)\n\n\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, December 11, 2026 1:12 PM  \n**To:** Steven Willard <swillard@quaintoak.com>; Rosemarie Moran\n<RMoran@quaintoak.com>  \n**Subject:** Re: Lien on the property\n\n\n\nWhat does \"I suggest that you authorize payment of an amount sufficient to\nensure no liens are filed.\" mean ? Are they going to provide an invoice or I\nauthorize bank to release 30K to Carney ?\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Friday, December 11, 2026 10:01 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>; Rosemarie\nMoran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** RE: Lien on the property\n\n\n\nWe have a hold on app. $51K for the full amount due Carney per their invoice.\nI suggest that you authorize payment of an amount sufficient to ensure no\nliens are filed. Once you can determine that, we can maintain the hold on the\nbalance of the $51K until you work out the remaining issues with Carney.\n\n\n\nMake sense?  \n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD8971.9F6FD8C0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C2f52d88bfc9f45841fef08df57b2afba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326097113160439%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=9GvRW6Yt%2BjnmFjteKbP0b4iALQrCcjq6a7GEc%2F9hzlw%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C2f52d88bfc9f45841fef08df57b2afba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326097113188724%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=HZ8s088GxoXcCPOFn8zlt9rdDJy%2Bm3XeYri9haaEgZI%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD8971.9F6FD8C0)\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Friday, December 11, 2026 12:58 PM  \n**To:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>; Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** Re: Lien on the property\n\n\n\nI havent got any written confirmation but over phone they mentioned its about\n$30K.\n\n* * *\n\n**From:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>  \n**Sent:** Friday, December 11, 2026 9:48 AM  \n**To:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>; Rosemarie\nMoran <[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** RE: Lien on the property\n\n\n\nBharath,\n\n\n\nYou will need to determine the amount due needed to clear the lien.\n\n\n\n**Steven Willard**\n\nCommercial Relationship Manager/SBA Team Leader\n\n![](cid:image001.png@01DD8971.9F6FD8C0)\n\n**Delaware Valley Office** (Corporate Office)\n\n501 Knowles Avenue\n\nSouthampton, PA 18966  \nO: 215.364.4059\n\nM: 518.339.9345  \nF:  215.364.4650  \n[swillard@quaintoak.com](mailto:swillard@quaintoak.com)\n\n\n\n**Visit Us On-Line\nat**[**QuaintOak.com**](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.quaintoak.com%2F&data=05%7C02%7C%7C2f52d88bfc9f45841fef08df57b2afba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326097113218266%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=WbqziWeqQJk6X8BL4QVF4midHVUY9ZfYyfzHwZIFl2g%3D&reserved=0)\n\n** **\n\n[ Please Click Here to Transfer a Secured\nFile](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fquaintoak.sharefile.com%2Fr-\nrbec6322725544df2a143d1d27fd512f2&data=05%7C02%7C%7C2f52d88bfc9f45841fef08df57b2afba%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639326097113248288%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=qAimmr3UnV9FpJwGQbH5Q22aS3AsKwD6Y1eGq%2BWKGFU%3D&reserved=0)\n\n\n\n![](cid:image002.png@01DD8971.9F6FD8C0)\n\n\n\n**From:** Bharath Mysore\n<[bharathkumarmn@hotmail.com](mailto:bharathkumarmn@hotmail.com)>  \n**Sent:** Friday, December 11, 2026 12:15 PM  \n**To:** Steven Willard\n<[swillard@quaintoak.com](mailto:swillard@quaintoak.com)>; Rosemarie Moran\n<[RMoran@quaintoak.com](mailto:RMoran@quaintoak.com)>  \n**Subject:** Lien on the property  \n**Importance:** High\n\n\n\nHi Guys,\n\nLocal GC (hired by Carney) is putting a lien on the property. I got a call\nfrom local GC about this. How should we proceed ?\n\n\n\nRegards\n\nBharath\n\n"
+      },
+      "bodyPreview": "It means that I think you need to have another conversation with Carney to find out how much they need to receive so the local contractor does not file a lien. I know you don’t want to authorize payment in full until they have completed all of the work to",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbNgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "swillard@quaintoak.com",
+          "name": "Steven Willard"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "internetMessageId": "<CH8PR05MB111669ADD0C876A580F926938DC532@CH8PR05MB11166.namprd05.prod.outlook.com>",
+      "sentDateTime": "2026-12-11T18:15:00Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-11T18:15:11Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbNgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "RE: Lien on the property"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbNwAAAA==",
+      "subject": "Re: Urgent — Onesta payment claim and threatened lien — iSmash Everett",
+      "body": {
+        "contentType": "html",
+        "content": "Bharath,\n\n  \n\nThis is the fallout of you rejecting to send payments for work that have been\ncompleted and holding us hostage.\n\n  \n\nYou forced our hand to do work in the balancing that was outside of scope,\nthat we did it as a concession, and you still haven’t sent payment.\n\n  \n\nYou owe 10% of your final contract, we will also be filing liens unless we\nreceive payment.\n\n  \n\nTroy Fink\n\nClient Relations\n\nCarney Contracting Services, Inc.\n\n405 Estates Ct.\n\nNewtown, PA 18940\n\nC: 215-906-3474\n\n  \n\n* * *\n\n**From:** Bharath Mysore <bharathkumarmn@hotmail.com>  \n**Sent:** Friday, 11 December 2026 10:10:26  \n**To:** Tyson Ferreira <tyson@onestallc.com>; Troy Fink\n<troy@carneycontracting.com>; Michael Carney <mcarney@carneycontracting.com>;\nJeff Howe <jeff@carneycontracting.com>; Ron Tobiasz\n<ron@carneycontracting.com>  \n**Subject:** Urgent — Onesta payment claim and threatened lien — iSmash\nEverett\n\n\n\nTyson, Troy, Jeff, Michael and Ron,\n\nThis morning, Tyson informed me by telephone that Carney allegedly owes Onesta\napproximately $30,000 and that Onesta intends to record a lien relating to the\niSmash Everett project.\n\nAs of this email, I have not received a written claim, invoice ledger, notice\nof intent or recorded lien. This email is intended to promptly verify and\nresolve the matter. Nothing in this email constitutes an admission regarding\nthe amount claimed, the validity of any lien, or any liability of Smash\nDistrict LLC or NW Prime.\n\nPlease confirm by 3:00 PM PT today whether any lien has already been recorded\nand whether Carney admits or disputes Onesta’s claimed balance. Please provide\nthe complete supporting documentation by 10:00 AM PT on Monday, December 14.\n\n  1. Onesta’s exact claimed balance, including an invoice-by-invoice breakdown of charges, payments, credits and any retention.\n  2. The applicable subcontract, approved change orders and corresponding work dates.\n  3. The first and last dates Onesta furnished labor, materials or equipment.\n  4. Copies of any preliminary notice, notice of intent, draft lien or recorded claim, including any recording number and proof of service.\n  5. Carney’s corresponding Onesta payment ledger and proof of payments made.\n  6. Carney’s written position stating whether it admits or disputes the claimed balance and the supporting basis.\n  7. An explanation reconciling the claimed balance with Onesta’s signed and notarized November 16, 2026 final-application waiver identifying $433,979.97 as the amount paid. Please specifically identify whether the claimed amount represents retention, work performed after November 16, unpaid earlier invoices or another category.\n  8. A proposed schedule for resolving the matter and providing a complete lien-free closeout.\n\nPending this reconciliation and appropriate lien protection, I have not\nauthorized release of the remaining Carney disbursement. This is a temporary\nprotective measure and is not a refusal to pay amounts properly due under the\nagreement.\n\nI am available for a Carney–Onesta–Smash District call. Any proposed joint\ncheck, escrow or direct-payment arrangement must be documented in writing,\ncredited dollar-for-dollar against Carney’s account, and accompanied by\nappropriate conditional and unconditional lien releases. If a lien has already\nbeen recorded, the resolution must also provide for its prompt recorded\nsatisfaction.\n\nPlease confirm whether any lien has already been recorded and provide the\nrequested information by the deadline above.\n\nRegards,  \nBharath\n\n  \n\n"
+      },
+      "bodyPreview": "Bharath,\r\n\r\nThis is the fallout of you rejecting to send payments for work that have been completed and holding us hostage.\r\n\r\nYou forced our hand to do work in the balancing that was outside of scope, that we did it as a concession, and you still haven’t",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbNwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "from_recipient": {
+        "emailAddress": {
+          "address": "troy@carneycontracting.com",
+          "name": "Troy Fink"
+        }
+      },
+      "sender": {
+        "emailAddress": {
+          "address": "troy@carneycontracting.com",
+          "name": "Troy Fink"
+        }
+      },
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABHKCk-M_gVJhmuTCtst828=",
+      "internetMessageId": "<LV2PR11MB3794632B79AB8B0178EC5A75E3D5532@LV2PR11MB379463.namprd11.prod.outlook.com>",
+      "sentDateTime": "2026-12-11T18:15:14Z",
+      "flag": {
+        "flagStatus": "notFlagged",
+        "startDateTime": null,
+        "dueDateTime": null,
+        "completedDateTime": null
+      },
+      "toRecipients": [
+        {
+          "emailAddress": {
+            "address": "bharathkumarmn@hotmail.com",
+            "name": "Bharath Mysore"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "tyson@onestallc.com",
+            "name": "Tyson Ferreira"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "mcarney@carneycontracting.com",
+            "name": "Michael Carney"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "jeff@carneycontracting.com",
+            "name": "Jeff Howe"
+          }
+        },
+        {
+          "emailAddress": {
+            "address": "ron@carneycontracting.com",
+            "name": "Ron Tobiasz"
+          }
+        }
+      ],
+      "ccRecipients": [],
+      "bccRecipients": [],
+      "parent_folder_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAuAAADA2tUiFj-9k_OYHH6pBAo_gEARPm-s742-kq1G05hoJ2zSAAAAgEMAAAA",
+      "receivedDateTime": "2026-12-11T18:15:20Z",
+      "isRead": true,
+      "categories": [],
+      "has_attachments": false,
+      "inReplyTo": null,
+      "references": null,
+      "isDraft": false,
+      "display_url": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbNwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem",
+      "display_title": "Re: Urgent — Onesta payment claim and threatened lien — iSmash Everett"
+    }
+  ]
+}
+

@@ -1,0 +1,76 @@
+MEETING EVIDENCE REVIEW
+Carney - Quaint Oak - Smash District
+Date: December 14, 2026
+Meeting time shown by Read.ai: 10:15 AM-10:40 AM PT
+Read.ai meeting ID: 01M9TVJNA8PS0TWV9DNV3KQ7YK
+Source URL: https://app.read.ai/analytics/meetings/01M9TVJNA8PS0TWV9DNV3KQ7YK/transcript
+
+PRESERVATION
+Exact raw export:
+/Users/bmysoren/prep/ismash/evidence/read_ai/raw_exports/2026-12-14-carney-quaint-oak-smash-district.txt
+
+Working transcript copy:
+/Users/bmysoren/prep/ismash/evidence/read_ai/transcripts/2026-12-14-carney-quaint-oak-smash-district.txt
+
+SHA-256 for both preserved copies:
+e3b34074554e64ce1b247b616d5dad72f201ef0d2cb1fd6e8eed51b5c9e8296d
+
+CAUTION
+This is an automated Read.ai transcript. Speaker attribution and wording may contain errors. Preserve the raw text, and verify important passages against the recording before using an exact quotation in a formal filing or sworn statement.
+
+KEY EVIDENCE
+
+1. Quaint Oak confirmed the funds remain held and require Bharath's written authorization.
+   - 5:34-5:56: Steve Willard said the remaining loan funds were placed in an account with a hold and described it as effectively an escrow situation.
+   - 6:10-6:13: Steve stated that release of the hold, in full or in part, requires Bharath's written authorization.
+   - No payment authorization was given during this meeting.
+
+2. Carney described Onesta's demand as an unapproved approximately $18,000 delay charge.
+   - 3:09-4:36: Mike Carney said the claimed delay arose during the fire-alarm waiting period and that nobody signed or approved the charge.
+   - 5:10: Troy Fink stated that Carney had received unconditional waivers for Onesta's entire contract scope.
+   - 6:38 and 10:01: Mike repeatedly stated that the Onesta charge lacked a signed approval and that Carney treated it as invalid.
+
+3. Carney said it had paid Onesta and would defend against an Onesta claim.
+   - 8:20: Mike stated that Onesta had accepted rejection of the delay change order and had been paid in full, including all approved change orders.
+   - 13:23-13:32: Mike said Onesta had no billable right to lien and, if it filed, it would be Carney's responsibility to refute it.
+   - 15:22: Mike said Carney would provide its backup, refute any claims and "step in the gap."
+   - 16:46: Mike said Carney would fight Onesta rather than requiring Bharath to fight it.
+
+4. Carney offered a written MOU covering potential Onesta lien claims.
+   - 19:11: Mike proposed signing a memorandum of understanding stating that Carney would handle any potential Onesta lien claims and the required documentation.
+   - This was an offer during the call, not a completed or signed agreement.
+
+5. Carney also threatened its own lien for nonpayment.
+   - 11:23: Troy said Carney had no control over what Onesta might say.
+   - 11:39-12:18: Troy demanded immediate payment of $40,000 and stated that Carney would lien the property.
+
+6. Carney made a potentially important inconsistent statement about the Onesta charge.
+   - Throughout the call, Mike described Onesta's delay charge as unsigned, unapproved and invalid.
+   - At 16:57, Mike nevertheless said that if Onesta refused to resolve the matter, Carney would have to revise its invoice to Bharath to include that change order.
+   - Bharath immediately rejected that position because he had not approved the charge.
+   - This inconsistency should be resolved in writing before any reliance on Carney's assurances.
+
+7. Quaint Oak recommended payment but did not provide contractual lien protection.
+   - 20:13-22:11: Steve characterized Onesta as Carney's subcontractor problem and suggested Bharath could authorize $40,000 or the final balance, while retaining funds for punch-list work if appropriate.
+   - Steve described reliance on Carney as taking it "on faith." This is advice expressed during the call, not an Onesta release, indemnity, bond or recorded lien discharge.
+
+8. Bharath did not authorize payment during the meeting.
+   - 22:11: Bharath stated not to make payment until there was clarity, said he would review Carney's documents with counsel, and would get back to the parties before releasing payment.
+   - 24:15: Bharath said he would wait to see whether a lien appeared online, consult counsel, send counsel the documents, and then bring Mike into a call.
+   - Any statement about making a future full payment was conditional on document review and did not constitute present written authorization to Quaint Oak.
+
+9. Mike agreed to participate in a legal-review call.
+   - 22:43-23:46: Mike asked to join Bharath's call with counsel, offered to explain Carney's documentation, and said Carney would make itself available.
+
+DOCUMENTS TO REQUEST BASED ON THIS MEETING
+
+1. The signed MOU Mike offered at 19:11. It should state that Carney will, at its own cost, defend, resolve, release or bond off every Onesta lien or lien claim arising from Carney's subcontract, and that this obligation survives payment to Carney.
+2. Carney's complete Onesta backup: subcontract, approval/change-order log, rejection of the delay charge, payment ledger, proof of cleared payments and every Onesta waiver.
+3. Written reconciliation explaining whether Carney contends Onesta's current balance is exactly zero.
+4. Written confirmation that Carney will not pass the disputed Onesta delay charge through to Smash District without a signed, authorized change order.
+5. If Onesta records a lien: the filed lien, recording number, Carney's stated response plan and deadline, and the eventual recorded release or lien-release bond.
+6. Quaint Oak confirmation that the hold remains in place unless and until Bharath gives a separate written authorization specifying the exact amount.
+
+BOTTOM LINE
+
+The transcript supports that Carney assumed responsibility for contesting an Onesta claim and offered written lien protection through an MOU. It also records Carney's own lien threat and a contradictory suggestion that it might pass Onesta's rejected charge to Bharath. The bank confirmed that funds cannot be released without Bharath's written authorization, and Bharath did not give that authorization during this meeting.

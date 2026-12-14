@@ -1,0 +1,131 @@
+Smash District LLC insurance proposal - coverage summary
+Reviewed: December 7, 2026
+Source proposal date: December 3, 2026
+
+Status
+
+This is a quotation/application, not proof of bound coverage. Policy numbers are
+blank/placeholders. Page 1 says Leavitt will request issuance and send a binder
+only after receiving signed forms and payment; page 27 states that the
+application does not constitute a binder.
+
+Named insured and premises (page 2)
+
+- Named insured: Smash District LLC, DBA iSmash of Everett
+- Premises: 607 SE Everett Mall Way, Suite 1, Everett, WA 98208
+- Summary term: December 7, 2026 through December 7, 2027
+- Additional insureds shown: NW Prime Properties, Inc.; "Smash Franchising LLC"
+- Quaint Oak Bank shown only as Mortgagee at 501 Knowles Avenue,
+  Southampton, PA 18966
+
+Property coverage (page 3)
+
+- Contents/BPP: $50,000; replacement cost; 80% coinsurance; Special Form;
+  $1,000 deductible
+- Tenant improvements/betterments: $500,000; replacement cost; 80%
+  coinsurance; Special Form; $1,000 deductible
+- Business income and extra expense: $177,500; Agreed Value; Special Form;
+  1/6 Monthly Indemnity
+- Outdoor signs: $2,500; Special Form; $1,000 deductible
+- Building/plate glass: $50,000; Special Form; $1,000 deductible
+- Wind/hail deductible: $1,000
+- Flood and earthquake: excluded
+- Scheduled area: 6,020 square feet
+- Utility Services-Time Element is listed in the form schedule, but no limit,
+  waiting period, or exact trigger is stated in the proposal
+- No Equipment Breakdown/Boiler & Machinery coverage is shown
+
+Commercial general liability (page 6)
+
+- Occurrence form
+- Each occurrence: $1,000,000
+- General aggregate: $2,000,000
+- Products/completed operations aggregate: $2,000,000
+- Personal and advertising injury: $1,000,000
+- Fire damage/rented-premises limit: $100,000
+- Medical payments: excluded
+- Deductible: $2,500
+- Umbrella/excess: $2,000,000
+
+Auditable sales basis (page 6)
+
+- General store: $1,000
+- Smash/breakroom: $107,750
+- Paint-splatter rooms: $67,750
+- Food sales: $1,000
+- Private parties/events: included
+- Total explicitly rated sales: $177,500
+
+Important GL exclusions listed on pages 7-9
+
+- Assault or battery
+- Firearms/ammunition
+- Cyber and privacy liability
+- Total pollution
+- Communicable disease
+- Silica
+- Medical payments
+- Employment-related practices
+- Certain amusement rides/devices
+
+The actual amusement-device form should be reviewed to ensure it does not
+restrict any core iSmash attraction. The schedule lists an automatic additional
+insured form for qualifying non-construction contracts but does not show
+primary/noncontributory or waiver-of-subrogation endorsements.
+
+Umbrella/excess limitations (pages 10-11 and 22)
+
+The $2,000,000 excess layer is narrower than the primary GL. Listed exclusions
+include assault/battery, total auto, liquor liability, contractual liability,
+damage to rented/occupied premises, employer's liability, bodily injury to
+contractors/subcontractors, cyber/privacy, and intellectual property.
+
+Premium (pages 1 and 12)
+
+- General liability: $7,000.00
+- Property: $3,788.00
+- Business income: included
+- Umbrella: $3,040.00
+- Taxes and fees: $612.67
+- Total including terrorism: $14,440.67
+- Stated total excluding terrorism: $14,302.67
+- Down-payment option: $3,688.17, requiring a separate premium-finance agreement
+- Policy is auditable and has a 25% minimum-earned premium
+
+Explicitly not included (page 12)
+
+- Inland marine/equipment
+- Crime
+- Business auto
+- Cyber
+- Workers' compensation
+- Employment-practices liability
+- Flood
+- Earthquake
+- Sexual abuse/molestation
+- Assault and battery
+
+Corrections and written confirmations needed before binding
+
+1. Effective-date conflict: page 2 and ACORD 125 use 12/07/2026-12/07/2027;
+   specimen form schedules use 11/30/2026; ACORD 131 shows the underlying
+   package as 11/30/2026-11/30/2027.
+2. Correct the franchisor's legal name if it should be iSmash Franchising LLC,
+   not "Smash Franchising LLC."
+3. Quaint Oak is shown only as Mortgagee. The proposal does not demonstrate the
+   required certificate-holder/additional-insured and lender-loss-payee roles,
+   non-invalidation wording, or cancellation notice.
+4. Page 9 lists a Sexual Misconduct Liability form, while page 12 says Sexual
+   Abuse/Molestation is not included. Obtain the actual form and a written
+   coverage/sublimit answer.
+5. Page 6 excludes medical payments, while ACORD 131 page 22 shows $1,000.
+6. Page 12 excludes workers' compensation, while page 22 displays employer's
+   liability limits without identifying an underlying policy.
+7. Confirm the insurer/carrier for every line; the ACORD application says only
+   "Marketing," while the terrorism forms name Cincinnati Specialty
+   Underwriters Insurance Company.
+8. Obtain the actual binder, declarations, and endorsements before treating the
+   quotation as insurance coverage.
+
+Preserved source copy SHA-256:
+cb0c246d738503124d35317c27956e69e0233fef28dae1f88513508934aad995

@@ -1,0 +1,59 @@
+iSmash incremental Outlook email refresh
+Checked through: December 10, 2026, 10:06 PM PST
+
+Coverage
+- Baseline: December 8, 2026, 8:30:17 AM PST (/Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0826_refresh.json)
+- Broad scan: 332 unique provider results across 12 pages; 306 were strictly after the baseline.
+- Selected: 40 project/business-relevant messages from December 8, 2026, 12:52 PM PST through December 10, 2026, 9:48 PM PST.
+- Sealing recheck: 28 recent messages reviewed; 4 newer unrelated message(s) and zero newer project-relevant messages.
+- Mailbox handling was read-only.
+
+Key developments
+1. Carney closeout
+   - Bharath sent a new follow-up to Troy and Jeff at 9:48 PM PST on December 10, copying Michael Carney.
+   - It says the CO difference, HVAC and water-fountain issues have been addressed and asks Carney to close the remaining items and account.
+   - No inbound Carney response, revised final invoice, closeout agreement, payment authorization or completion confirmation appeared.
+
+2. Insurance and Quaint Oak
+   - Leavitt submitted coverage for binding effective December 9, 2026. Signed proposal/financing documents and initial, revised and final certificates are preserved.
+   - Quaint Oak requested corrected property additional-interest details and the liability certificate-holder address.
+   - The final liability COI reflects Quaint Oak Bank ISAOA/ATIMA at 501 Knowles Avenue, Southampton, PA 18966, with liability/umbrella periods 12/09/2026-12/09/2027.
+   - Important discrepancy: the final EPI appears to show the property-policy period as 12/09/2027-12/09/2028, inconsistent with the December 9, 2026 binding-effective date. Request a corrected EPI or written confirmation.
+   - No Quaint Oak acceptance arrived after the final certificates.
+   - Premium finance: $14,302.67 premium; $3,688.17 down; $10,614.50 financed; $838.20 finance charge; 16.88% APR; ten $1,145.27 payments beginning January 9, 2027.
+   - Bharath supplied the Washington L&I certificate because the placed policies do not include Workers' Compensation.
+
+3. SBA/lender transactions
+   - Alerts show a $73,179.91 Draw #6 loan advance and a later $10,000 DDA-to-DDA transfer.
+   - Four alerts describe one underlying $2,421 withdrawal, not four separate withdrawals.
+   - No email identifies these transactions as a final Carney payment.
+
+4. HVAC, landlord and fire alarm
+   - Bharath reported the middle unit had airflow but no heat after the December 7 balancing visit.
+   - Katie/Motion said JH Kelly would send a technician; no result is yet in email.
+   - Bay Alarm obtained approval to replace smoke detectors with heat detectors and supplied a quote. Katie said the work would be tenant-paid at this time; no installation or final code/permit record appeared.
+   - Bay Alarm said Alex/NW Prime remains the contract signer even if invoices are redirected to the tenant. A separate tenant contract may be needed.
+   - Bharath re-sent the signed emergency-notification form; no confirmation of the update appeared.
+   - Motion forwarded Bay Alarm invoice 466660, requested water-heater information by December 14 and sent two potential-water-leak photographs.
+
+5. ROLLER
+   - Ticket 00260795 was marked for resolution after inactivity. A reply can reopen support.
+
+No-change findings
+- No new authored message from Onesta, iSmash corporate, the City of Everett, UCS, Omni Mechanical, Insurance Allies or IFS.
+- No Carney closeout resolution, unconditional final release, payment confirmation or written completion of the remaining closeout items.
+- No lender acceptance of the final certificates and no correction/confirmation of the final EPI period.
+- No JH Kelly repair result, heat-detector installation or Bay Alarm account-transfer confirmation.
+
+Attachments
+- 75 attachment records: 22 non-inline attachments connector-materialized and 53 inline images retained as metadata.
+- 15 non-inline attachments have local hashed copies; 7 additional message copies are preserved by stable connector file ID.
+- Local attachment directory: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/
+- Insurance mapping/visual-review manifest: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/insurance_attachment_manifest_2026-12-10.json
+- Expiring signed download URLs were not retained.
+
+Authoritative evidence
+- Archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_2206_refresh.json
+- Summary: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_2206_refresh_summary.txt
+- Integrity manifest: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_2206_refresh_integrity.json
+

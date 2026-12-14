@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-12-14T19:48:46Z",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "2026-12-14_1148_refresh.json",
+      "sha256": "a600ceadc2442609062e94838ce4713dae1497b946e904d6c2e9f5be1bb096b0"
+    },
+    {
+      "path": "2026-12-14_1148_refresh_summary.txt",
+      "sha256": "b786e024a1a00d50a916523478eaa768a3b23193b5f4be67f352a8277c836f4b"
+    }
+  ],
+  "baseline": {
+    "path": "2026-12-14_1142_refresh.json",
+    "sha256": "953fc2808f50be1c18b7cf4cadecc135ec2f2290517a990159c2403bececd148"
+  },
+  "note": "Hashes computed from local files after creation. All prior evidence preserved unchanged. No mailbox mutation or attachment download."
+}

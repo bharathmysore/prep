@@ -1,0 +1,231 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-08T16:25:24Z",
+  "generated_at_local": "2026-12-08T08:25:24-08:00",
+  "timezone": "America/Los_Angeles",
+  "mailbox_access": "read_only",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-05_2301_refresh.json",
+    "archive_sha256": "b0fabaf9ab6f49f873c9407529f120ed3e54ac7cc20e9a30ed94e8fe66a22382",
+    "verified_through_utc": "2026-12-06T07:01:28Z",
+    "verified_through_local": "2026-12-05T23:01:28-08:00"
+  },
+  "scope": {
+    "tracked_parties": [
+      "Carney Contracting and its personnel",
+      "Onesta LLC",
+      "iSmash Franchising and corporate personnel",
+      "NW Prime, Alex Jo and Motion Property Group",
+      "City of Everett and construction/inspection contacts",
+      "Quaint Oak Bank, IFS and loan-closing contacts",
+      "Leavitt, Ashley Michalson and prior insurance vendors",
+      "Bay Alarm, JH Kelly and other facility vendors",
+      "UCS security/camera support",
+      "Read AI meeting summaries relevant to iSmash"
+    ],
+    "search_window_local": "After 2026-12-05 23:01:28 PST through 2026-12-08 08:25:24 PST",
+    "excluded": "Unrelated personal, recruiting, retail, marketing, newsletter and spam mail."
+  },
+  "findings": [
+    "Quaint Oak confirmed that the proposed insurance coverages are acceptable under page 6 of the signed commitment, but requested proof of actual coverage as soon as possible. No binder, declarations, certificate or later confirmation of bound coverage was found by the boundary.",
+    "Quaint Oak asked whether it could submit the Carney payment. Bharath replied on December 7 at 1:29 PM PST that Carney had not closed the remaining items and expressly instructed the bank not to make any payment yet. No later authorization or disbursement confirmation was found.",
+    "IFS advised that Builder's Risk and General Liability evidence associated with policy/evidence CP 2705757A expires December 14, 2026. It requested renewal certificates or full declarations for replacement policies and specified Quaint Oak's required additional-interest wording.",
+    "Ashley Michalson followed up and offered to speak directly with Quaint Oak. Her thread confirms that binders will be requested only after the payment method/payment and required signed documents are completed.",
+    "Bay Alarm submitted a request to evaluate replacing smoke detectors with heat detectors in the affected rooms, subject to code requirements and approval. No approval, implementation schedule or final technical decision was found.",
+    "Bharath sent Bay Alarm an updated active-monitoring/emergency-notification form as Image.jpeg on December 7. Dianna Williams replied on December 8 that the form was not attached/available to her and asked that it be resent.",
+    "Bharath reported to Motion Property Group that the middle HVAC unit still produced no heat after the second balancing visit within two weeks, requested investigation and unit-specific balancing, and noted that balancing had already been paid for twice. No landlord response was found by the boundary.",
+    "UCS escalated the intermittently offline camera to distribution for RMA handling after Bharath reported that wiring had been ruled out by swapping the camera with a working unit. A final RMA decision or replacement date is still pending.",
+    "ManageBuilding confirmed a December 6 payment of $502 from bank account ending 2407. Its detailed statement shows the 607 Marketplace Suite 1 account balance as $0.00 after the payment and $3 EFT fee.",
+    "Motion Property Group issued a general 607 Building notice about cooking-oil and food-waste disposal after a grease spill. This was a building-wide operational notice and did not identify iSmash as responsible.",
+    "Read AI issued an automated weekly recap referencing the December 4 Everett weekly call. It is a summary/link rather than a newly downloaded transcript."
+  ],
+  "messages": [
+    {
+      "received_local": "2026-12-06T09:18:09-08:00",
+      "received_utc": "2026-12-06T17:18:09Z",
+      "sender": "katie@motionpg.com",
+      "subject": "607 Building - New Used Cooking Oil Disposal Containers & Proper Disposal of Used Cooking Grease and Food Waste",
+      "direction": "received",
+      "summary": "Building-wide grease and food-waste disposal rules; warns of cleanup charges up to $1,000 and City fines up to $1,000. It does not identify iSmash as the tenant responsible for the spill.",
+      "has_attachments": true,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pj8AAAA="
+    },
+    {
+      "received_local": "2026-12-06T09:56:48-08:00",
+      "received_utc": "2026-12-06T17:56:48Z",
+      "sender": "mail@managebuilding.com",
+      "subject": "Thanks for your payment for 607 Marketplace - 1",
+      "direction": "received",
+      "summary": "Confirms $502 payment on December 6 from account ending 2407. Detailed statement ends at a $0.00 balance after the $3 EFT fee.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pkAAAAA="
+    },
+    {
+      "received_local": "2026-12-07T07:19:41-08:00",
+      "received_utc": "2026-12-07T15:19:41Z",
+      "sender": "Divya83bkmn@outlook.com",
+      "original_sender": "servicing@innovfs.net",
+      "subject": "Fw: 1st Attempt Insurance Due on behalf of Quaint Oak Bank",
+      "direction": "received_forward",
+      "summary": "IFS says Builder's Risk and General Liability evidence for loan ending 89102 is due to expire December 14, 2026; asks for certificates or full declarations and Quaint Oak additional-interest wording.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkZfAAAAA=="
+    },
+    {
+      "received_local": "2026-12-07T08:09:54-08:00",
+      "received_utc": "2026-12-07T16:09:54Z",
+      "sender": "ashley-michalson@leavitt.com",
+      "subject": "RE: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26",
+      "direction": "received",
+      "summary": "Ashley asked how the bank discussion went and offered to speak directly with Quaint Oak. No binder or issued policy was attached.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkZhwAAAA=="
+    },
+    {
+      "received_local": "2026-12-07T08:23:41-08:00",
+      "received_utc": "2026-12-07T16:23:41Z",
+      "sender": "Marius.Artis@bayalarm.com",
+      "subject": "Re: [EXTERNAL] RE: 607 Building - Suite 1, Onsite Meeting 12/3 @ 11 AM",
+      "direction": "received",
+      "summary": "Bay Alarm submitted a request to evaluate replacing affected-room smoke detectors with heat detectors, subject to code and approval, and said a status update would follow.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmAAAAA="
+    },
+    {
+      "received_local": "2026-12-07T08:40:18-08:00",
+      "received_utc": "2026-12-07T16:40:18Z",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: Smash District Compliance and Final Payment Update",
+      "direction": "sent_copy",
+      "summary": "Bharath asked Quaint Oak whether the proposed insurance coverage was acceptable or needed changes.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWSwAAAA=="
+    },
+    {
+      "received_local": "2026-12-07T09:59:33-08:00",
+      "received_utc": "2026-12-07T17:59:33Z",
+      "sender": "executiveassistant@e.read.ai",
+      "subject": "Weekly Kickoff | Mon, November 30th - Sun, December 6th | Read AI",
+      "direction": "received",
+      "summary": "Automated weekly recap referencing the December 4 Everett weekly call and its action items/questions; not a full transcript attachment.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjjk8wgAAAA=="
+    },
+    {
+      "received_local": "2026-12-07T11:37:00-08:00",
+      "received_utc": "2026-12-07T19:37:00Z",
+      "sender": "RMoran@quaintoak.com",
+      "subject": "RE: Smash District Compliance and Final Payment Update",
+      "direction": "received",
+      "summary": "Rose Moran said the proposed coverages are fine under page 6 of the signed commitment, asked for proof of coverage as soon as possible, and asked whether she could submit the Carney payment.",
+      "has_attachments": true,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkZnQAAAA=="
+    },
+    {
+      "received_local": "2026-12-07T13:29:17-08:00",
+      "received_utc": "2026-12-07T21:29:17Z",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: Smash District Compliance and Final Payment Update",
+      "direction": "sent_copy",
+      "summary": "Bharath said Carney had not closed the remaining items other than the change-order issue and instructed Quaint Oak: Please DO NOT make any payment yet.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWTQAAAA=="
+    },
+    {
+      "received_local": "2026-12-07T13:51:21-08:00",
+      "received_utc": "2026-12-07T21:51:21Z",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: iSmash Everett",
+      "direction": "sent_copy",
+      "summary": "Bharath reported an intermittently offline camera and said wiring had been ruled out by swapping it with a working camera.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWTgAAAA=="
+    },
+    {
+      "received_local": "2026-12-07T15:23:44-08:00",
+      "received_utc": "2026-12-07T23:23:44Z",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: iSMASH - Onsite Meeting and Follow-Up",
+      "direction": "sent_copy",
+      "summary": "Bharath reported that the middle HVAC unit still produced no heat after the second balancing visit in two weeks and asked Motion to investigate and balance that unit. He noted having paid twice for balancing and expected the unit to have been repaired the prior Thursday.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWTwAAAA=="
+    },
+    {
+      "received_local": "2026-12-07T19:30:07-08:00",
+      "received_utc": "2026-12-08T03:30:07Z",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "direction": "sent_copy",
+      "summary": "Bharath told Bay Alarm the updated active-monitoring/emergency-notification form was attached. Outlook contains a non-inline Image.jpeg, preserved locally.",
+      "has_attachments": true,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWUAAAAA=="
+    },
+    {
+      "received_local": "2026-12-08T05:32:37-08:00",
+      "received_utc": "2026-12-08T13:32:37Z",
+      "sender": "sgodfrey@ucs-corp.com",
+      "subject": "RE: iSmash Everett",
+      "direction": "received",
+      "summary": "Scott Godfrey passed the camera issue to distribution to determine how to handle the RMA and will update after receiving a response.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkZ3QAAAA=="
+    },
+    {
+      "received_local": "2026-12-08T08:14:55-08:00",
+      "received_utc": "2026-12-08T16:14:55Z",
+      "sender": "Dianna.Williams@bayalarm.com",
+      "subject": "RE: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "direction": "received",
+      "summary": "Dianna said the form was not attached/available to her and asked Bharath to send it again.",
+      "has_attachments": false,
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkZ9AAAAA=="
+    }
+  ],
+  "attachment_inventory": [
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkZnQAAAA==",
+      "source_subject": "RE: Smash District Compliance and Final Payment Update",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJjjkZnQAAAAESABAAK7Pv5Uy8lEaUJmAgJdSfhw==",
+      "name": "Commitment Letter - Signed - Updated (1).pdf",
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-08/Commitment Letter - Signed - Updated (1).pdf",
+      "local_size_bytes": 718332,
+      "outlook_metadata_size_bytes": 718760,
+      "sha256": "065af07224513f3a6ba4844be91d241db2106476eacea13b222caafe5ea20457",
+      "validation": "Valid unencrypted PDF 1.7; 13 pages"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWUAAAAA==",
+      "source_subject": "Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJjjoWUAAAAAESABAAwiJpBU69SEOsdIgiaxY0rA==",
+      "name": "Image.jpeg",
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-08/Image.jpeg",
+      "local_size_bytes": 6640762,
+      "outlook_metadata_size_bytes": 6654271,
+      "sha256": "9345a1009a7cf711be127ee6edb05ef9ab4392442175eed67786d1b237bc9e5e",
+      "validation": "JPEG; 3024 x 4032; complete JPEG end marker"
+    }
+  ],
+  "explicit_non_findings": [
+    "No new direct email from Carney, Troy Fink, Ron Tobiasz, Jeff Carney or Michael Carney.",
+    "No new direct email from Onesta LLC.",
+    "No new direct email from Alex Jo or NW Prime. Alex was copied on the Bay Alarm status message only.",
+    "No new City of Everett email.",
+    "No new direct email from iSmash Franchising, Steven Shortino, Scott Laviano or iSmash Support.",
+    "No new direct message from JH Kelly and no written HVAC service/repair report.",
+    "No insurance binder, declarations, COI, issued-policy proof or Quaint Oak confirmation of receipt/acceptance of bound coverage.",
+    "No later authorization to release Carney payment and no evidence of disbursement.",
+    "No approved heat-detector substitution or installation schedule.",
+    "No final camera RMA approval or replacement date.",
+    "No mailbox state was changed and no prior evidence was deleted."
+  ],
+  "immediate_actions": [
+    "Resend the completed Bay Alarm emergency-notification form, preferably as a PDF, and ask Dianna to confirm receipt and monitoring-contact activation in writing.",
+    "Complete the Leavitt binding requirements and send Quaint Oak/IFS the actual binder or declarations before the December 14 evidence expiration; confirm the lender's required interest wording is shown.",
+    "Keep the bank's Carney-payment hold in place unless and until Bharath sends a later written authorization.",
+    "Request a written response and service timeline from Motion/JH Kelly for the middle HVAC unit that still produces no heat.",
+    "Follow up with Bay Alarm for the code-review decision and schedule on the proposed heat-detector substitution.",
+    "Await or request the UCS RMA decision and replacement timetable for the camera."
+  ]
+}

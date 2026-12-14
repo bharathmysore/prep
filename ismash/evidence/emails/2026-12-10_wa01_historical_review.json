@@ -1,0 +1,1602 @@
+{
+  "schema_version": "1.0",
+  "review_date": "2026-12-10",
+  "title": "wa01@ismashusa.com historical Outlook review",
+  "scope": {
+    "mailbox_query": "\"wa01@ismashusa.com\" received>=2024-01-01",
+    "mailbox_review_window_start": "2024-01-01",
+    "reviewed_through": "2026-12-10",
+    "timezone_for_display": "America/Los_Angeles",
+    "method": "Read-only Outlook exact-address search, fully paginated, then deduplicated by Outlook message ID. The strict inventory contains every hit sharing a conversation ID with a message whose current From, To, or Cc header contains wa01@ismashusa.com.",
+    "counts": {
+      "exact_address_hits": 70,
+      "direct_current_header_messages": 51,
+      "direct_to_wa01": 20,
+      "direct_cc_wa01": 16,
+      "direct_from_wa01": 15,
+      "body_or_quoted_only_hits": 19,
+      "strict_direct_conversation_messages": 58,
+      "strict_conversation_count": 24,
+      "strict_related_continuations_without_current_wa01_header": 7,
+      "collateral_body_or_quoted_only_hits_outside_strict_conversations": 12
+    },
+    "ranges": {
+      "first_exact_address_hit_utc": "2025-11-06T19:27:38Z",
+      "first_exact_address_hit_pacific": "2025-11-06 11:27:38 PST",
+      "last_exact_address_hit_utc": "2026-12-02T21:35:48Z",
+      "last_exact_address_hit_pacific": "2026-12-02 13:35:48 PST",
+      "first_direct_header_message_utc": "2026-03-10T15:26:01Z",
+      "first_direct_header_message_pacific": "2026-03-10 08:26:01 PDT",
+      "last_direct_header_message_utc": "2026-12-02T15:18:54Z",
+      "last_direct_header_message_pacific": "2026-12-02 07:18:54 PST",
+      "first_strict_inventory_message_utc": "2026-03-10T15:26:01Z",
+      "first_strict_inventory_message_pacific": "2026-03-10 08:26:01 PDT",
+      "last_strict_inventory_message_utc": "2026-12-02T21:35:48Z",
+      "last_strict_inventory_message_pacific": "2026-12-02 13:35:48 PST"
+    },
+    "security_note": "Credential-bearing store-login content was deliberately excluded from summaries. No mailbox state was changed.",
+    "attachment_archives": {
+      "full_manifest_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/full_manifest.json",
+      "inbound_manifest_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/manifest.json",
+      "description": "The full manifest records all 26 non-inline attachment instances from 18 exact-address hits. Twenty-one material instances were preserved as 21 local files representing 20 unique SHA-256 hashes. The inbound manifest remains as the earlier source-specific record for two files."
+    }
+  },
+  "key_findings": [
+    {
+      "topic": "High-low drinking fountain and egress plan",
+      "finding": "Bharath stated that the approved plans required a replacement high-low drinking fountain and requested plan details for stairs, railing, and picket width. Scott's reply only coordinated a meeting and did not document a substantive resolution.",
+      "message_ids": [
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJW0LJswAAAA==",
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACV2gzOIAAAA="
+      ]
+    },
+    {
+      "topic": "Fire-alarm monitoring",
+      "finding": "iSmash Support expressly treated monitoring as a fire-inspector question and only inferred that monitoring was likely if the landlord had been required to install the alarm. The email is not authoritative confirmation of a code or lease obligation.",
+      "message_ids": [
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACWb3rrkAAAA="
+      ]
+    },
+    {
+      "topic": "Goodwill totes",
+      "finding": "The thread documents a 400-black-tote requirement, payment by cashier's check, and a delivery date that remained dependent on vendor confirmation and possible expedition.",
+      "message_ids": [
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAA=",
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAA=",
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxwAAAA="
+      ]
+    },
+    {
+      "topic": "ROLLER billing",
+      "finding": "The $432 terminal charge was paid successfully after an ACH issue. Later $1,125.95 notices conflicted with iSmash Support's direction that only the terminal charge should be paid. A later store message also requested help with a monthly charge, booking reschedule, and refunds.",
+      "message_ids": [
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AQAAAA=",
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRrbilgAAAA=",
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACXXI-u4AAAA="
+      ]
+    },
+    {
+      "topic": "Insurance negotiation",
+      "finding": "The Leavitt thread records changing requested terms and unresolved carrier clarifications. The final message in this historical thread requested $177,500 BI/EE, retained $50,000 BPP and $25,000 signs, requested $50,000 glass, removed Equipment Breakdown, and deferred Sexual Misconduct and Assault-and-Battery buybacks. Later bound-policy records should control.",
+      "message_ids": [
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACYl37fIAAAA=",
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAA=",
+        "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pkoAAAA="
+      ]
+    }
+  ],
+  "open_actions": [
+    "Obtain authoritative fire-inspector or other competent written confirmation of the fire-alarm monitoring requirement.",
+    "Confirm the final high-low fountain and egress-plan compliance disposition, including the stair, railing, and picket details.",
+    "Confirm delivery and acceptance of the Goodwill totes.",
+    "Reconcile ROLLER's $1,125.95 notices and the October charge, booking-reschedule, and refund request.",
+    "Confirm that the e-waste disposal and transportation arrangement was completed.",
+    "Confirm whether the ADP payroll account and Washington tax setup were finalized.",
+    "Use final bound insurance policies and endorsements, not the historical negotiation emails, for coverage conclusions."
+  ],
+  "explicit_non_findings": [
+    "No exact-address hit was found in calendar year 2024.",
+    "No message with wa01@ismashusa.com in the current From, To, or Cc header was found in calendar year 2025. A November 6, 2025 body/quoted-only store-email setup record was found outside the strict 58-message inventory.",
+    "No direct current-header Carney Contracting message to, from, or CC wa01@ismashusa.com was found. One wa01-addressed iSmash Support message contains a quoted earlier Ron Tobiasz/Carney sign-light conversation.",
+    "No direct current-header Onesta LLC or @onestallc.com message to, from, or CC wa01@ismashusa.com was found.",
+    "No direct current-header City of Everett or @everettwa.gov message to, from, or CC wa01@ismashusa.com was found."
+  ],
+  "attachment_metadata": {
+    "attachment_message_count": 14,
+    "attachment_metadata_entry_count": 31,
+    "non_inline_attachment_entry_count": 22,
+    "note": "This section is the strict 58-message metadata inventory. A separate full exact-address attachment pass preserved 21 material instances as 21 local files representing 20 unique SHA-256 hashes; see scope.attachment_archives.full_manifest_path. Repeated invoice copies remain separate because they belong to separate Outlook messages and are not always binary-identical.",
+    "messages": [
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACPAVnNoAAAA=",
+        "subject": "RE: Everett Payroll Setup",
+        "received_at_utc": "2026-04-01T18:26:42Z",
+        "received_at_pacific": "2026-04-01 11:26:42 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACPAVnNoAAAABEgAQAD6Vj3htpK5BhlSnDV8444c=",
+            "name": "image001.jpg",
+            "content_type": "image/jpeg",
+            "size_bytes": 170397,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACPAVnNoAAAABEgAQAPu79YVAK2pKtsfdeBHDoVg=",
+            "name": "iSMASH_WelcomeLetter_R3.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 128627,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAA=",
+        "subject": "ADP/iSmash Everett Payroll Quotes",
+        "received_at_utc": "2026-04-13T20:42:01Z",
+        "received_at_pacific": "2026-04-13 13:42:01 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAFy7dKJRlY5EsS4tSp4ulQ4=",
+            "name": "image001.jpg",
+            "content_type": "image/jpeg",
+            "size_bytes": 170397,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAOO-OrcjQoVAvbm9mbM6dCw=",
+            "name": "image002.jpg",
+            "content_type": "image/jpeg",
+            "size_bytes": 27774,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAHFE5NxLTqpFgPN7xVvAanE=",
+            "name": "image003.png",
+            "content_type": "image/png",
+            "size_bytes": 40373,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAEnuAwGl9s5Nq1KwpFtGpPU=",
+            "name": "image004.png",
+            "content_type": "image/png",
+            "size_bytes": 38216,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQADojkrSyFGVAtdxXoMf9B0s=",
+            "name": "image005.png",
+            "content_type": "image/png",
+            "size_bytes": 138539,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAOZ6CFvOQ1BAje8XVW3OeWI=",
+            "name": "RUN Demo.mp4",
+            "content_type": "video/mp4",
+            "size_bytes": 6308009,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAKUaX_utxjJKtbycon7eu1M=",
+            "name": "Smash Direct Biweekly Payroll.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 443173,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAMuuoIat4pVFqUV5L2yVxpQ=",
+            "name": "Smash District Weekly Quote.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 443157,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAOg9Y6XZckpPloCiwod_EDE=",
+            "name": "ADP Timekeeping Plus Scheduling Fact Sheet_2025.PDF",
+            "content_type": "application/pdf",
+            "size_bytes": 1405073,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AIAAAA=",
+        "subject": "[Important] Your invoice is due for payment",
+        "received_at_utc": "2026-05-06T12:17:06Z",
+        "received_at_pacific": "2026-05-06 05:17:06 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AIAAAABEgAQALf2FSCDCm5EnVKGUpnfxrI=",
+            "name": "invoice_6200074754.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 63405,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AQAAAA=",
+        "subject": "Thank you for your payment",
+        "received_at_utc": "2026-05-07T04:25:53Z",
+        "received_at_pacific": "2026-05-06 21:25:53 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AQAAAABEgAQAJdwN2vTtJVAmyWS4Y0oO3A=",
+            "name": "invoice_6200074754.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 60948,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AUAAAA=",
+        "subject": "Your payment has been initiated",
+        "received_at_utc": "2026-05-07T04:25:58Z",
+        "received_at_pacific": "2026-05-06 21:25:58 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AUAAAABEgAQAM9Flj8GQGlOvr9Mji64tKs=",
+            "name": "invoice_6200074754.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 60924,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRCkROwAAAA=",
+        "subject": "Invoice from ROLLER for iSmash Everett",
+        "received_at_utc": "2026-06-01T07:01:39Z",
+        "received_at_pacific": "2026-06-01 00:01:39 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRCkROwAAAABEgAQAF9Ls4Ntc-9ItiPAebciwQY=",
+            "name": "invoice_6200078033.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 64565,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRZlIgYAAAA=",
+        "subject": "[Important] Your payment is due soon",
+        "received_at_utc": "2026-06-03T12:17:58Z",
+        "received_at_pacific": "2026-06-03 05:17:58 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRZlIgYAAAABEgAQAJQ7578XouJOhaQos81SVj8=",
+            "name": "invoice_6200078033.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 64565,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRioXRcAAAA=",
+        "subject": "[Important] Your invoice is due for payment",
+        "received_at_utc": "2026-06-09T12:20:36Z",
+        "received_at_pacific": "2026-06-09 05:20:36 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRioXRcAAAABEgAQAFsebOkhuENOlXgQpURSFwA=",
+            "name": "invoice_6200078033.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 64563,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRrbilkAAAA=",
+        "subject": "[Important] Your ROLLER invoice is due for payment",
+        "received_at_utc": "2026-06-15T12:20:12Z",
+        "received_at_pacific": "2026-06-15 05:20:12 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRrbilkAAAABEgAQAC3_6kZD_SRPh5bmBzpU2vg=",
+            "name": "invoice_6200078033.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 64563,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRycbBIAAAA=",
+        "subject": "Fwd: Your Quote from Spinning Designs",
+        "received_at_utc": "2026-06-18T22:44:49Z",
+        "received_at_pacific": "2026-06-18 15:44:49 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRycbBIAAAABEgAQACBjn3g1BS1Gkb0E-r3zaEQ=",
+            "name": "SpinningDesigns_Divya_Quote#D968_05-26-2026.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 209241,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxQAAAA=",
+        "subject": "Fwd: Invoice for Goodwill Totes",
+        "received_at_utc": "2026-08-19T05:13:12Z",
+        "received_at_pacific": "2026-08-18 22:13:12 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxQAAAABEgAQAAaNjls7RcFPlGXwAoxDdKc=",
+            "name": "ORBIS 487004.5 EVERGREEN GOODWILL August112026 (1).pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 26368,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAA=",
+        "subject": "Re: Invoice for Goodwill Totes",
+        "received_at_utc": "2026-08-19T15:04:09Z",
+        "received_at_pacific": "2026-08-19 08:04:09 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAABEgAQAEUj_Wl5EO9Lr7XkmRL3AJQ=",
+            "name": "image (2).png",
+            "content_type": "image/png",
+            "size_bytes": 379171,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAABEgAQAJGff3SN_DZMrz5jft3QbF4=",
+            "name": "image (1).png",
+            "content_type": "image/png",
+            "size_bytes": 594067,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAA=",
+        "subject": "Re: Invoice for Goodwill Totes",
+        "received_at_utc": "2026-08-21T18:41:57Z",
+        "received_at_pacific": "2026-08-21 11:41:57 PDT",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAABEgAQAHAx_hc3cWtFifGPx-ILKSg=",
+            "name": "4148831217 ECOMMERCE.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 34952,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAABEgAQAPX3EgkEaqdPuobnuAP7ko4=",
+            "name": "ORBIS 487004.5 EVERGREEN GOODWILL August112026.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 26352,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAABEgAQALDdsgaTGplFsK-RsbEAKWtrAA==",
+            "name": "Invoice # 5637553327.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 238366,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      },
+      {
+        "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAA=",
+        "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+        "received_at_utc": "2026-12-02T15:18:54Z",
+        "received_at_pacific": "2026-12-02 07:18:54 PST",
+        "attachments": [
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQAHpsp7WpE6xOno87OB7zTlo=",
+            "name": "image001.png",
+            "content_type": "image/png",
+            "size_bytes": 30601,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQAN0yHCweqcdGqUwiecOnBvU=",
+            "name": "image002.jpg",
+            "content_type": "image/jpeg",
+            "size_bytes": 16979,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQALeMox2SyLpKuTk0XjYjco4=",
+            "name": "image003.png",
+            "content_type": "image/png",
+            "size_bytes": 22346,
+            "is_inline": true,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQAJLc3W_1mMpAs5K3_NslslA=",
+            "name": "CP Specimen Policy.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 658549,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQAJIkgtQeHNVOuZmRlZ69JlU=",
+            "name": "GL Specimen Policy.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 4604665,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          },
+          {
+            "outlook_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQABI4hbuvpoNDnAOrFzd5afw=",
+            "name": "XS Specimen Policy.pdf",
+            "content_type": "application/pdf",
+            "size_bytes": 350218,
+            "is_inline": false,
+            "attachment_type": "fileAttachment",
+            "payload_fetch_supported": true,
+            "payload_status": "not_requested"
+          }
+        ]
+      }
+    ]
+  },
+  "strict_message_inventory": [
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACNn3Un0AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQADhT-LsfgZNOk_m1r0D9VM4=",
+      "received_at_utc": "2026-03-10T15:26:01Z",
+      "received_at_pacific": "2026-03-10 08:26:01 PDT",
+      "sent_at_utc": "2026-03-10T15:25:17Z",
+      "subject": "Re: Everett Email Signature",
+      "from": "kshortino@ismashfranchise.com",
+      "to": [
+        "wa01@ismashusa.com"
+      ],
+      "cc": [
+        "bharathkumarmn@hotmail.com",
+        "divya83bkmn@outlook.com",
+        "divya_bkmn@hotmail.com"
+      ],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Confirmed receipt and setup of the Everett store email signature."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACOHhAPygAAAA",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALz4gFyZrINIkZV9SsejuA4=",
+      "received_at_utc": "2026-03-23T01:26:43Z",
+      "received_at_pacific": "2026-03-22 18:26:43 PDT",
+      "sent_at_utc": "2026-03-23T01:21:15Z",
+      "subject": "Fwd: Cameron",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Forwarded the graffiti-artist contact information within the store-development correspondence."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAI4eC2zgAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALz4gFyZrINIkZV9SsejuA4=",
+      "received_at_utc": "2026-03-23T02:15:55Z",
+      "received_at_pacific": "2026-03-22 19:15:55 PDT",
+      "sent_at_utc": "2026-03-23T02:15:55Z",
+      "subject": "Fw: Cameron",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "divya83bkmn@outlook.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "related_thread_continuation",
+      "has_attachment": false,
+      "summary": "Forwarded the graffiti-artist contact information within the store-development correspondence."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACPAVnNsAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMwgTIpg3vpMkeNdVsuZLp4=",
+      "received_at_utc": "2026-03-31T21:19:33Z",
+      "received_at_pacific": "2026-03-31 14:19:33 PDT",
+      "sent_at_utc": "2026-03-31T21:18:54Z",
+      "subject": "Everett Payroll Setup",
+      "from": "kshortino@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com",
+        "divya83bkmn@outlook.com",
+        "wa01@ismashusa.com"
+      ],
+      "cc": [
+        "Briana.Torres@ADP.com"
+      ],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Introduced the ADP payroll representative, noted preferred franchise pricing, and asked the owners to confirm the LLC name if proceeding."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACPAVnNoAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMwgTIpg3vpMkeNdVsuZLp4=",
+      "received_at_utc": "2026-04-01T18:26:42Z",
+      "received_at_pacific": "2026-04-01 11:26:42 PDT",
+      "sent_at_utc": "2026-04-01T18:25:53Z",
+      "subject": "RE: Everett Payroll Setup",
+      "from": "Briana.Torres@ADP.com",
+      "to": [
+        "kshortino@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com",
+        "divya83bkmn@outlook.com",
+        "wa01@ismashusa.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Explained ADP payroll, HR, benefits, hiring-tool, and Washington tax-ID support and offered a setup call."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAOsJbQn3WvVEg_pVy__Oi7w=",
+      "received_at_utc": "2026-04-13T20:42:01Z",
+      "received_at_pacific": "2026-04-13 13:42:01 PDT",
+      "sent_at_utc": "2026-04-13T20:38:37Z",
+      "subject": "ADP/iSmash Everett Payroll Quotes",
+      "from": "Briana.Torres@ADP.com",
+      "to": [
+        "divya83bkmn@outlook.com",
+        "bharathkumarmn@hotmail.com",
+        "wa01@ismashusa.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Sent weekly and biweekly payroll pricing, timekeeping options, and supporting materials based on five employees."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelUAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAOsJbQn3WvVEg_pVy__Oi7w=",
+      "received_at_utc": "2026-05-05T18:35:37Z",
+      "received_at_pacific": "2026-05-05 11:35:37 PDT",
+      "sent_at_utc": "2026-05-05T18:35:25Z",
+      "subject": "RE: ADP/iSmash Everett Payroll Quotes",
+      "from": "Briana.Torres@ADP.com",
+      "to": [
+        "divya83bkmn@outlook.com",
+        "bharathkumarmn@hotmail.com",
+        "wa01@ismashusa.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Asked whether an opening date had been set and offered early ADP setup for employee paperwork and hiring tools."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AIAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAPQNCaoZ0_5MlboADDbM4SQ=",
+      "received_at_utc": "2026-05-06T12:17:06Z",
+      "received_at_pacific": "2026-05-06 05:17:06 PDT",
+      "sent_at_utc": "2026-05-06T12:16:14Z",
+      "subject": "[Important] Your invoice is due for payment",
+      "from": "billing@rollerdigital.com",
+      "to": [
+        "sshortino@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com",
+        "slaviano@ismashfranchise.com",
+        "wa01@ismashusa.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Sent an overdue notice for the $432 ROLLER terminal invoice."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJAOfIGgAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAPQNCaoZ0_5MlboADDbM4SQ=",
+      "received_at_utc": "2026-05-06T20:39:53Z",
+      "received_at_pacific": "2026-05-06 13:39:53 PDT",
+      "sent_at_utc": "2026-05-06T20:39:52Z",
+      "subject": "Re: [Important] Your invoice is due for payment",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "support@rollerdigital.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "sshortino@ismashfranchise.com",
+        "slaviano@ismashfranchise.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Hi, We initiated a payment via ACH but I see it rejected today. Do you have a portal where i can make the payment ?"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AEAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAPQNCaoZ0_5MlboADDbM4SQ=",
+      "received_at_utc": "2026-05-06T21:01:11Z",
+      "received_at_pacific": "2026-05-06 14:01:11 PDT",
+      "sent_at_utc": "2026-05-06T21:00:57Z",
+      "subject": "Re: [Important] Your invoice is due for payment",
+      "from": "slaviano@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "support@rollerdigital.com",
+        "wa01@ismashusa.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Bharath You only have the terminal to pay for. You click pay now and it should work. Roller support is your best option if that continues."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AQAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMFekhx33hRCmhx3K_djtns=",
+      "received_at_utc": "2026-05-07T04:25:53Z",
+      "received_at_pacific": "2026-05-06 21:25:53 PDT",
+      "sent_at_utc": "2026-05-07T04:25:21Z",
+      "subject": "Thank you for your payment",
+      "from": "billing@rollerdigital.com",
+      "to": [
+        "sshortino@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com",
+        "slaviano@ismashfranchise.com",
+        "wa01@ismashusa.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Confirmed successful payment of the $432 ROLLER terminal invoice by card."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AUAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQANjzpnZNfz1JkvyS-vGHAZA=",
+      "received_at_utc": "2026-05-07T04:25:58Z",
+      "received_at_pacific": "2026-05-06 21:25:58 PDT",
+      "sent_at_utc": "2026-05-07T04:25:12Z",
+      "subject": "Your payment has been initiated",
+      "from": "billing@rollerdigital.com",
+      "to": [
+        "sshortino@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com",
+        "slaviano@ismashfranchise.com",
+        "wa01@ismashusa.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Confirmed that payment of the $432 ROLLER terminal invoice had been initiated."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRCkROwAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAIoKeDl9I1xOvzSWNa3S6l4=",
+      "received_at_utc": "2026-06-01T07:01:39Z",
+      "received_at_pacific": "2026-06-01 00:01:39 PDT",
+      "sent_at_utc": "2026-06-01T07:00:51Z",
+      "subject": "Invoice from ROLLER for iSmash Everett",
+      "from": "billing@rollerdigital.com",
+      "to": [
+        "wa01@ismashusa.com",
+        "bharathkumarmn@hotmail.com",
+        "slaviano@ismashfranchise.com",
+        "sshortino@ismashfranchise.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Issued a $1,125.95 ROLLER invoice due June 8, 2026."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRZlIgYAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQANIK1Zt5x51DmGklnyPfFWg=",
+      "received_at_utc": "2026-06-03T12:17:58Z",
+      "received_at_pacific": "2026-06-03 05:17:58 PDT",
+      "sent_at_utc": "2026-06-03T12:17:42Z",
+      "subject": "[Important] Your payment is due soon",
+      "from": "billing@rollerdigital.com",
+      "to": [
+        "wa01@ismashusa.com",
+        "bharathkumarmn@hotmail.com",
+        "slaviano@ismashfranchise.com",
+        "sshortino@ismashfranchise.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Due date for your ROLLER invoice is approaching"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRioXRcAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABNIYYQvo91DqsQeaf04pww=",
+      "received_at_utc": "2026-06-09T12:20:36Z",
+      "received_at_pacific": "2026-06-09 05:20:36 PDT",
+      "sent_at_utc": "2026-06-09T12:20:12Z",
+      "subject": "[Important] Your invoice is due for payment",
+      "from": "billing@rollerdigital.com",
+      "to": [
+        "wa01@ismashusa.com",
+        "bharathkumarmn@hotmail.com",
+        "slaviano@ismashfranchise.com",
+        "sshortino@ismashfranchise.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Sent an overdue reminder for the $1,125.95 ROLLER invoice."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRrbilcAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAL-hGkGE4yVMoR0_iDO0l6A=",
+      "received_at_utc": "2026-06-11T04:30:14Z",
+      "received_at_pacific": "2026-06-10 21:30:14 PDT",
+      "sent_at_utc": "2026-06-11T04:29:59Z",
+      "subject": "Roller invoice",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "support@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Hi We are receiving a Roller invoice, but we are not open. Can you check on this?"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRrbilgAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAL-hGkGE4yVMoR0_iDO0l6A=",
+      "received_at_utc": "2026-06-11T12:01:14Z",
+      "received_at_pacific": "2026-06-11 05:01:14 PDT",
+      "sent_at_utc": "2026-06-11T12:00:59Z",
+      "subject": "Re: Roller invoice",
+      "from": "support@ismashfranchise.com",
+      "to": [
+        "wa01@ismashusa.com"
+      ],
+      "cc": [
+        "bharathkumarmn@hotmail.com",
+        "support@ismashfranchise.com"
+      ],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "We have sent messages to not worry about the invoice except for the one around $432. This one is for the credit card terminal."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRrbilkAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAN_Rn-tul_5BofZL4avLnO8=",
+      "received_at_utc": "2026-06-15T12:20:12Z",
+      "received_at_pacific": "2026-06-15 05:20:12 PDT",
+      "sent_at_utc": "2026-06-15T12:19:36Z",
+      "subject": "[Important] Your ROLLER invoice is due for payment",
+      "from": "billing@rollerdigital.com",
+      "to": [
+        "wa01@ismashusa.com",
+        "bharathkumarmn@hotmail.com",
+        "slaviano@ismashfranchise.com",
+        "sshortino@ismashfranchise.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Sent a further payment reminder for the $1,125.95 ROLLER invoice."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRycbBEAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABQq_gfQE2hKkWjLhaRON4Y=",
+      "received_at_utc": "2026-06-18T22:41:26Z",
+      "received_at_pacific": "2026-06-18 15:41:26 PDT",
+      "sent_at_utc": "2026-06-18T22:41:12Z",
+      "subject": "Fwd: Your iSMASH Rage Room Franchise order has been received!",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Forwarded the iSMASH franchise order confirmation."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRycbBIAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQACipzkf7mF1GnmxHgdbFYE4=",
+      "received_at_utc": "2026-06-18T22:44:49Z",
+      "received_at_pacific": "2026-06-18 15:44:49 PDT",
+      "sent_at_utc": "2026-06-18T22:44:03Z",
+      "subject": "Fwd: Your Quote from Spinning Designs",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": true,
+      "summary": "Forwarded the vendor quote for the Everett store order."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACR9JeiwAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAM9y--OFkPBNrGUU8WlmIBw=",
+      "received_at_utc": "2026-06-19T05:37:15Z",
+      "received_at_pacific": "2026-06-18 22:37:15 PDT",
+      "sent_at_utc": "2026-06-19T05:36:58Z",
+      "subject": "Fwd: Cash wrap",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Forwarded the cash-wrap correspondence for the Everett location."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACSEVXo8AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALpDAFdaRsJCpCunVGhIJjY=",
+      "received_at_utc": "2026-06-25T00:35:58Z",
+      "received_at_pacific": "2026-06-24 17:35:58 PDT",
+      "sent_at_utc": "2026-06-25T00:35:43Z",
+      "subject": "Re: Window Graphics",
+      "from": "kmacmaster@ismashfranchise.com",
+      "to": [
+        "marketing@ismashfranchise.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "support@ismashfranchise.com",
+        "divya83bkmn@outlook.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Requested review and approval of the final window graphics before sending them to Thomas Signs."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACSEVXo4AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAPc8i7faju5HttwOc5TLwio=",
+      "received_at_utc": "2026-06-25T03:16:31Z",
+      "received_at_pacific": "2026-06-24 20:16:31 PDT",
+      "sent_at_utc": "2026-06-25T03:16:17Z",
+      "subject": "Fwd: Order S10409 confirmed",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Forwarded the Spinning Designs order confirmation."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACSEVXpIAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALpDAFdaRsJCpCunVGhIJjY=",
+      "received_at_utc": "2026-06-25T03:29:23Z",
+      "received_at_pacific": "2026-06-24 20:29:23 PDT",
+      "sent_at_utc": "2026-06-25T03:29:07Z",
+      "subject": "Re: Window Graphics",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "kmacmaster@ismashfranchise.com"
+      ],
+      "cc": [
+        "marketing@ismashfranchise.com",
+        "support@ismashfranchise.com",
+        "divya83bkmn@outlook.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Approved the proposed window graphics."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACS9niQcAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABQq_gfQE2hKkWjLhaRON4Y=",
+      "received_at_utc": "2026-07-16T05:15:22Z",
+      "received_at_pacific": "2026-07-15 22:15:22 PDT",
+      "sent_at_utc": "2026-07-16T05:15:05Z",
+      "subject": "Fwd: Your iSMASH Rage Room Franchise order has been received!",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Forwarded the iSMASH franchise order confirmation."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxQAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-19T05:13:12Z",
+      "received_at_pacific": "2026-08-18 22:13:12 PDT",
+      "sent_at_utc": "2026-08-19T05:12:21Z",
+      "subject": "Fwd: Invoice for Goodwill Totes",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": true,
+      "summary": "---------- Forwarded message --------- From: Kevin Macmaster <kmacmaster@ismashfranchise.com> Date: Tue, Aug 18, 2026 at 7:56 AM Subject: Invoice for Goodwill Totes To: iSmash Everett, WA <wa01@ismashusa.com> Cc: Scott Laviano <slaviano@ismashfra"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxUAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-19T05:21:58Z",
+      "received_at_pacific": "2026-08-18 22:21:58 PDT",
+      "sent_at_utc": "2026-08-19T05:21:40Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "kmacmaster@ismashfranchise.com",
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Asked whether shipping cost could be reduced and whether 400 Goodwill totes were required."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJRlUZ-AAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-19T05:42:19Z",
+      "received_at_pacific": "2026-08-18 22:42:19 PDT",
+      "sent_at_utc": "2026-08-19T05:42:18Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "wa01@ismashusa.com",
+        "kmacmaster@ismashfranchise.com",
+        "slaviano@ismashfranchise.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Kevin, what is specific about the kind of tote Goodwill needs."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-19T15:04:09Z",
+      "received_at_pacific": "2026-08-19 08:04:09 PDT",
+      "sent_at_utc": "2026-08-19T15:03:23Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "kmacmaster@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "slaviano@ismashfranchise.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": true,
+      "summary": "You're welcome to purchase them and ship them to their warehouse location if you would like. After seeing the shipping quote, I would say that is probably the better option. I would get some quotes to see what the cost difference would be. Also, a minimum"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlw0AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAC3fLhK3n2pHr6OnN7yhBCw=",
+      "received_at_utc": "2026-08-20T03:06:28Z",
+      "received_at_pacific": "2026-08-19 20:06:28 PDT",
+      "sent_at_utc": "2026-08-20T03:05:56Z",
+      "subject": "Re: Sign board light",
+      "from": "support@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com",
+        "wa01@ismashusa.com"
+      ],
+      "cc": [
+        "support@ismashfranchise.com"
+      ],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Stated that the sign company only removes and installs signage and that building cleaning or power washing must be arranged by the owner or landlord; quoted prior sign-control correspondence."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxcAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-20T04:54:03Z",
+      "received_at_pacific": "2026-08-19 21:54:03 PDT",
+      "sent_at_utc": "2026-08-20T04:53:46Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "kmacmaster@ismashfranchise.com",
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Hi Kevin, Can we connect tomorrow any time after 12PM PST so we confirm on the totes?"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxgAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-20T13:34:04Z",
+      "received_at_pacific": "2026-08-20 06:34:04 PDT",
+      "sent_at_utc": "2026-08-20T13:33:24Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "kmacmaster@ismashfranchise.com",
+      "to": [
+        "wa01@ismashusa.com"
+      ],
+      "cc": [
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Offered call times after noon Pacific to confirm the Goodwill tote order."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxkAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-21T04:47:41Z",
+      "received_at_pacific": "2026-08-20 21:47:41 PDT",
+      "sent_at_utc": "2026-08-21T04:47:26Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "kmacmaster@ismashfranchise.com",
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Hi, I tried calling them multiple times today. Let's go ahead with the order from Goodwill, and this will be delivered to them right?"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxoAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-21T14:02:43Z",
+      "received_at_pacific": "2026-08-21 07:02:43 PDT",
+      "sent_at_utc": "2026-08-21T14:02:27Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "kmacmaster@ismashfranchise.com",
+      "to": [
+        "wa01@ismashusa.com"
+      ],
+      "cc": [
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Confirmed that the totes would be delivered directly and that payment information would follow."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-21T18:41:57Z",
+      "received_at_pacific": "2026-08-21 11:41:57 PDT",
+      "sent_at_utc": "2026-08-21T18:39:33Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "kmacmaster@ismashfranchise.com",
+      "to": [
+        "wa01@ismashusa.com"
+      ],
+      "cc": [
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": true,
+      "summary": "Sent the Goodwill tote invoice, quote, and ACH instructions and requested notice after payment."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxwAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-24T16:35:37Z",
+      "received_at_pacific": "2026-08-24 09:35:37 PDT",
+      "sent_at_utc": "2026-08-24T16:35:19Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "kmacmaster@ismashfranchise.com",
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Hi Kevin, I just made the payment via cashier's check; they should have it by tomorrow. Can you please check on the delivery date?"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlx0AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-24T16:41:18Z",
+      "received_at_pacific": "2026-08-24 09:41:18 PDT",
+      "sent_at_utc": "2026-08-24T16:40:37Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "kmacmaster@ismashfranchise.com",
+      "to": [
+        "wa01@ismashusa.com"
+      ],
+      "cc": [
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Sounds good; I will let them know to be on the lookout for it!"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlx4AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKYhFg-xKUJEodDmgnEjFg8=",
+      "received_at_utc": "2026-08-25T04:11:26Z",
+      "received_at_pacific": "2026-08-24 21:11:26 PDT",
+      "sent_at_utc": "2026-08-25T04:11:07Z",
+      "subject": "Re: Invoice for Goodwill Totes",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "kmacmaster@ismashfranchise.com"
+      ],
+      "cc": [
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Acknowledged the vendor delivery-date and expedition update."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJW0LJswAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAEF_b5R0omRAthNtl6EuzHo=",
+      "received_at_utc": "2026-09-22T00:46:48Z",
+      "received_at_pacific": "2026-09-21 17:46:48 PDT",
+      "sent_at_utc": "2026-09-22T00:46:47Z",
+      "subject": "Re: Water fountain",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "slaviano@ismashfranchise.com",
+        "support@ismashfranchise.com",
+        "wa01@ismashusa.com",
+        "sshortino@ismashfranchise.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "to",
+      "has_attachment": false,
+      "summary": "Requested coordination on the plan-required high-low drinking fountain and fire-exit plan details, including stairs, railing, and picket width."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACV2gzOIAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAEF_b5R0omRAthNtl6EuzHo=",
+      "received_at_utc": "2026-09-22T14:40:30Z",
+      "received_at_pacific": "2026-09-22 07:40:30 PDT",
+      "sent_at_utc": "2026-09-22T14:40:14Z",
+      "subject": "Re: Water fountain",
+      "from": "slaviano@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "sshortino@ismashfranchise.com",
+        "support@ismashfranchise.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Offered meeting availability; the message did not state a substantive fountain or egress resolution."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJZkn4HQAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAOHTCfWU0HxGnNaJQNhLPP8=",
+      "received_at_utc": "2026-10-06T23:43:54Z",
+      "received_at_pacific": "2026-10-06 16:43:54 PDT",
+      "sent_at_utc": "2026-10-06T23:43:53Z",
+      "subject": "Operations",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "support@ismashfranchise.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Asked about fire-alarm monitoring and/or requested dimensions for a handyman-built storage rack."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACWb3rroAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAOHTCfWU0HxGnNaJQNhLPP8=",
+      "received_at_utc": "2026-10-07T01:27:44Z",
+      "received_at_pacific": "2026-10-06 18:27:44 PDT",
+      "sent_at_utc": "2026-10-07T01:27:25Z",
+      "subject": "Re: Operations",
+      "from": "support@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "support@ismashfranchise.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Those racks will not work. We tried them to decrease cost and the broke day 1. Find a handyman to build one."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJZlNP8QAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAOHTCfWU0HxGnNaJQNhLPP8=",
+      "received_at_utc": "2026-10-07T01:55:32Z",
+      "received_at_pacific": "2026-10-06 18:55:32 PDT",
+      "sent_at_utc": "2026-10-07T01:55:31Z",
+      "subject": "Re: Operations",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "support@ismashfranchise.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Asked about fire-alarm monitoring and/or requested dimensions for a handyman-built storage rack."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACWb3rrkAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAOHTCfWU0HxGnNaJQNhLPP8=",
+      "received_at_utc": "2026-10-07T13:53:49Z",
+      "received_at_pacific": "2026-10-07 06:53:49 PDT",
+      "sent_at_utc": "2026-10-07T13:53:36Z",
+      "subject": "Re: Operations",
+      "from": "support@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "support@ismashfranchise.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Sorry about the alarm answer. You have an alarm but your question is do you need to pay to have it monitored now that its installed?"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACWb3rrsAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAOHTCfWU0HxGnNaJQNhLPP8=",
+      "received_at_utc": "2026-10-07T13:56:43Z",
+      "received_at_pacific": "2026-10-07 06:56:43 PDT",
+      "sent_at_utc": "2026-10-07T13:56:25Z",
+      "subject": "Re: Operations",
+      "from": "support@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "These are the dimensions of the one that gets purchased. He can make it like this or slightly bigger"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACXXI-u4AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAMRt6zvVs1VKt2EM3hgmH-U=",
+      "received_at_utc": "2026-10-29T19:53:52Z",
+      "received_at_pacific": "2026-10-29 12:53:52 PDT",
+      "sent_at_utc": "2026-10-29T19:53:14Z",
+      "subject": "Roller billing",
+      "from": "wa01@ismashusa.com",
+      "to": [
+        "kmacmaster@ismashfranchise.com",
+        "slaviano@ismashfranchise.com",
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "from",
+      "has_attachment": false,
+      "summary": "Requested help with a monthly ROLLER charge, rescheduling one booking, and refunding other bookings through the stated date."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJfh-U1AAAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAE441TLVYO5Er6iV3M9JH1c=",
+      "received_at_utc": "2026-11-13T15:26:55Z",
+      "received_at_pacific": "2026-11-13 07:26:55 PST",
+      "sent_at_utc": "2026-11-13T15:26:53Z",
+      "subject": "Ewaste disposal",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "kmacmaster@ismashfranchise.com",
+        "slaviano@ismashfranchise.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Scott/Kevin, We need help to find a local ewaste disposal company. Who can take out our electronic waste. Please suggest a couple of them"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACYCS5bwAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAE441TLVYO5Er6iV3M9JH1c=",
+      "received_at_utc": "2026-11-13T21:08:02Z",
+      "received_at_pacific": "2026-11-13 13:08:02 PST",
+      "sent_at_utc": "2026-11-13T15:44:32Z",
+      "subject": "Re: Ewaste disposal",
+      "from": "slaviano@ismashfranchise.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "kmacmaster@ismashfranchise.com",
+        "wa01@ismashusa.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Please remember to use the support portal amd submit tickets instead of emails."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACYl37fIAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-11-25T17:37:19Z",
+      "received_at_pacific": "2026-11-25 09:37:19 PST",
+      "sent_at_utc": "2026-11-25T17:37:11Z",
+      "subject": "26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "ashley-michalson@leavitt.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Presented the initial $13,890.29 insurance offer and summarized property, liability, and excess limits."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJiXfV-wAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-11-29T04:56:32Z",
+      "received_at_pacific": "2026-11-28 20:56:32 PST",
+      "sent_at_utc": "2026-11-29T04:56:31Z",
+      "subject": "Re: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "ashley-michalson@leavitt.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Hi Ashley, Thank you for sending the insurance offer and coverage summary. The lower annual premium and increased tenant-improvements limit are helpful. Before we make a decision, I would like to compare the proposed coverage on an equivalent basis with"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk4AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-11-30T18:03:33Z",
+      "received_at_pacific": "2026-11-30 10:03:33 PST",
+      "sent_at_utc": "2026-11-30T18:03:12Z",
+      "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "ashley-michalson@leavitt.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": false,
+      "summary": "Acknowledged the detailed coverage questions and stated that the issues were being reviewed with the underwriter."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-12-02T15:18:54Z",
+      "received_at_pacific": "2026-12-02 07:18:54 PST",
+      "sent_at_utc": "2026-12-02T15:17:15Z",
+      "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "ashley-michalson@leavitt.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "wa01@ismashusa.com",
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "cc",
+      "has_attachment": true,
+      "summary": "Provided carrier and specimen-policy responses, corrected the Sexual Misconduct description, and supplied three specimen policies."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJi59bRAAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-12-02T17:35:16Z",
+      "received_at_pacific": "2026-12-02 09:35:16 PST",
+      "sent_at_utc": "2026-12-02T17:35:15Z",
+      "subject": "Re: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "ashley-michalson@leavitt.com"
+      ],
+      "cc": [
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "related_thread_continuation",
+      "has_attachment": false,
+      "summary": "Hi Ashley, Thank you for providing the specimen policies. Before we make a binding decision, please revise the proposal to address the coverage requirements and document discrepancies below. Our objective is to obtain comprehensive coverage using the li"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJi59bRQAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-12-02T17:59:28Z",
+      "received_at_pacific": "2026-12-02 09:59:28 PST",
+      "sent_at_utc": "2026-12-02T17:59:28Z",
+      "subject": "Re: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "ashley-michalson@leavitt.com"
+      ],
+      "cc": [],
+      "current_header_relationship_to_wa01": "related_thread_continuation",
+      "has_attachment": false,
+      "summary": "Ashley, can we get on a call to discuss this today ? Want to close on this by Friday. Are you available at 2-2:30 PM ET, or between 3:30 thru 5 PM ET Regards Bharath ________________________________ From: Bharath Mysore <bharathkumarmn@hotmail.com> S"
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pkwAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-12-02T18:30:07Z",
+      "received_at_pacific": "2026-12-02 10:30:07 PST",
+      "sent_at_utc": "2026-12-02T18:29:55Z",
+      "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "ashley-michalson@leavitt.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "related_thread_continuation",
+      "has_attachment": false,
+      "summary": "Offered a call time and cautioned that the carrier might not return revised terms before the call."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJi59bRgAAAA==",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-12-02T18:44:00Z",
+      "received_at_pacific": "2026-12-02 10:44:00 PST",
+      "sent_at_utc": "2026-12-02T18:43:59Z",
+      "subject": "Re: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "ashley-michalson@leavitt.com"
+      ],
+      "cc": [
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "related_thread_continuation",
+      "has_attachment": false,
+      "summary": "Ashley, thanks. let talk at 2:00 PM MST/4:00 PM EST. The email seemed long and want to keep them simple during our conversation."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pksAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-12-02T18:50:18Z",
+      "received_at_pacific": "2026-12-02 10:50:18 PST",
+      "sent_at_utc": "2026-12-02T18:50:08Z",
+      "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "ashley-michalson@leavitt.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "related_thread_continuation",
+      "has_attachment": false,
+      "summary": "Restated the principal requested coverage revisions sent to the carrier before the scheduled call."
+    },
+    {
+      "outlook_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pkoAAAA=",
+      "conversation_id": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQALZ9Nrt0uk80vaFDZWceX_c=",
+      "received_at_utc": "2026-12-02T21:35:48Z",
+      "received_at_pacific": "2026-12-02 13:35:48 PST",
+      "sent_at_utc": "2026-12-02T21:35:37Z",
+      "subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "from": "ashley-michalson@leavitt.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "cc": [
+        "staysha-wilson@leavitt.com"
+      ],
+      "current_header_relationship_to_wa01": "related_thread_continuation",
+      "has_attachment": false,
+      "summary": "Recorded the post-call requested terms, pending carrier clarifications, proposal target, and payment-option request."
+    }
+  ]
+}
+

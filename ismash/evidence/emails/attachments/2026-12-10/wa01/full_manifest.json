@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0",
+  "archive_type": "wa01_outlook_attachment_evidence",
+  "generated_local_date": "2026-12-10",
+  "scope": {
+    "query": "wa01@ismashusa.com received>=2024-01-01 hasattachment:true",
+    "exact_address_message_hits": 70,
+    "messages_reporting_attachments": 18,
+    "non_inline_attachment_instances": 26,
+    "material_attachment_instances_preserved": 21,
+    "attachment_instances_not_preserved": 5,
+    "local_files_present_excluding_manifests": 21,
+    "unique_local_sha256_count": 20,
+    "notes": [
+      "All Outlook source message and attachment identifiers are recorded verbatim.",
+      "Inline signature graphics were excluded.",
+      "Four incidental business-card copies were not preserved because they are unrelated to the operational evidence review.",
+      "The ADP RUN demonstration video was not preserved because it is a generic product demo and the substantive payroll quote documents were preserved.",
+      "No store-login credential-bearing content was reproduced."
+    ]
+  },
+  "deduplication": {
+    "method": "SHA-256 over locally materialized attachment bytes",
+    "exact_duplicate_groups": [
+      {
+        "sha256": "7d93581237aea40a64b6b2157031b291730ea69b2d44c8ed3cc45aba75e42615",
+        "canonical_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-18_Goodwill_ORBIS_487004.5_Evergreen_Goodwill_August_11_2026.pdf",
+        "additional_local_copy_preserved_from_prior_inbound_archive": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-21_Goodwill_ORBIS_Quote_487004.5.pdf",
+        "note": "Both ORBIS attachment instances materialized to exactly identical bytes. The earlier preserved copy was not deleted."
+      }
+    ],
+    "same_document_number_but_not_exact_duplicates": [
+      {
+        "document": "ROLLER invoice 6200078033",
+        "instance_count": 4,
+        "note": "All four PDFs have distinct SHA-256 hashes and were therefore preserved separately."
+      },
+      {
+        "document": "ROLLER invoice 6200074754",
+        "instance_count": 3,
+        "note": "All three PDFs have distinct SHA-256 hashes and were therefore preserved separately."
+      }
+    ],
+    "cross_archive_duplicates": [
+      {
+        "wa01_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-12-02_Leavitt_CP_Specimen_Policy.pdf",
+        "existing_path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/CP Specimen Policy.pdf",
+        "sha256": "360f9479554a396b209b78caf90a5cbbd49dbd42d00e36abef1c21f03a4ae0e6"
+      },
+      {
+        "wa01_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-12-02_Leavitt_GL_Specimen_Policy.pdf",
+        "existing_path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/GL Specimen Policy.pdf",
+        "sha256": "8a5e2d38e3403936be46d3656fa7c60d63770b021aeddebc2c36f3411d0e91c9"
+      },
+      {
+        "wa01_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-12-02_Leavitt_XS_Specimen_Policy.pdf",
+        "existing_path": "/Users/bmysoren/prep/ismash/evidence/insurance/attachments/2026-12-02/XS Specimen Policy.pdf",
+        "sha256": "4208238033eb38b80fc116f9253f271d611a66e3d528ef4cb3020cefe61b3691"
+      }
+    ]
+  },
+  "attachments": [
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAA=",
+      "source_subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "source_received_utc": "2026-12-02T15:18:54Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQAJLc3W_1mMpAs5K3_NslslA=",
+      "original_name": "CP Specimen Policy.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 658549,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-12-02_Leavitt_CP_Specimen_Policy.pdf",
+      "saved_size_bytes": 658209,
+      "sha256": "360f9479554a396b209b78caf90a5cbbd49dbd42d00e36abef1c21f03a4ae0e6",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAA=",
+      "source_subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "source_received_utc": "2026-12-02T15:18:54Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQAJIkgtQeHNVOuZmRlZ69JlU=",
+      "original_name": "GL Specimen Policy.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 4604665,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-12-02_Leavitt_GL_Specimen_Policy.pdf",
+      "saved_size_bytes": 4604325,
+      "sha256": "8a5e2d38e3403936be46d3656fa7c60d63770b021aeddebc2c36f3411d0e91c9",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAA=",
+      "source_subject": "RE: 26/27 Insurance Offer-Smash District LLC DBA iSmash of Everett",
+      "source_received_utc": "2026-12-02T15:18:54Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pk0AAAABEgAQABI4hbuvpoNDnAOrFzd5afw=",
+      "original_name": "XS Specimen Policy.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 350218,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-12-02_Leavitt_XS_Specimen_Policy.pdf",
+      "saved_size_bytes": 349878,
+      "sha256": "4208238033eb38b80fc116f9253f271d611a66e3d528ef4cb3020cefe61b3691",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAA=",
+      "source_subject": "Re: Invoice for Goodwill Totes",
+      "source_received_utc": "2026-08-21T18:41:57Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAABEgAQAHAx_hc3cWtFifGPx-ILKSg=",
+      "original_name": "4148831217 ECOMMERCE.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 34952,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-21_Goodwill_ACH_Ecommerce_Instructions.pdf",
+      "saved_size_bytes": 34696,
+      "sha256": "547835653d0a38b5ac45d4f74f156599bffdd975d05c95160176e6ba6754c7fb",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAA=",
+      "source_subject": "Re: Invoice for Goodwill Totes",
+      "source_received_utc": "2026-08-21T18:41:57Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAABEgAQAPX3EgkEaqdPuobnuAP7ko4=",
+      "original_name": "ORBIS 487004.5 EVERGREEN GOODWILL August112026.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 26352,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-21_Goodwill_ORBIS_Quote_487004.5.pdf",
+      "saved_size_bytes": 25992,
+      "sha256": "7d93581237aea40a64b6b2157031b291730ea69b2d44c8ed3cc45aba75e42615",
+      "preservation_status": "saved_exact_duplicate_of_prior_inbound_copy"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAA=",
+      "source_subject": "Re: Invoice for Goodwill Totes",
+      "source_received_utc": "2026-08-21T18:41:57Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxsAAAABEgAQALDdsgaTGplFsK-RsbEAKWtrAA==",
+      "original_name": "Invoice # 5637553327.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 238366,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-21_Goodwill_Invoice_5637553327.pdf",
+      "saved_size_bytes": 238110,
+      "sha256": "014262917f326e49b8a7daa0a86890be79758e316f86f3b58c4fc650ff7d410a",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAA=",
+      "source_subject": "Re: Invoice for Goodwill Totes",
+      "source_received_utc": "2026-08-19T15:04:09Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAABEgAQAEUj_Wl5EO9Lr7XkmRL3AJQ=",
+      "original_name": "image (2).png",
+      "content_type": "image/png",
+      "provider_size_bytes": 379171,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-19_Goodwill_tote_reference_image_2.png",
+      "saved_size_bytes": 185911,
+      "sha256": "af6bf3e2ac5ec38d233bba7d3b86ab67e9a723f8bf6d726335b83bd5124a80c3",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAA=",
+      "source_subject": "Re: Invoice for Goodwill Totes",
+      "source_received_utc": "2026-08-19T15:04:09Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxYAAAABEgAQAJGff3SN_DZMrz5jft3QbF4=",
+      "original_name": "image (1).png",
+      "content_type": "image/png",
+      "provider_size_bytes": 594067,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-19_Goodwill_tote_reference_image_1.png",
+      "saved_size_bytes": 286293,
+      "sha256": "2fae8b4a4fea02a16123d17ba0a3016c6551474db25418259cb5fbc50cede6dd",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxQAAAA=",
+      "source_subject": "Fwd: Invoice for Goodwill Totes",
+      "source_received_utc": "2026-08-19T05:13:12Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxQAAAABEgAQAAaNjls7RcFPlGXwAoxDdKc=",
+      "original_name": "ORBIS 487004.5 EVERGREEN GOODWILL August112026 (1).pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 26368,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-18_Goodwill_ORBIS_487004.5_Evergreen_Goodwill_August_11_2026.pdf",
+      "saved_size_bytes": 25992,
+      "sha256": "7d93581237aea40a64b6b2157031b291730ea69b2d44c8ed3cc45aba75e42615",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRycbBIAAAA=",
+      "source_subject": "Fwd: Your Quote from Spinning Designs",
+      "source_received_utc": "2026-06-18T22:44:49Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRycbBIAAAABEgAQACBjn3g1BS1Gkb0E-r3zaEQ=",
+      "original_name": "SpinningDesigns_Divya_Quote#D968_05-26-2026.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 209241,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-06-18_Spinning_Designs_Quote_D968_2026-05-26.pdf",
+      "saved_size_bytes": 208875,
+      "sha256": "bf41d063569bf8e0a38e2306fbe3338ef5075d36d59e32dfe794cc3cc23ae08e",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRrbilkAAAA=",
+      "source_subject": "[Important] Your ROLLER invoice is due for payment",
+      "source_received_utc": "2026-06-15T12:20:12Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRrbilkAAAABEgAQAC3_6kZD_SRPh5bmBzpU2vg=",
+      "original_name": "invoice_6200078033.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 64563,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-06-15_ROLLER_invoice_6200078033.pdf",
+      "saved_size_bytes": 64223,
+      "sha256": "3f6f62a4e71308421eae3ad458505846769e8a1d33a7624c730e04b799042590",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRioXRcAAAA=",
+      "source_subject": "[Important] Your invoice is due for payment",
+      "source_received_utc": "2026-06-09T12:20:36Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRioXRcAAAABEgAQAFsebOkhuENOlXgQpURSFwA=",
+      "original_name": "invoice_6200078033.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 64563,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-06-09_ROLLER_invoice_6200078033.pdf",
+      "saved_size_bytes": 64223,
+      "sha256": "317fca7aafb5542cc51b7c797eab18ff075f84065f8084acc3b09d0313d5e344",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRZlIgYAAAA=",
+      "source_subject": "[Important] Your payment is due soon",
+      "source_received_utc": "2026-06-03T12:17:58Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRZlIgYAAAABEgAQAJQ7578XouJOhaQos81SVj8=",
+      "original_name": "invoice_6200078033.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 64565,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-06-03_ROLLER_invoice_6200078033.pdf",
+      "saved_size_bytes": 64225,
+      "sha256": "5ff985d02dea61f2297ff659125f1b766a8831dc307b84f5ba35082fab5385cc",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRCkROwAAAA=",
+      "source_subject": "Invoice from ROLLER for iSmash Everett",
+      "source_received_utc": "2026-06-01T07:01:39Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRCkROwAAAABEgAQAF9Ls4Ntc-9ItiPAebciwQY=",
+      "original_name": "invoice_6200078033.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 64565,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-06-01_ROLLER_invoice_6200078033.pdf",
+      "saved_size_bytes": 64225,
+      "sha256": "7f7bfd1ea2d8bbd48edfc39a634f49fefa99bc5d11bc7e6262f6a235dae7a09b",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AUAAAA=",
+      "source_subject": "Your payment has been initiated",
+      "source_received_utc": "2026-05-07T04:25:58Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AUAAAABEgAQAM9Flj8GQGlOvr9Mji64tKs=",
+      "original_name": "invoice_6200074754.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 60924,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-05-07_ROLLER_payment_initiated_invoice_6200074754.pdf",
+      "saved_size_bytes": 60584,
+      "sha256": "4fc143aeb6c96a12b5053edeec54773ad1997306a0f3950bc03199b4c66335f6",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AQAAAA=",
+      "source_subject": "Thank you for your payment",
+      "source_received_utc": "2026-05-07T04:25:53Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AQAAAABEgAQAJdwN2vTtJVAmyWS4Y0oO3A=",
+      "original_name": "invoice_6200074754.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 60948,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-05-07_ROLLER_payment_receipt_invoice_6200074754.pdf",
+      "saved_size_bytes": 60608,
+      "sha256": "a29c01a4787bbc65afbadf344fc69907346c1b8c1a6827c6198ec11c47baadd3",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AIAAAA=",
+      "source_subject": "[Important] Your invoice is due for payment",
+      "source_received_utc": "2026-05-06T12:17:06Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACQDn1AIAAAABEgAQALf2FSCDCm5EnVKGUpnfxrI=",
+      "original_name": "invoice_6200074754.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 63405,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-05-06_ROLLER_invoice_6200074754.pdf",
+      "saved_size_bytes": 63065,
+      "sha256": "e427b8eac41e08a5bcd4cf2d96e108b117c4b1e27803ba7a4d0f3c8b71177420",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAA=",
+      "source_subject": "ADP/iSmash Everett Payroll Quotes",
+      "source_received_utc": "2026-04-13T20:42:01Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAOZ6CFvOQ1BAje8XVW3OeWI=",
+      "original_name": "RUN Demo.mp4",
+      "content_type": "video/mp4",
+      "provider_size_bytes": 6308009,
+      "saved_path": null,
+      "sha256": null,
+      "preservation_status": "not_preserved_generic_product_demo",
+      "reason": "The video demonstrates ADP RUN generally and is not unique transaction or contract evidence."
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAA=",
+      "source_subject": "ADP/iSmash Everett Payroll Quotes",
+      "source_received_utc": "2026-04-13T20:42:01Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAKUaX_utxjJKtbycon7eu1M=",
+      "original_name": "Smash Direct Biweekly Payroll.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 443173,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-04-13_ADP_Smash_Direct_Biweekly_Payroll.pdf",
+      "saved_size_bytes": 442789,
+      "sha256": "7ecd00600622ce305eb4b5363044e5775b3506dd93bb1fa70053f832f900d8e9",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAA=",
+      "source_subject": "ADP/iSmash Everett Payroll Quotes",
+      "source_received_utc": "2026-04-13T20:42:01Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAMuuoIat4pVFqUV5L2yVxpQ=",
+      "original_name": "Smash District Weekly Quote.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 443157,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-04-13_ADP_Smash_District_Weekly_Quote.pdf",
+      "saved_size_bytes": 442781,
+      "sha256": "fece9c0468fd28d43d87bf8b85685f9af290fbfbae17573942fde47b086afb0a",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAA=",
+      "source_subject": "ADP/iSmash Everett Payroll Quotes",
+      "source_received_utc": "2026-04-13T20:42:01Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAI-2NS2gAAAET5v7O_Nv5KtRtOYaCds0gACP9kelYAAAABEgAQAOg9Y6XZckpPloCiwod_EDE=",
+      "original_name": "ADP Timekeeping Plus Scheduling Fact Sheet_2025.PDF",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 1405073,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-04-13_ADP_Timekeeping_Plus_Scheduling_Fact_Sheet_2025.pdf",
+      "saved_size_bytes": 1404617,
+      "sha256": "0f4aa4efbf49269fbd83b592e84015297c452ac4968050aea98b89fa7dafd0f0",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACPAVnNoAAAA=",
+      "source_subject": "RE: Everett Payroll Setup",
+      "source_received_utc": "2026-04-01T18:26:42Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACPAVnNoAAAABEgAQAPu79YVAK2pKtsfdeBHDoVg=",
+      "original_name": "iSMASH_WelcomeLetter_R3.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 128627,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-04-01_iSMASH_ADP_Welcome_Letter_R3.pdf",
+      "saved_size_bytes": 128267,
+      "sha256": "00f0ba7fda4304625f3b7e1eb1f11bdf7a32265c17dea263b2a4b7abdab1e25c",
+      "preservation_status": "saved_and_hashed"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJEKD3tQAAAA==",
+      "source_subject": "Fw: bussiness card",
+      "source_received_utc": "2026-05-30T17:29:47Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJEKD3tQAAAAESABAAsF78L--b_kaevYH6nzfGmQ==",
+      "original_name": "Bharath card.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 1181899,
+      "saved_path": null,
+      "sha256": null,
+      "preservation_status": "not_preserved_incidental_personal_business_card"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACWb3rrgAAAA=",
+      "source_subject": "bussiness card",
+      "source_received_utc": "2026-05-30T17:00:48Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACWb3rrgAAAABEgAQAMQyzpRCI-9Pqszbx_bkR9U=",
+      "original_name": "Bharath card.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 1181894,
+      "saved_path": null,
+      "sha256": null,
+      "preservation_status": "not_preserved_incidental_personal_business_card"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJEKD3tAAAAA==",
+      "source_subject": "bussiness card",
+      "source_received_utc": "2026-05-30T17:00:19Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJEKD3tAAAAAESABAAk1Y4N6yaYEafIA7-P13qfg==",
+      "original_name": "Bharath card.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 1181786,
+      "saved_path": null,
+      "sha256": null,
+      "preservation_status": "not_preserved_incidental_personal_business_card"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACWb3rrcAAAA=",
+      "source_subject": "Business  card",
+      "source_received_utc": "2026-05-27T05:11:43Z",
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACWb3rrcAAAABEgAQAOH5fKWHlJhLgHOLnLjXA2U=",
+      "original_name": "Bharath card.pdf",
+      "content_type": "application/pdf",
+      "provider_size_bytes": 1181894,
+      "saved_path": null,
+      "sha256": null,
+      "preservation_status": "not_preserved_incidental_personal_business_card"
+    }
+  ],
+  "mailbox_mutations": {
+    "performed": false,
+    "note": "Read-only search and attachment materialization only; no message state was changed."
+  }
+}

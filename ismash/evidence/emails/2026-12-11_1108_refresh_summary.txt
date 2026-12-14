@@ -1,0 +1,27 @@
+iSmash incremental Outlook refresh — December 11, 2026, 11:08 AM PST
+
+Coverage
+- Baseline: evidence/emails/2026-12-11_1055_refresh.json, SHA-256 2ba521590998b429293e23cdd27fba21e14a9611102314bf8dcc033f766a02a4.
+- Compared mail received after 10:53:41 AM PST across the December 11 mailbox and targeted Carney, Onesta, Quaint Oak, NW Prime, iSmash and related property-management messages.
+- Selected three project-related messages.
+- Final targeted recheck through 11:08:28 AM PST found no later Carney, Onesta or Quaint Oak response.
+
+Lien/payment thread
+- At 10:57:01 AM PST, Bharath asked Steven Willard: “Can we get on a call with Carney about this today?”
+- At 11:01:46 AM PST, Steven replied: “Okay.”
+- Steven has agreed in principle to a call, but the email does not establish a time, meeting invitation, participants, agenda or payment authorization.
+- No new Carney or Onesta response was received.
+- No lien notice, recording information, Onesta accounting, lien-release commitment or payment-disbursement confirmation was received.
+
+Property-management request
+- At 10:54:47 AM PST, Katie Kalamakis of Motion Property Group sent “REMINDER: 607 Building - Hot Water Tank Request.”
+- For Washington State Clean Buildings compliance, she requested by Monday, December 14: a picture of the complete water heater and a legible close-up of its manufacturer label showing manufacturer, model, serial number and specifications; provide each heater or confirm that none exists in the tenant space.
+
+Current action points
+- Coordinate an exact call time with Steven and Carney; Steven’s “Okay” alone does not schedule the call.
+- Do not treat the message as authorization or confirmation that $40,000 will be released.
+- Respond to Katie’s equipment-information request by December 14.
+
+Authoritative evidence
+- Archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1108_refresh.json
+- This refresh performed no mailbox mutations.

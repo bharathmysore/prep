@@ -1,0 +1,25 @@
+{
+  "generated_at_utc": "2026-12-08T16:29:54Z",
+  "generated_at_local": "2026-12-08T08:29:54-08:00",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0825_refresh.json",
+      "sha256": "e4c8963023de2f6129ba6967b41b545faa93a5b0c8ea64a43f5a284d9695c605"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0825_refresh_summary.txt",
+      "sha256": "429d128073af0c96bb101819f2558948e02fdd02623f8d36eeec02507e87e85f"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-08/Commitment Letter - Signed - Updated (1).pdf",
+      "sha256": "065af07224513f3a6ba4844be91d241db2106476eacea13b222caafe5ea20457"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-08/Image.jpeg",
+      "sha256": "9345a1009a7cf711be127ee6edb05ef9ab4392442175eed67786d1b237bc9e5e"
+    }
+  ],
+  "mailbox_state_changed": false,
+  "prior_evidence_deleted": false
+}

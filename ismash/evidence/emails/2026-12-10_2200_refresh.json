@@ -1,0 +1,280 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-11T06:00:25Z",
+  "generated_at_local": "2026-12-10T22:00:25-08:00",
+  "timezone": "America/Los_Angeles",
+  "mailbox_access": "read_only",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0825_refresh.json",
+    "archive_sha256": "e4c8963023de2f6129ba6967b41b545faa93a5b0c8ea64a43f5a284d9695c605",
+    "verified_through_utc": "2026-12-08T16:29:54Z",
+    "verified_through_local": "2026-12-08T08:29:54-08:00"
+  },
+  "scope": "iSmash construction/Carney/Onesta; landlord/property/HVAC/fire alarm; insurance/Leavitt; Quaint Oak/SBA closing; franchise operations; ROLLER and related business-account evidence.",
+  "findings": [
+    "Leavitt received the signed proposal, signed premium-finance agreement and down payment, and submitted coverage for binding effective December 9, 2026.",
+    "Leavitt later issued final certificates with policy numbers directly to Quaint Oak. The final liability COI appears to contain the requested Southampton certificate-holder address and December 9, 2026 through December 9, 2027 periods.",
+    "The final Evidence of Property Insurance has the correct Carmel lender address but visibly shows a property period of December 9, 2027 through December 9, 2028. This conflicts with the December 9, 2026 binding date and needs immediate written correction or confirmation.",
+    "No Quaint Oak acceptance message was found after the final certificates, and no full carrier declarations/policy package has yet arrived.",
+    "The premium-finance agreement was accepted for account 185086: $14,302.67 premium, $3,688.17 down, $10,614.50 financed, $838.20 finance charge, 16.88% APR, ten payments of $1,145.27 and first payment due January 9, 2027.",
+    "Quaint Oak said the remaining loan balance needed to be disbursed on December 9 and asked when insurance and the Carney final payment would be ready. No later written authorization by Bharath to disburse Carney's final payment and no Carney-payment confirmation were found.",
+    "Bay Alarm obtained approval to replace smoke detectors with four heat-detector heads in the designated smash rooms. Its quote is $325 before tax on a time-and-materials basis; estimated labor can vary and the quote has no stated expiration, schedule, warranty, permit allowance or not-to-exceed cap.",
+    "Motion told Bharath the heat-detector work would be tenant cost at this time. No tenant approval, payment, scheduling or completed work was found.",
+    "Bay Alarm invoice 23416834 totals $780.30 and is due December 28, 2026. It is a one-time service invoice for eight protective covers installed on fire-alarm devices, not a monitoring-subscription invoice. No payment confirmation was found.",
+    "Bay Alarm confirmed that Alex Jo/NW Prime remains the monitoring contract signer and remains liable to Bay Alarm if the tenant defaults. Motion asked Bay Alarm to mail invoices to the tenant while keeping Alex/NW Prime as contract holder.",
+    "Motion said JH Kelly would send a technician to inspect the middle HVAC unit after Bharath documented that its fan ran but it produced no heat. No appointment date, written diagnosis or completed repair was found.",
+    "Motion reported a possible leak by the back hallway/electrical-meter area and supplied two photos. No response or resolution was found.",
+    "Motion requested water-heater/hot-water-tank information for Washington Clean Buildings compliance. No response was found.",
+    "Bharath resent the signed Bay Alarm emergency-notification form.",
+    "ROLLER marked ticket 00260795, Take payment by incorrect refund, resolved for lack of response; replying will request further assistance.",
+    "Bharath followed up with Carney on December 10 at 9:48 PM, stated that the CO difference, HVAC and water-fountain issues were addressed, and asked Carney to close the remaining items and account. No newer Carney/Onesta response was found.",
+    "Bank alerts recorded a $2,421 ACH withdrawal on December 9 with description SMASH DISTRICT L Good will and a $10,000 DDA-to-DDA transaction on December 10. Neither alert identifies a Carney payment, so they are not evidence that Carney was paid."
+  ],
+  "messages": [
+    {
+      "received_local": "2026-12-08T12:52:22-08:00",
+      "sender": "katie@motionpg.com",
+      "subject": "Potential Water Leak",
+      "summary": "Asked Bharath to inspect the back hallway/electrical-meter side of the suite after a potential leak was observed; two photos attached.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkaBQAAAA=="
+    },
+    {
+      "received_local": "2026-12-08T12:58:14-08:00",
+      "sender": "katie@motionpg.com",
+      "subject": "RE: Bay Alarm: New Invoice(s) 466660 - MOTION PROPERTY GROUP LLC",
+      "summary": "Directed future monitoring and service invoices to the tenant.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkaBgAAAA=="
+    },
+    {
+      "received_local": "2026-12-08T12:59:26-08:00",
+      "sender": "katie@motionpg.com",
+      "subject": "FW: Bay Alarm: New Invoice(s) 466660 - MOTION PROPERTY GROUP LLC",
+      "summary": "Forwarded invoice 23416834 for $780.30 and requested direct payment to Bay Alarm.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkaBwAAAA=="
+    },
+    {
+      "received_local": "2026-12-08T13:17:55-08:00",
+      "sender": "katie@motionpg.com",
+      "subject": "RE: iSMASH - Onsite Meeting and Follow-Up",
+      "summary": "Said JH Kelly reported all units functioning as of December 3 and asked when balancing occurred.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmEAAAA="
+    },
+    {
+      "received_local": "2026-12-08T14:29:41-08:00",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: iSMASH - Onsite Meeting and Follow-Up",
+      "summary": "Reported balancing on December 7 and that the entire middle unit fan ran but produced no heat.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWUgAAAA=="
+    },
+    {
+      "received_local": "2026-12-08T16:02:36-08:00",
+      "sender": "katie@motionpg.com",
+      "subject": "607 Building - Hot Water Tank Request",
+      "summary": "Requested tenant-space water-heater information for Washington Clean Buildings compliance.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkaFQAAAA=="
+    },
+    {
+      "received_local": "2026-12-08T23:26:59-08:00",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: [EXTERNAL] RE: 607 SE Everett Mall Way #1, Everett, WA",
+      "summary": "Resent the signed Bay Alarm emergency-notification form.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWUwAAAA=="
+    },
+    {
+      "received_local": "2026-12-09T05:07:11-08:00",
+      "sender": "RMoran@quaintoak.com",
+      "subject": "RE: Smash District Compliance and Final Payment Update",
+      "summary": "Said the remaining loan balance needed to be disbursed that day and requested insurance and Carney-payment timing.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pm8AAAA="
+    },
+    {
+      "received_local": "2026-12-09T08:07:40-08:00",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: Smash District Compliance and Final Payment Update",
+      "summary": "Said insurance would be available by end of day and Carney was working on its final invoice.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWVAAAAA=="
+    },
+    {
+      "received_local": "2026-12-09T08:12:42-08:00",
+      "sender": "support@email.wunderite.com",
+      "subject": "Smash District LLC - All Signatures Complete: Smash District LLC Proposal",
+      "summary": "Confirmed all proposal signatures and attached the completed proposal.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmIAAAA="
+    },
+    {
+      "received_local": "2026-12-09T08:14:28-08:00",
+      "sender": "support@email.wunderite.com",
+      "subject": "Smash District LLC - All Signatures Complete: Smash District LLC Financing Option",
+      "summary": "Confirmed all premium-finance signatures and attached the completed agreement.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmMAAAA="
+    },
+    {
+      "received_local": "2026-12-09T08:29:12-08:00",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26",
+      "summary": "Confirmed signatures and ACH initiation and provided Quaint Oak's insurance clauses.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmUAAAA="
+    },
+    {
+      "received_local": "2026-12-09T10:04:31-08:00",
+      "sender": "ashley-michalson@leavitt.com",
+      "subject": "RE: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26",
+      "summary": "Confirmed signed documents and initiated down payment; requested lender contact and Washington L&I evidence.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnEAAAA="
+    },
+    {
+      "received_local": "2026-12-09T10:14:59-08:00",
+      "sender": "ashley-michalson@leavitt.com",
+      "subject": "Confirmation of Bind Request-Smash District LLC, DBA: iSmash of Everett",
+      "summary": "Confirmed submission for binding effective December 9, 2026; policy numbers expected in several business days and full policies in approximately 30 days.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnIAAAA="
+    },
+    {
+      "received_local": "2026-12-09T12:03:32-08:00",
+      "sender": "Marius.Artis@bayalarm.com",
+      "subject": "Re: [EXTERNAL] RE: 607 Building - Suite 1, Onsite Meeting 12/3 @ 11 AM",
+      "summary": "Confirmed approval for heat-detector conversion and attached a $325-before-tax time-and-materials quote.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmgAAAA="
+    },
+    {
+      "received_local": "2026-12-09T12:23:13-08:00",
+      "sender": "rebecca.piquette@bayalarm.com",
+      "subject": "Re: [EXTERNAL] RE: Bay Alarm: New Invoice(s) 466660 - MOTION PROPERTY GROUP LLC",
+      "summary": "Clarified that Alex Jo is the contract signer and remains liable to Bay Alarm if a third-party tenant defaults.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJjjkaaAAAAA=="
+    },
+    {
+      "received_local": "2026-12-09T12:49:39-08:00",
+      "sender": "josh-galster@leavitt.com",
+      "subject": "26-27 TBD Certificate of Insurance and Evidence of Property for Smash District LLC",
+      "summary": "Sent initial TBD COI and property evidence to Quaint Oak.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnUAAAA="
+    },
+    {
+      "received_local": "2026-12-09T12:54:10-08:00",
+      "sender": "RMoran@quaintoak.com",
+      "subject": "RE: 26-27 TBD Certificate of Insurance and Evidence of Property for Smash District LLC",
+      "summary": "Requested the property additional-interest address be corrected to Quaint Oak Bank ISAOA/ATIMA, PO Box 2050, Carmel, IN 46082.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnQAAAA="
+    },
+    {
+      "received_local": "2026-12-09T16:05:57-08:00",
+      "sender": "katie@motionpg.com",
+      "subject": "FW: [EXTERNAL] RE: 607 Building - Suite 1, Onsite Meeting 12/3 @ 11 AM",
+      "summary": "Directed Bharath to contact Marius and stated the heat-detector repair would be tenant cost at this time.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmcAAAA="
+    },
+    {
+      "received_local": "2026-12-09T17:40:57-08:00",
+      "sender": "katie@motionpg.com",
+      "subject": "RE: [EXTERNAL] RE: Bay Alarm: New Invoice(s) 466660 - MOTION PROPERTY GROUP LLC",
+      "summary": "Asked Bay Alarm to send invoices to the tenant while keeping Alex/NW Prime as contract holder.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJjjkagwAAAA=="
+    },
+    {
+      "received_local": "2026-12-09T17:44:33-08:00",
+      "sender": "katie@motionpg.com",
+      "subject": "RE: iSMASH - Onsite Meeting and Follow-Up",
+      "summary": "Confirmed JH Kelly would send a technician to inspect the middle unit heat.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJjjkahAAAAA=="
+    },
+    {
+      "received_local": "2026-12-09T18:21:44-08:00",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: 26/27 Proposal-Smash District LLC DBA iSMASH of Everett eff 12/07/26",
+      "summary": "Sent the Washington L&I certificate for umbrella-carrier review.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWVwAAAA=="
+    },
+    {
+      "received_local": "2026-12-10T10:16:45-08:00",
+      "sender": "apfc-notifications@leavitt.com",
+      "subject": "Statement Billing Cover Letter (Smash District, LLC Acct: 185086 Policy: GL prop umb)",
+      "summary": "Premium-finance acceptance notice with first installment due January 9, 2027.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnYAAAA="
+    },
+    {
+      "received_local": "2026-12-10T11:48:47-08:00",
+      "sender": "josh-galster@leavitt.com",
+      "subject": "Revised 26-27 TBD Certificate of Insurance and Evidence of Property for Smash District LLC",
+      "summary": "Sent revised TBD COI and property evidence.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pngAAAA="
+    },
+    {
+      "received_local": "2026-12-10T12:39:18-08:00",
+      "sender": "RMoran@quaintoak.com",
+      "subject": "RE: Revised 26-27 TBD Certificate of Insurance and Evidence of Property for Smash District LLC",
+      "summary": "Requested the liability certificate-holder address be corrected to Quaint Oak Bank ISAOA/ATIMA, 501 Knowles Avenue, Southampton, PA 18966.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnkAAAA="
+    },
+    {
+      "received_local": "2026-12-10T13:07:50-08:00",
+      "sender": "support@rollerdigital.com",
+      "subject": "Your Ticket 00260795 Is awaiting your response",
+      "summary": "Marked the incorrect-refund ticket resolved for lack of response; replying will request further assistance.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJjjk96wAAAA=="
+    },
+    {
+      "received_local": "2026-12-10T15:06:38-08:00",
+      "sender": "josh-galster@leavitt.com",
+      "subject": "26-27 Certificate of Insurance and Evidence of Property for Smash District LLC DBA iSmash of Everett",
+      "summary": "Sent final COI and property evidence with policy numbers directly to Quaint Oak, copying Bharath and Divya.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnwAAAA="
+    },
+    {
+      "received_local": "2026-12-10T21:48:27-08:00",
+      "sender": "bharathkumarmn@hotmail.com",
+      "subject": "Re: Final Invoice and Billing (NEW INVOICE 11.5.2026)",
+      "summary": "Asked Carney for an update, stated the CO difference, HVAC and water-fountain issues were addressed, and requested closure of the remaining items and account.",
+      "message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAJjjoWWQAAAA=="
+    }
+  ],
+  "attachment_records": {
+    "insurance_manifest": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/insurance_attachment_manifest_2026-12-10.json",
+    "construction": [
+      {
+        "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Bay_Alarm_Invoice_466660.pdf",
+        "sha256": "d8c58c665782c120d533ff0f8ac74005950fb918751bce9837fd0b182ce52df2"
+      },
+      {
+        "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Bay_Alarm_signed_emergency_notification_form.jpeg",
+        "sha256": "021231612feebc4c321baa2a5becaa968e35ee87293d41c718d703ff75164988"
+      },
+      {
+        "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Potential_Water_Leak_IMG_9885.jpeg",
+        "sha256": "4da9b9dd56b12232bc1acc0fca8ce88e53023f7165478428c88f29c75cedd189"
+      },
+      {
+        "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Potential_Water_Leak_IMG_9887.jpeg",
+        "sha256": "70e07d66c1827a4e39ee352e9336e2d6252610dfacd7e00c7f234d4655245922"
+      },
+      {
+        "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Bay_Alarm_heat_detector_quote.pdf",
+        "sha256": "39224b3cdccdaab1341ecfa0bf7d49a0aafd07bc571e4a9df91df1e2c1146158"
+      }
+    ]
+  },
+  "explicit_non_findings": [
+    "No new authored response from Carney, Troy Fink, Ron Tobiasz, Jeff Carney, Michael Carney or Onesta.",
+    "No new City of Everett message.",
+    "No direct authored response from Alex Jo/NW Prime; Alex was copied on Bay Alarm/property threads.",
+    "No written JH Kelly inspection report or completed middle-unit repair.",
+    "No tenant approval, scheduling or completion of the heat-detector conversion.",
+    "No payment confirmation for Bay Alarm invoice 23416834.",
+    "No response or resolution for the potential leak and no response to the hot-water-tank information request.",
+    "No Quaint Oak acceptance after final certificates and no full insurance policy/declarations package.",
+    "No confirmation that Washington L&I was accepted beneath the umbrella.",
+    "No new direct email from iSmash Franchising, Steven Shortino, Scott Laviano or iSmash Support.",
+    "No newer UCS camera/RMA update.",
+    "No mailbox state was changed and no prior evidence was deleted."
+  ],
+  "immediate_actions": [
+    "Ask Leavitt to correct the final Evidence of Property Insurance period from the apparent December 9, 2027-December 9, 2028 dates to the intended current policy term, and copy Quaint Oak.",
+    "Ask Quaint Oak to confirm written acceptance of the corrected COI/EPI and whether any remaining loan-closing item is outstanding.",
+    "Confirm whether the $780.30 Bay Alarm service invoice is correct and unpaid before paying; preserve proof if paid.",
+    "Decide whether to authorize the $325-before-tax heat-detector quote only after confirming final tax, scheduling, warranty and a not-to-exceed amount.",
+    "Obtain JH Kelly's appointment date and written diagnosis for the middle HVAC unit.",
+    "Inspect and document the possible leak and respond to Motion's water-heater information request.",
+    "Continue awaiting Carney/Onesta closeout response; no final-payment authorization was found."
+  ]
+}

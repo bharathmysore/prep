@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "verified_at_utc": "2026-12-14T18:57:18Z",
+  "verified_at_local": "2026-12-14T10:57:18-08:00",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_0954_refresh.json",
+      "sha256": "bfe6d48ed2aa4900358db8ee691547300eb10326b7a6045de9eeec6e6ccdb7ef",
+      "role": "baseline"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_1057_refresh.json",
+      "sha256": "d6e4c11683375249fa52397d005a9ee02ba5992f8cca956b67c8c2bb016e7958",
+      "role": "incremental_archive"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_1057_refresh_summary.txt",
+      "sha256": "e0f8c138a3171ae56bcba35be6bc958ecdeda11e1569d3c0aa2b7cdd152bfb2b",
+      "role": "human_readable_summary"
+    }
+  ],
+  "validation": {
+    "json_parse": "passed",
+    "selected_message_count": 0,
+    "archived_message_count": 0,
+    "prior_files_modified": false,
+    "mailbox_mutations_performed": false
+  }
+}

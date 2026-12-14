@@ -1,0 +1,72 @@
+iSmash Everett — Washington construction lien process and resolution paths
+Prepared: December 12, 2026
+Purpose: Practical case guide; not a legal opinion
+
+1. Threat versus recorded lien
+- Onesta's statement that it intends to file on Monday is not yet a lien.
+- A lien becomes a recorded claim when a Claim of Lien is accepted for recording by the Snohomish County Auditor.
+- Recording does not establish that the claimed debt is valid. Validity, amount, waiver defenses, and affected property interest can still be disputed.
+
+2. Recording and service
+- The claimant generally must record no later than 90 days after it last furnished labor, professional services, materials, or equipment.
+- The claim should identify the claimant, first and last furnishing dates, person allegedly indebted, property, owner or reputed owner, and principal amount.
+- The claimant must provide a copy to the owner or reputed owner by certified/registered mail or personal service within 14 days after recording. Late service affects recovery of attorney fees and costs against the owner; the statute does not say it automatically voids the lien.
+
+3. Effect and enforcement
+- The recorded claim is an encumbrance against the property interest legally subject to it. In this tenant-improvement setting, whether that is Smash District's leasehold, NW Prime's fee interest, or another interest is fact-specific.
+- Recording is not an immediate seizure, business closure, eviction, or foreclosure judgment.
+- To keep the lien binding, the claimant generally must file a Superior Court enforcement action within eight calendar months after recording and serve the owner within 90 days after filing that action.
+
+4. Resolution paths
+A. Voluntary payoff and release
+- Verify the exact payoff and what work it covers.
+- Obtain a conditional release before funding.
+- After funds clear, obtain an unconditional release and record the release/satisfaction against the lien.
+
+B. Bank-controlled joint payment or escrow
+- Quaint Oak pays through a joint-payee, escrow, or direct-pay arrangement.
+- Carney gives a dollar-for-dollar credit against its account.
+- Onesta provides a conditional release before payment and an unconditional, recordable release after clearance.
+- Any separate payment to Carney receives its own matching payment-specific waiver.
+
+C. Bond the lien off
+- An eligible owner, contractor, subcontractor, lender, or lien claimant can record a qualifying surety bond.
+- Recording the bond releases the property from the lien while the money dispute continues against the bond.
+- For a claim over $10,000, the statutory minimum is 150% of the claim. A $30,000 lien therefore requires a bond of at least $45,000.
+
+D. Frivolous or clearly excessive lien motion
+- A listed party may ask Superior Court to release a frivolous lien or reduce a clearly excessive lien.
+- The show-cause hearing is set 6–15 days after service.
+- The procedure has two-way attorney-fee shifting. A Washington construction lawyer should assess the waiver and lien before this route is used.
+
+E. Foreclosure defense or lapse
+- The lien can be defended in any foreclosure action based on payment, waiver, amount, timeliness, notices, property interest, or other facts.
+- If the claimant does not timely commence enforcement, the lien no longer binds under the statutory limitations period, subject to statutory exceptions. Waiting for lapse is usually commercially unattractive because the recorded claim can remain a title/lender problem in the meantime.
+
+5. Application to Carney and Onesta
+- Onesta and Carney can assert separate claims. One does not cancel the other.
+- An unrestricted $40,000 payment to Carney does not automatically prevent or release an Onesta lien, particularly because Carney says the requested $40,000 is unrelated to Onesta.
+- The Onesta November 16 waiver and Carney's written representations are useful evidence, but they do not physically prevent Onesta from presenting a lien for recording.
+- The waiver identifies $433,979.97 as paid and releases lien rights for previously furnished work paid as shown. It does not expressly state a current zero balance, no retention, no later work, or no disputed balance.
+- Carney additionally represents that the waiver covers the total subcontract value and that there are no approved open Onesta change orders. Those representations should be preserved.
+
+6. Immediate Monday checklist if Onesta files
+1. Obtain the complete stamped Claim of Lien and recording number directly from Onesta or Snohomish County.
+2. Check claimant legal name, amount, person allegedly indebted, first/last furnishing dates, property description, named owner, recording date, and signature/notarization.
+3. Send the complete recorded document to Quaint Oak, Alex/NW Prime, and Carney without admitting validity.
+4. Keep construction-loan funds on hold until Quaint Oak confirms a controlled disbursement/release process.
+5. Require Carney to choose and document a resolution: pay and obtain release; joint-pay/escrow; or bond the lien off.
+6. Require any payment to include exact account allocation, Carney dollar-for-dollar credit, matching conditional waivers, and a recordable final release after clearance.
+7. Preserve Onesta's waiver, Troy's written representations, the contract, payment history, change orders, and every lien-related email/call note.
+
+Official references
+- Washington L&I lien guidance: https://www.lni.wa.gov/licensing-permits/contractors/problems-with-a-contractor/about-liens
+- RCW 60.04.031: https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.031
+- RCW 60.04.051: https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.051
+- RCW 60.04.071: https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.071
+- RCW 60.04.081: https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.081
+- RCW 60.04.091: https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.091
+- RCW 60.04.141: https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.141
+- RCW 60.04.151: https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.151
+- RCW 60.04.161: https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.161
+- Snohomish County recorded-document search: https://www.snohomishcountywa.gov/5840/Search-Recorded-Documents

@@ -1,0 +1,78 @@
+ISMASH EVERETT - $40,000 CARNEY PAYMENT RISK ASSESSMENT
+Date: December 11, 2026
+Purpose: Decision support based on the signed agreement, closeout packet,
+latest emails, and current Washington lien guidance. This is not a substitute
+for advice from a Washington construction attorney.
+
+RECOMMENDATION
+
+Do not authorize an unrestricted $40,000 ACH or wire to Carney on the current
+record. A controlled $40,000 payment may be reasonable only if the payment
+simultaneously creates lien protection and an exact credit against Carney's
+account.
+
+WHY
+
+1. Carney's current final invoice/payment application is $52,184.44, not
+   $40,000. No revised $40,000 invoice, allocation, or remaining-balance
+   reconciliation has been provided.
+2. Carney's existing conditional final waiver is expressly conditioned on
+   receipt and clearance of a $52,184.44 check. A $40,000 ACH/wire does not
+   literally satisfy the amount or payment method stated in that document.
+3. The signed agreement section 9.4.1 makes final payment due when the Work is
+   fully completed and requires Carney's conditional final lien waiver before
+   final payment. Sections 9.1.7/9.1.12 provide a 150% unfinished-item
+   mechanism at substantial completion. Section 9.3 allows a reasonable
+   payment adjustment for specified loss risks, including qualified
+   subcontractor nonpayment.
+4. Troy stated that Carney's requested $40,000 has nothing to do with Onesta.
+   Therefore, paying Carney $40,000 does not establish that Onesta will be
+   paid or that the reported Onesta lien threat will be withdrawn.
+5. Troy later stated that the existing Onesta waiver covers Carney's total
+   contract value with Onesta and that there are no approved open Onesta
+   change orders, but he did not reconcile Tyson's reported approximately
+   $30,000 claim or obtain Onesta's current zero-balance/no-lien confirmation.
+6. Onesta's November 16 waiver states $433,979.97 paid and releases previously
+   furnished work paid for as shown. It does not separately state a current
+   zero balance, identify retention, or reconcile later/unpaid work.
+7. Washington L&I warns that an unpaid subcontractor may lien the property
+   even after the general contractor has been paid and recommends lien
+   releases, joint-payee checks, and withholding further contractor payments
+   after a lien threat until release arrangements are satisfied.
+
+MINIMUM CONDITIONS BEFORE AUTHORIZING $40,000
+
+1. A revised invoice/payment application for exactly $40,000, showing its
+   dollar-for-dollar application and the remaining amount Carney claims.
+2. A new Carney conditional lien waiver expressly covering the $40,000 and
+   the actual ACH/wire/joint-check method, effective when funds clear.
+3. A current written Onesta statement of account:
+   - if zero, a current zero-balance/no-lien confirmation and final waiver;
+   - if not zero, a verified payoff, conditional release, and a joint-check or
+     lender-controlled escrow arrangement credited against Carney's balance.
+4. Written confirmation that Carney will promptly discharge or bond off any
+   Onesta lien arising from Carney's subcontract.
+5. Written agreement that the $40,000 is a partial protected payment, not
+   final settlement or acceptance of disputed or unfinished work.
+6. An agreed valuation/schedule for any unfinished items under the contract's
+   150% mechanism, with remaining Quaint Oak funds held until completion.
+
+IF CARNEY REFUSES
+
+Do not authorize the unrestricted payment. Continue offering immediate
+payment through a documented joint-check or escrow closing. This preserves a
+record that Smash District is not refusing amounts properly due; it is asking
+for simultaneous accounting credit and lien protection.
+
+PRIMARY LOCAL SOURCES
+
+- /Users/bmysoren/prep/ismash/evidence/contracts/2026-01-19_signed_carney_agreement.pdf
+- /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-17/iSMASH_Everett_Closeout_Revised_Final.pdf
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1223_refresh.json
+
+AUTHORITATIVE WASHINGTON SOURCES
+
+- https://www.lni.wa.gov/licensing-permits/contractors/problems-with-a-contractor/about-liens
+- https://app.leg.wa.gov/rcw/default.aspx?cite=60.04.071
+- https://app.leg.wa.gov/rcw/default.aspx?cite=60.04.091
+- https://app.leg.wa.gov/rcw/default.aspx?cite=60.04.250

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-11T18:18:30Z",
+  "algorithm": "SHA-256",
+  "checked_through_utc": "2026-12-11T18:16:35Z",
+  "checked_through_local": "2026-12-11T10:16:35-08:00",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1017_refresh.json",
+      "size_bytes": 50851,
+      "sha256": "ec81e723060b8858ab55a9a9e71b869ce9ab793f7fdfcea15957d4bdd7e5e38e"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1017_refresh_summary.txt",
+      "size_bytes": 2143,
+      "sha256": "534b04d2807822291d1e2879950619ff7f6c5bbe71509a330c9753701eec30bc"
+    }
+  ],
+  "notes": [
+    "Seven sent/received project messages selected from 11 post-boundary messages.",
+    "One unsent reply draft was excluded from correspondence findings.",
+    "No material attachments were present and no PDF inspection was required.",
+    "The prior December 11 9:28 AM archive hash was verified before using its boundary.",
+    "No mailbox state was changed."
+  ]
+}
+

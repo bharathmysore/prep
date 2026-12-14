@@ -1,0 +1,91 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-11T20:56:09Z",
+  "generated_at_local": "2026-12-11T12:56:09-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1223_refresh.json",
+    "archive_sha256": "525bf566edd9349e8615c3b59365b7046c474037fc620442e0230af7e7938762",
+    "received_boundary_utc": "2026-12-11T20:23:13Z",
+    "received_boundary_local": "2026-12-11T12:23:13-08:00",
+    "preservation_note": "Prior evidence remains unchanged; this archive records project-related sent or received mail after the verified boundary. Unrelated personal mail, marketing and suspected phishing were excluded."
+  },
+  "discovery": {
+    "queries": [
+      "received>=2026-12-11",
+      "carneycontracting.com received>=2026-12-11",
+      "onestallc.com received>=2026-12-11",
+      "from:tyson@onestallc.com received>=2026-12-11",
+      "quaintoak.com received>=2026-12-11",
+      "nwprime.com OR motionpg.com received>=2026-12-11",
+      "ismashfranchise.com received>=2026-12-11",
+      "Urgent — Onesta payment claim received>=2026-12-11"
+    ],
+    "selected_message_count": 2,
+    "final_recheck": {
+      "checked_through_utc": "2026-12-11T20:56:09Z",
+      "checked_through_local": "2026-12-11T12:56:09-08:00",
+      "newest_project_mail_utc": "2026-12-11T20:53:21Z",
+      "newest_project_mail_local": "2026-12-11T12:53:21-08:00"
+    }
+  },
+  "findings": [
+    "At 12:30 PM PT, Troy Fink forwarded his 12:15 PM position to Michael Carney, Jeff Howe and Ron Tobiasz with the new text: 'Copying team for visibility.'",
+    "At 12:53 PM PT, Troy followed up to the same Carney recipients with: 'Please advise.'",
+    "The new messages contain no substantive response to Bharath's requested Onesta reconciliation, $40,000 allocation, account credit, lien-release structure or responsibility for a subcontractor lien.",
+    "Neither new message includes Tyson Ferreira or another Onesta recipient, and neither has an attachment.",
+    "No Tyson/Onesta written response was found through the final recheck."
+  ],
+  "explicit_non_findings": [
+    "No Onesta zero-balance or no-lien confirmation.",
+    "No Onesta invoice ledger, subcontract reconciliation, retention figure or exact payoff.",
+    "No proof that a lien has been recorded.",
+    "No revised $40,000 invoice or payment allocation.",
+    "No new conditional or unconditional lien release tied to the proposed $40,000 payment.",
+    "No new Quaint Oak, Alex/NW Prime, Motion Property Group or iSmash response.",
+    "No payment authorization or disbursement confirmation."
+  ],
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbWAAAAA==",
+      "subject": "Re: Urgent — Onesta payment claim and threatened lien — iSmash Everett",
+      "from": "troy@carneycontracting.com",
+      "to": [
+        "bharathkumarmn@hotmail.com",
+        "mcarney@carneycontracting.com",
+        "jeff@carneycontracting.com",
+        "ron@carneycontracting.com"
+      ],
+      "sentDateTime": "2026-12-11T20:30:11Z",
+      "receivedDateTime": "2026-12-11T20:30:20Z",
+      "internetMessageId": "<LV2PR11MB379463138C03FEB1BC42C35F1DD5532@LV2PR11MB379463.namprd11.prod.outlook.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABHKCk-M_gVJhmuTCtst828=",
+      "has_attachments": false,
+      "body": "Copying team for visibility.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbWAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbWQAAAA==",
+      "subject": "Re: Urgent — Onesta payment claim and threatened lien — iSmash Everett",
+      "from": "troy@carneycontracting.com",
+      "to": [
+        "bharathkumarmn@hotmail.com",
+        "mcarney@carneycontracting.com",
+        "jeff@carneycontracting.com",
+        "ron@carneycontracting.com"
+      ],
+      "sentDateTime": "2026-12-11T20:53:15Z",
+      "receivedDateTime": "2026-12-11T20:53:21Z",
+      "internetMessageId": "<LV2PR11MB37946390087E7A42D4A557C4CCD5532@LV2PR11MB379463.namprd11.prod.outlook.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABHKCk-M_gVJhmuTCtst828=",
+      "has_attachments": false,
+      "body": "Please advise",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbWQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+  ],
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only search and review only."
+  }
+}

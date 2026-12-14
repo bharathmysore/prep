@@ -1,0 +1,96 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-11T18:55:08Z",
+  "generated_at_local": "2026-12-11T10:55:08-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1028_refresh.json",
+    "archive_sha256": "39e35daa3454009b2a56afc00620eff6e865f5f69250c3504281823b05b917cd",
+    "received_boundary_utc": "2026-12-11T18:27:06Z",
+    "received_boundary_local": "2026-12-11T10:27:06-08:00",
+    "preservation_note": "Prior evidence remains unchanged; this archive records only sent or received project mail after the verified boundary."
+  },
+  "discovery": {
+    "queries": [
+      "received>=2026-12-11",
+      "carneycontracting.com received>=2026-12-11",
+      "onestallc.com received>=2026-12-11",
+      "nwprime.com received>=2026-12-11",
+      "ismashfranchise.com received>=2026-12-11",
+      "quaintoak.com received>=2026-12-11"
+    ],
+    "selected_message_count": 2,
+    "excluded_unsent_draft_count": 1,
+    "final_recheck": {
+      "checked_through_utc": "2026-12-11T18:55:08Z",
+      "checked_through_local": "2026-12-11T10:55:08-08:00",
+      "newest_project_mail_utc": "2026-12-11T18:53:41Z",
+      "newest_project_mail_local": "2026-12-11T10:53:41-08:00"
+    }
+  },
+  "findings": [
+    "Bharath asked Quaint Oak whether Onesta's unconditional lien waiver protects against Onesta's threatened lien and reported that Carney wants $40,000 released.",
+    "Steven Willard replied that either Carney failed to pay Onesta or the parties were running a game, then asked whether Bharath wanted to authorize the $40,000 payment.",
+    "Steven's message requests authorization; it does not show that any funds were released.",
+    "Steven did not answer whether the November 16 Onesta waiver defeats the alleged approximately $30,000 claim.",
+    "No Onesta-authored reply, lien notice, recorded lien, recording number, invoice reconciliation, zero-balance confirmation or no-filing commitment was found.",
+    "No new Carney reply was received after Troy's 10:27:06 AM PST request for $40,000.",
+    "No new Alex/NW Prime or iSmash response was found."
+  ],
+  "explicit_non_findings": [
+    "No Tyson/Onesta response.",
+    "No documentary proof that a lien has been recorded.",
+    "No written commitment that $40,000 will prevent or release an Onesta lien.",
+    "No payment authorization or disbursement confirmation.",
+    "No new attachment."
+  ],
+  "excluded_mailbox_objects": [
+    {
+      "subject": "Partial ",
+      "isDraft": true,
+      "body_status": "empty",
+      "to": [
+        "swillard@quaintoak.com",
+        "troy@carneycontracting.com"
+      ],
+      "reason": "Unsent draft; not evidence of a communication."
+    }
+  ],
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWYQAAAA==",
+      "subject": "Re: Lien on the property",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "swillard@quaintoak.com"
+      ],
+      "sentDateTime": "2026-12-11T18:50:47Z",
+      "receivedDateTime": "2026-12-11T18:50:49Z",
+      "internetMessageId": "<DS6P220MB5380693CCC4C8708E7CF4B6E77C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "has_attachments": false,
+      "body": "Steven,\n\nWe have unconditional waiver from local GC. Doesnt it protect us from their Lien.\n\nChatted with Carney, they want to have 40K released.\n\nRegards\nBharath",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWYQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbQwAAAA==",
+      "subject": "RE: Lien on the property",
+      "from": "swillard@quaintoak.com",
+      "to": [
+        "bharathkumarmn@hotmail.com"
+      ],
+      "sentDateTime": "2026-12-11T18:53:26Z",
+      "receivedDateTime": "2026-12-11T18:53:41Z",
+      "internetMessageId": "<CH8PR05MB11166A57AEB4D7EF380A8F3E3DC532@CH8PR05MB11166.namprd05.prod.outlook.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABU5oUNtSpVElcLBN7yIFZ4=",
+      "has_attachments": false,
+      "body": "Either Carney failed to pay them, or they’re running some game. Do you want to authorize payment of the $40K?",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbQwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+  ],
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only search and review only."
+  }
+}

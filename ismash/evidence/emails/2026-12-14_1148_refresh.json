@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.1",
+  "archive_type": "incremental_outlook_refresh",
+  "generated_at_utc": "2026-12-14T19:48:46Z",
+  "generated_at_local": "2026-12-14T11:48:46-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_1142_refresh.json",
+    "verified_sha256": "953fc2808f50be1c18b7cf4cadecc135ec2f2290517a990159c2403bececd148",
+    "received_boundary_utc": "2026-12-14T19:42:06Z",
+    "received_boundary_local": "2026-12-14T11:42:06-08:00",
+    "note": "A wider audit initially used the older conversation-log boundary. It was reconciled with newer existing refresh archives; no earlier evidence was changed."
+  },
+  "discovery": {
+    "reconciliation_audit": {
+      "filter": "receivedDateTime gt 2026-12-11T18:27:37Z",
+      "order_by": "receivedDateTime desc",
+      "pages": 10,
+      "provider_results": 281,
+      "unique_results": 281,
+      "strictly_after_original_boundary": 280,
+      "stop_reason": "pagination exhausted",
+      "note": "Client-side filtering excluded one provider-returned result exactly at the original boundary. Drafts were not treated as sent correspondence. Relevant existing December 14 archives were subsequently read and reconciled."
+    },
+    "final_recheck": {
+      "filter": "receivedDateTime gt 2026-12-14T19:42:06Z",
+      "order_by": "receivedDateTime desc",
+      "top": 20,
+      "returned_messages": 0,
+      "has_more": false,
+      "checked_through_utc": "2026-12-14T19:48:46Z",
+      "checked_through_local": "2026-12-14T11:48:46-08:00"
+    }
+  },
+  "selection": {
+    "selected_message_count": 0,
+    "note": "No new sent or received email after the latest verified complete refresh."
+  },
+  "status": {
+    "recruiting": "No newer Microsoft offer or substantive recruiter message found. Google December 14 L6 decline remains based on the email supplied by Bharath from Gmail, not a live Gmail refresh.",
+    "construction": "No newer Carney/Onesta/Quaint Oak post-meeting resolution, verified recorded lien, Onesta release, payment authorization or disbursement confirmation found.",
+    "insurance": "Previously archived APFC financing and optional Stop Gap messages remain the latest substantive incoming store updates.",
+    "gmail_access": "Not available through the connected Outlook mailbox."
+  },
+  "messages": [],
+  "mailbox_mutations": false,
+  "new_attachment_downloads": false
+}

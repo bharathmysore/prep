@@ -1,0 +1,52 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-14T18:57:18Z",
+  "generated_at_local": "2026-12-14T10:57:18-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-14_0954_refresh.json",
+    "archive_sha256": "bfe6d48ed2aa4900358db8ee691547300eb10326b7a6045de9eeec6e6ccdb7ef",
+    "checked_after_utc": "2026-12-14T17:54:25Z",
+    "checked_after_local": "2026-12-14T09:54:25-08:00",
+    "preservation_note": "Prior evidence remains unchanged. This archive records a verified no-change refresh after the December 14 Carney-Quaint Oak meeting."
+  },
+  "discovery": {
+    "queries": [
+      "received>=2026-12-14",
+      "recent inbox",
+      "carneycontracting.com",
+      "quaintoak.com",
+      "onestallc.com",
+      "nwprime.com",
+      "ismashfranchise.com",
+      "Onesta lien"
+    ],
+    "selected_message_count": 0,
+    "final_recheck": {
+      "checked_through_utc": "2026-12-14T18:57:18Z",
+      "checked_through_local": "2026-12-14T10:57:18-08:00",
+      "newest_project_mail_utc": "2026-12-14T17:12:34Z",
+      "newest_project_mail_local": "2026-12-14T09:12:34-08:00",
+      "newest_project_mail_subject": "RE: Final Invoice and Billing  (REVISED  INVOICE 11.5.2026)"
+    }
+  },
+  "findings": [
+    "No new project-related Outlook message was found after the 9:54:25 AM PT evidence boundary.",
+    "The newest relevant email remains Jeff Howe's 9:11:54 AM PT email, received at 9:12:34 AM PT, transmitting Carney's $40,000 partial invoice and claiming a further $12,184.44 balance.",
+    "No written follow-up to the December 14 Carney-Quaint Oak meeting was found through 10:57:18 AM PT."
+  ],
+  "explicit_non_findings": [
+    "No Carney memorandum of understanding concerning potential Onesta lien claims.",
+    "No new Carney written indemnity, defense commitment, lien-release plan or payment allocation.",
+    "No new Onesta payoff, zero-balance statement, waiver, no-file confirmation or recorded-lien notice.",
+    "No new Quaint Oak instruction, hold-release notice, payment authorization or disbursement confirmation.",
+    "No new NW Prime or iSmash message relevant to the lien/payment issue.",
+    "No written payment authorization from Bharath was found."
+  ],
+  "messages": [],
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only searches only. No email was sent, modified or deleted, and no payment was authorized."
+  }
+}

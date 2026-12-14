@@ -1,0 +1,156 @@
+ISMASH EVERETT - RESPONSE PLAYBOOK IF ONESTA RECORDS A CONSTRUCTION LIEN
+Date: December 11, 2026
+Status: Decision-support memorandum; not a recorded lien, legal opinion, or
+substitute for advice from a Washington construction-lien attorney.
+
+TRIGGER
+
+Use this playbook only after obtaining the actual recorded claim of lien from
+the Snohomish County Auditor, or a copy showing the recording number and date.
+A verbal threat or notice of intent is not proof that a lien has been recorded.
+
+IMMEDIATE ACTIONS
+
+1. Obtain and preserve the complete recorded claim. Record the recording
+   number/date, claimant, person allegedly indebted, amount, first and last
+   furnishing dates, property description, owner/reputed owner and the date and
+   method by which the owner received the copy.
+2. Keep all undisbursed Carney funds on hold. Notify Quaint Oak in writing that
+   no payment is authorized until there is a documented release, bond, or other
+   protected closing structure and further written authorization from Smash
+   District.
+3. Send the lien to Alex/NW Prime immediately. Do not admit that the lien is
+   valid, that Smash District owes Onesta directly, or that the amount is
+   correct.
+4. Demand that Carney provide, within one or two business days:
+   - its written position on the lien;
+   - the Onesta subcontract, approved change orders, payment ledger and claimed
+     balance reconciliation;
+   - the plan and date for obtaining a recorded release or bonding off the lien;
+   - confirmation that any protected payment to Onesta receives a dollar-for-
+     dollar credit against Carney's account.
+5. Preserve the signed Carney agreement, Onesta waiver, closeout packet, bank
+   hold instructions, payment records, emails, text messages, call notes,
+   invoices, change orders, permit/inspection records and the lease.
+
+VALIDITY REVIEW
+
+Have Washington construction-lien counsel review at least:
+
+- whether Onesta recorded within 90 days after its last furnishing;
+- whether the lien contains the information and verification required by RCW
+  60.04.091;
+- whether a copy was served on the owner/reputed owner within 14 days (late
+  service forfeits the claimant's owner-facing attorney-fee/cost recovery but
+  does not automatically void the lien);
+- whether any preliminary notice was required. A subcontractor contracting
+  directly with the prime contractor is generally exempt under RCW
+  60.04.031(2)(c), so Onesta's apparent direct relationship with Carney means
+  absence of that notice should not be assumed to defeat the lien;
+- whether the claimed amount is supported and affected by Onesta's prior
+  waiver;
+- which interest is actually subject to the lien: Smash District's leasehold,
+  NW Prime's fee interest, or another interest. RCW 60.04.051 makes this depend
+  on the interest of the owner at whose instance, directly or through an agent,
+  the improvement was furnished;
+- whether the claim is frivolous and without reasonable cause or clearly
+  excessive under RCW 60.04.081.
+
+RESOLUTION OPTIONS
+
+Preferred order:
+
+1. Carney resolves the Onesta account and Onesta records a release.
+2. A lender-controlled escrow or joint-payment closing pays the exact verified
+   payoff, with Carney's dollar-for-dollar credit, Onesta's conditional release
+   before disbursement, and Onesta's unconditional/recordable release after
+   cleared funds.
+3. Carney, the owner or another statutorily eligible party records a lien bond
+   under RCW 60.04.161. For a lien over $10,000, the bond must be at least 150%
+   of the lien amount; recording the bond releases the described real property
+   from the lien while the monetary dispute continues against the bond.
+4. If counsel determines the lien is frivolous or clearly excessive, seek the
+   expedited superior-court procedure in RCW 60.04.081. This procedure has a
+   fee-shifting risk if the challenge fails and should not be filed without
+   legal review.
+
+PAYMENT SAFEGUARDS
+
+Do not pay Onesta directly without Carney's written agreement to the exact
+credit and remaining balance. Do not send an unrestricted payment to Carney on
+the assumption that Carney will pay Onesta. Do not treat a conditional waiver
+written for a different amount or payment method as matching the transaction.
+Do not sign a final settlement, acceptance or broad waiver merely to obtain a
+lien release.
+
+If payment is used to resolve the lien, require all of the following in one
+documented closing:
+
+- exact written payoff and covered scope;
+- Carney's written dollar-for-dollar credit and revised remaining balance;
+- Onesta's conditional release effective on cleared funds;
+- Carney's matching conditional partial/final release;
+- recordable Onesta release after funds clear;
+- written statement that the transaction does not waive unresolved completion,
+  warranty, accounting or nonconforming-work rights.
+
+DEADLINES TO CALENDAR
+
+- Claim recording: generally no later than 90 days after the claimant ceased
+  furnishing labor, professional services, materials or equipment.
+- Copy to owner/reputed owner: within 14 days after recording.
+- Foreclosure action: within eight calendar months after recording (subject to
+  the statute's stated-credit and bankruptcy-tolling provisions).
+- Service of a timely foreclosure action on the owner: within 90 days after the
+  action is filed.
+
+These are claimant deadlines, not a reason to wait. The lien should be reviewed
+and addressed promptly because it can affect the landlord, title, financing and
+project closeout even before foreclosure litigation.
+
+CARNEY AGREEMENT PROVISIONS TO CITE
+
+- Section 4.4.3, PDF p.10: Smash District has no contractual obligation to
+  Carney's subcontractors or suppliers. This supports avoiding a direct Onesta
+  payment unless a written three-party arrangement protects all credits and
+  releases.
+- Section 5.2, PDF p.10: Carney responsibility for management of
+  subcontractors.
+- Sections 9.1.5 and 9.1.10, PDF pp.14-15: lien-free title warranties upon
+  Carney's receipt of owner payment.
+- Section 9.3 and 9.3.2, PDF p.15: reasonable payment adjustment to protect
+  against specified loss risks, including qualified subcontractor nonpayment.
+- Section 9.4.1, PDF p.16: final payment after full completion and Carney's
+  conditional final lien waiver.
+- Section 9.4.2, PDF p.16: final payment may waive owner claims other than the
+  listed workmanship/material-defect, nonconforming-work and special-warranty
+  exceptions. Do not characterize a protected partial payment as final payment
+  or assume a subcontractor-lien claim is preserved.
+
+The exact application of these clauses depends on which portions Smash District
+already paid, whether Carney has a good-faith payment dispute with Onesta, and
+the current completion/payment status. The agreement does not expressly require
+Carney to bond off a lien within a fixed period; bonding is one proposed method
+of resolving the exposure.
+
+PRIMARY LOCAL SOURCES
+
+- /Users/bmysoren/prep/ismash/evidence/contracts/2026-01-19_signed_carney_agreement.pdf
+- /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-17/iSMASH_Everett_Closeout_Revised_Final.pdf
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1256_refresh.json
+- /Users/bmysoren/prep/ismash/evidence/calls/2026-12-11_onesta_lien_call_report.txt
+- /Users/bmysoren/prep/ismash/evidence/calls/2026-12-11_onesta_agreement_prevents_response_note.txt
+
+OFFICIAL SOURCES
+
+- https://www.snohomishcountywa.gov/5840/Search-Recorded-Documents
+- https://www.lni.wa.gov/licensing-permits/contractors/problems-with-a-contractor/about-liens
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.051
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.031
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.071
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.081
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.091
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.141
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.151
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.161
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.250

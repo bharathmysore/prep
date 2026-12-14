@@ -1,6 +1,6 @@
 {
   "description": "Additive contacts/domains that must be included in every future iSmash email refresh. This file does not replace the broader franchise tracking scope recorded in conversations.md and prior refresh archives.",
-  "updated_local_date": "2026-11-23",
+  "updated_local_date": "2026-12-10",
   "contacts": [
     {
       "name": "Ashley Michalson",
@@ -10,6 +10,30 @@
       "added_local_date": "2026-11-23",
       "search_both_directions": true,
       "history_start": "2024-01-01"
+    },
+    {
+      "name": "iSmash Everett operational mailbox",
+      "email": "wa01@ismashusa.com",
+      "domain": "ismashusa.com",
+      "category": "iSmash Everett store conversations only",
+      "added_local_date": "2026-12-10",
+      "search_both_directions": true,
+      "include_cc": true,
+      "history_start": "2024-01-01",
+      "store_related_only": true,
+      "include_when_materially_related_to": [
+        "iSmash Everett store operations",
+        "construction, occupancy, safety, permits, or compliance",
+        "store vendors, supplies, purchasing, deliveries, or equipment",
+        "store-specific systems, bookings, billing, payroll, insurance, or financing",
+        "franchisor directions or support affecting the Everett store"
+      ],
+      "exclude": [
+        "personal or unrelated messages",
+        "generic marketing, newsletters, or system-wide notices without Everett-store impact",
+        "messages matching only because wa01 appears in quoted history or setup text and the current message is not store-related"
+      ],
+      "notes": "Use wa01@ismashusa.com only as a signal for materially store-related conversations. Do not treat every exact-address or quoted-body match as evidence."
     }
   ]
 }

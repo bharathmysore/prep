@@ -1,0 +1,81 @@
+ISMASH EVERETT - EFFECT OF RELEASING $40,000 TO CARNEY
+Date: December 11, 2026
+Assumption: This addresses an unrestricted $40,000 payment to Carney, not a
+joint-payee or lender-controlled escrow payment.
+Status: Decision support; not legal advice.
+
+BOTTOM LINE
+
+Releasing an unrestricted $40,000 would reduce the amount owed to Carney but
+would not, on the current record, resolve Onesta's reported balance or lien
+threat. It would materially reduce Smash District's payment leverage and could
+leave simultaneous claims from Onesta and Carney.
+
+LIKELY CONSEQUENCES
+
+1. Carney receives $40,000, but Troy stated that this requested balance "has
+   nothing to do with Onesta." There is no written promise that Onesta receives
+   any of the funds, withdraws its threat, or provides a release.
+2. Carney's formal final invoice is $52,184.44. A $40,000 payment may leave
+   Carney claiming $12,184.44, while the verbally reported Onesta claim is
+   approximately $30,000.
+3. Carney's existing conditional final waiver is conditioned on receipt and
+   clearance of a $52,184.44 check. It does not literally match a $40,000 ACH,
+   wire, or joint payment. A new payment-specific waiver is needed.
+4. Onesta's November 16 unconditional waiver states $433,979.97 paid and
+   releases paid, previously furnished work. It does not expressly state a
+   current zero balance or address retention, later work, or other allegedly
+   unpaid sums.
+5. Carney may continue asserting the unpaid balance and potentially interest or
+   lien rights. Section 9.1.9 permits interest on amounts due but unpaid.
+6. A properly documented partial payment does not automatically accept
+   nonconforming work under section 9.1.11. However, a payment characterized as
+   final payment creates section 9.4.2 claim-waiver risk for claims outside the
+   listed defect, nonconforming-work and special-warranty exceptions.
+7. Sections 9.1.5/9.1.10 may give Smash District a contractual claim against
+   Carney if Carney received payment for liened work but failed to deliver
+   lien-free title. Section 9.3.2 may support a qualified payment adjustment.
+   Enforcing those protections later is weaker and more expensive than using
+   the undisbursed funds to prevent the lien now.
+
+UPSIDE
+
+Payment would show cooperation, reduce Carney's balance, and potentially reduce
+Carney's own interest/lien claim. Those benefits do not establish Onesta lien
+protection.
+
+MINIMUM CONDITIONS FOR A PROTECTED $40,000 PAYMENT
+
+1. Revised invoice/payment application for exactly $40,000 showing its
+   allocation and Carney's remaining claimed balance.
+2. Written designation as a partial protected payment, not final payment,
+   settlement, waiver, or acceptance of unfinished/nonconforming work.
+3. New Carney conditional waiver matching the $40,000 and actual payment
+   method.
+4. Onesta's current zero-balance/no-lien confirmation; or an exact written
+   payoff paid through a joint check or lender-controlled escrow.
+5. Onesta's conditional release before funding and unconditional/recorded
+   release after funds clear.
+6. Carney's dollar-for-dollar account credit and written responsibility for
+   promptly discharging or bonding off any Onesta lien arising from its
+   subcontract.
+7. Remaining Quaint Oak funds held for unresolved closeout and account items.
+
+OFFICIAL WASHINGTON GUIDANCE
+
+Washington L&I warns that paying a prime contractor without ensuring its
+subcontractors are paid can produce double-payment risk. It recommends stopping
+further prime-contractor payments after a lien threat until release arrangements
+are satisfied and using joint-payee checks.
+
+- https://www.lni.wa.gov/licensing-permits/contractors/problems-with-a-contractor/about-liens
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.071
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.151
+- https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.250
+
+LOCAL SOURCES
+
+- /Users/bmysoren/prep/ismash/evidence/contracts/2026-01-19_signed_carney_agreement.pdf
+- /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-11-17/iSMASH_Everett_Closeout_Revised_Final.pdf
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1028_refresh.json
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1223_refresh.json

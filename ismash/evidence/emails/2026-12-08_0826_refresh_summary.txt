@@ -1,0 +1,35 @@
+iSmash Outlook refresh — incremental handoff
+Checked through December 8, 2026, 8:30:17 AM PST
+
+Coverage
+- Authoritative prior boundary: December 5, 2026, 11:01:28 PM PST.
+- Broad scan: 283 unique/provider messages across 10 pages; 267 strictly after the boundary.
+- Selected project/business messages: 16.
+- Final recheck reviewed 74 December 8 messages across 3 pages and found no message after 8:14:55 AM PST and no newer relevant message.
+- This is the next authoritative handoff; every prior archive remains preserved.
+
+Key developments
+1. Quaint Oak: Rose Moran said the proposal coverages are acceptable under signed commitment page 6 and requested proof of coverage as soon as possible. She also asked whether she could submit the Carney payment. Bharath's latest preserved instruction is explicit: “Please DO NOT make any payment yet,” because Carney has not closed the pending items other than the CO issue.
+2. Insurance deadline: IFS says the Builder's Risk and General Liability evidence on file expires December 14. It requests renewal certificates or full declarations for new policies and specifies Quaint Oak's certificate-holder/additional-interest, mortgagee and lender-loss-payable roles. A later DocuSign reminder shows binding documents still awaiting signature. No binder, issued policy, COI, payment confirmation or lender acceptance of proof appeared.
+3. Fire alarm: Bay Alarm submitted the request to evaluate heat detectors in affected rooms, subject to code and approval. This is not approval or completed work. Bharath attempted to return the updated contact form, but Dianna replied that it was not attached and asked for it again, so the monitoring-contact update remains incomplete.
+4. HVAC: Omni's expected air-balance technician did not arrive. Bharath told Motion that the middle unit still has no heat despite two balancing payments and a prior statement that it had been fixed.
+5. Camera: UCS passed the intermittent-camera problem to distribution for RMA guidance; replacement/resolution remains pending.
+6. Property account: the December 6 ManageBuilding receipt records a $502 payment and a statement balance of $0.00 after rent, NNN and utilities. The generic email header says “remaining balance,” but the detailed statement reconciles to zero due.
+7. Operations: Motion issued a used-cooking-oil notice after a spill, including possible $1,000 cleanup charges plus City fines up to $1,000. ROLLER ticket 00260795 remains awaiting an owner response.
+
+No-change findings
+- No new authored Carney, Onesta, iSmash-corporate or City message.
+- No Carney closeout resolution, punch-list completion, unconditional final lien release, final-payment authorization or disbursement confirmation.
+- No heat-detector approval, HVAC correction, completed Bay Alarm contact update, camera RMA completion or bound-insurance proof accepted by Quaint Oak.
+- No mailbox state was changed and no prior evidence was deleted.
+
+Attachments
+- Four non-inline attachments were materialized by the Outlook connector and preserved by stable file ID: two Motion cooking-oil photographs, the signed Quaint Oak commitment letter and the owner's Bay Alarm form image.
+- Four inline signature/logo images were preserved as metadata.
+- Signed download URLs were omitted because they expire. No new binary was copied into the local filesystem or claimed as visually inspected in this refresh.
+
+Authoritative evidence
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0826_refresh.json
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0826_refresh_summary.txt
+- /Users/bmysoren/prep/ismash/evidence/emails/2026-12-08_0826_refresh_integrity.json
+

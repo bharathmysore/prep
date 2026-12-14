@@ -1,0 +1,181 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-11T20:23:50Z",
+  "generated_at_local": "2026-12-11T12:23:50-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1108_refresh.json",
+    "archive_sha256": "c3b1046d56501c7825293003f29236a31a2dfe325157674d55d729237c4e5532",
+    "received_boundary_utc": "2026-12-11T19:01:46Z",
+    "received_boundary_local": "2026-12-11T11:01:46-08:00",
+    "preservation_note": "Prior evidence remains unchanged; this archive records project-related sent or received mail after the verified boundary. Repeated mailbox copies of Katie Kalamakis's initial HVAC-access message were deduplicated to one representative copy."
+  },
+  "discovery": {
+    "queries": [
+      "received>=2026-12-11",
+      "carneycontracting.com received>=2026-12-11",
+      "onestallc.com received>=2026-12-11",
+      "quaintoak.com received>=2026-12-11",
+      "nwprime.com received>=2026-12-11",
+      "motionpg.com received>=2026-12-11",
+      "ismashfranchise.com received>=2026-12-11",
+      "Urgent — Onesta payment claim received>=2026-12-11",
+      "Everett weekly calls received>=2026-12-11",
+      "from:landmark@snoco.org received>=2026-12-11"
+    ],
+    "selected_message_count": 9,
+    "final_recheck": {
+      "checked_through_utc": "2026-12-11T20:23:50Z",
+      "checked_through_local": "2026-12-11T12:23:50-08:00",
+      "newest_project_mail_utc": "2026-12-11T20:23:13Z",
+      "newest_project_mail_local": "2026-12-11T12:23:13-08:00"
+    }
+  },
+  "findings": [
+    "At 12:15 PM PT, Troy Fink stated that Carney will provide no further Onesta information, that the unconditional waiver covers the total value of Carney's contract with Onesta, and that Carney has no approved open Onesta change orders.",
+    "Troy also stated: 'If you do not pay us, we will file liens.'",
+    "Troy's response did not state whether Carney admits or disputes Tyson's reported approximately $30,000 balance, how the requested $40,000 would be applied, whether any amount would go to Onesta, whether Onesta agreed not to record a lien, or what lien-release protections Carney would provide.",
+    "No written Onesta response or documentary proof of a recorded lien was found through the final recheck.",
+    "The Snohomish County recorded-document account was authenticated and reported ready for use; authentication secrets were deliberately excluded from this archive.",
+    "Motion Property Group offered a same-day HVAC visit. Bharath confirmed access by 12:30 PM and provided personal and store contact numbers; Katie acknowledged receipt at 12:23 PM.",
+    "A Read.ai meeting-report email for the December 11 Everett weekly call was received and preserved as a reference."
+  ],
+  "explicit_non_findings": [
+    "No Tyson/Onesta written response.",
+    "No Carney response later than Troy's 12:15 PM PT message.",
+    "No new Steven Willard/Quaint Oak response after his 11:01 AM PT 'Okay.'",
+    "No new Alex/NW Prime or iSmash response.",
+    "No invoice ledger, subcontract reconciliation, notice of intent, recording number or recorded lien document.",
+    "No written allocation of the requested $40,000, conditional release, final unconditional release tied to the new payment, or Onesta zero-balance/no-lien confirmation.",
+    "No payment authorization or disbursement confirmation."
+  ],
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbSwAAAA==",
+      "subject": "Re: iSMASH - Onsite Meeting and Follow-Up",
+      "from": "katie@motionpg.com",
+      "to": ["bharathkumarmn@hotmail.com"],
+      "sentDateTime": "2026-12-11T19:44:05Z",
+      "receivedDateTime": "2026-12-11T19:44:18Z",
+      "internetMessageId": "<ADAF3ECF-5F9E-4B48-975E-37717E4212E9@motionpg.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAKktCC3cPWBIoXZsnACNtsE=",
+      "has_attachments": false,
+      "body": "Are you at the building today? HVAC can come by within the next hour or two if someone is in your suite to give them access? They were scheduled for Monday but I have an opening today. Please get back to me as soon as possible. Also, please send me a good contact phone number for you. I do not have one. Thank you",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbSwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWYwAAAA==",
+      "subject": "Re: iSMASH - Onsite Meeting and Follow-Up",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": ["katie@motionpg.com"],
+      "sentDateTime": "2026-12-11T19:50:55Z",
+      "receivedDateTime": "2026-12-11T19:50:56Z",
+      "internetMessageId": "<DS6P220MB538069A3084F67684713F0FA42C8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAFFgWtUjakMFslmyaJ6wSl4=",
+      "has_attachments": false,
+      "body": "Hi Katie, We will be there by 12:30",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWYwAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbTgAAAA==",
+      "subject": "RE: iSMASH - Onsite Meeting and Follow-Up",
+      "from": "katie@motionpg.com",
+      "to": ["bharathkumarmn@hotmail.com"],
+      "sentDateTime": "2026-12-11T19:54:57Z",
+      "receivedDateTime": "2026-12-11T19:55:04Z",
+      "internetMessageId": "<04d301dd89a9$7fca5df0$7f5f19d0$@motionpg.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAFFgWtUjakMFslmyaJ6wSl4=",
+      "has_attachments": false,
+      "body": "Great. Thank you. Is there a good phone number in case urgent matters we can keep on file? Thanks!",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbTgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbUAAAAA==",
+      "subject": "🗓 Everett weekly calls on December 11, 2026 @ 11:30 AM | Read Meeting Report",
+      "from": "executiveassistant@e.read.ai",
+      "to": ["bharathkumarmn@hotmail.com"],
+      "sentDateTime": "2026-12-11T20:04:13Z",
+      "receivedDateTime": "2026-12-11T20:04:26Z",
+      "internetMessageId": "<KPyxa-eURWmKHlo-qDhtmQ@geopod-ismtpd-121>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQACdGam2osxlDr2rWriXzbds=",
+      "has_attachments": false,
+      "body": "The meeting addressed electronics recycling, supply reliability, store operating costs, and growth opportunities. Supply shortages and replenishment speed remained the main operational constraints. The full report is available through the Read.ai link in the source email.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbUAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWZAAAAA==",
+      "subject": "Re: iSMASH - Onsite Meeting and Follow-Up",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": ["katie@motionpg.com"],
+      "sentDateTime": "2026-12-11T20:08:36Z",
+      "receivedDateTime": "2026-12-11T20:08:37Z",
+      "internetMessageId": "<DS6P220MB538069D16DD230052B59FED79EC8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAFFgWtUjakMFslmyaJ6wSl4=",
+      "has_attachments": false,
+      "body": "You can reach me at 4255036839 or the store number 4252129318",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWZAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWZQAAAA==",
+      "subject": "Re: Urgent — Onesta payment claim and threatened lien — iSmash Everett",
+      "from": "bharathkumarmn@hotmail.com",
+      "to": [
+        "troy@carneycontracting.com",
+        "mcarney@carneycontracting.com",
+        "jeff@carneycontracting.com",
+        "ron@carneycontracting.com"
+      ],
+      "sentDateTime": "2026-12-11T20:10:18Z",
+      "receivedDateTime": "2026-12-11T20:10:19Z",
+      "internetMessageId": "<DS6P220MB5380693249F7CC8A54C9979FDFC8532@DS6P220MB538069.NAMP220.PROD.OUTLOOK.COM>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABHKCk-M_gVJhmuTCtst828=",
+      "has_attachments": false,
+      "body": "Hi Troy, Michael, Jeff, and Ron,\n\nI want to resolve the remaining payment promptly and protect the property from any lien.\n\nThe current information remains inconsistent:\n1. Tyson advised me by telephone that Carney allegedly owes Onesta approximately $30,000 and that Onesta intends to file a lien.\n2. Troy stated that Carney's requested $40,000 balance has nothing to do with Onesta.\n3. Carney is relying on Onesta's November 16 unconditional lien waiver, but neither Carney nor Onesta has explained how the alleged balance reconciles with that waiver.\n\nWe went thru some the below over the call but before I can responsibly authorize the $40,000 disbursement, please provide the following in writing:\n1. Confirm whether Carney admits or disputes that any amount remains due to Onesta.\n2. If Carney admits a balance, provide the exact amount and the supporting invoice and payment reconciliation.\n3. If Carney disputes the balance, obtain Onesta's written confirmation that its balance is zero and that it will not record a lien.\n4. Explain exactly how the proposed $40,000 payment will be applied, including the amount, if any, that will be paid to Onesta.\n5. Confirm that any authorized payment will be credited dollar-for-dollar against Carney's final account balance.\n6. Provide the proposed lien-release structure, including the appropriate conditional release before payment and unconditional final release after the funds clear.\n7. If Onesta nevertheless records a lien arising from Carney's subcontract, confirm how Carney will promptly resolve the claim and provide a recorded release.\n\nI am not refusing payment of amounts properly due. I am prepared to authorize an appropriately documented payment once its application and the corresponding lien protection are confirmed.\n\nTo maintain a clear record, please respond in writing. If possible, please provide Carney's position today and the complete supporting documentation no later than Monday at 10:00 AM PT, consistent with my earlier request.\n\nThis email is not authorization to release funds, acceptance of the claimed balance, or a waiver of any rights.\n\nRegards,\nBharath",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEJAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjoWZQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbUgAAAA==",
+      "subject": "Re: Urgent — Onesta payment claim and threatened lien — iSmash Everett",
+      "from": "troy@carneycontracting.com",
+      "to": ["bharathkumarmn@hotmail.com"],
+      "sentDateTime": "2026-12-11T20:15:10Z",
+      "receivedDateTime": "2026-12-11T20:15:19Z",
+      "internetMessageId": "<LV2PR11MB379463B44ABDE68B1388A425D6D5532@LV2PR11MB379463.namprd11.prod.outlook.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQABHKCk-M_gVJhmuTCtst828=",
+      "has_attachments": false,
+      "body": "Bharath,\n\nWe will not provide any further information for Onesta. We have provided an unconditional waiver for the total amount of the contract value we have with them. No further documentation is owed.\n\nWe have no approved open change orders from Onesta.\n\nIf you do not pay us, we will file liens.\n\nYou keep saying that you are willing to pay, but you do not pay.\n\nTroy Fink\nClient Relations\nCarney Contracting Services, Inc.\n405 Estates Ct.\nNewtown, PA 18940\nC: 215-906-3474",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbUgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEKAAAARPm-s742-kq1G05hoJ2zSAAJjjk_VQAAAA==",
+      "subject": "Your account with Snohomish County has been authenticated and is ready for use.",
+      "from": "landmark@snoco.org",
+      "to": ["bharathkumarmn@hotmail.com"],
+      "sentDateTime": "2026-12-11T20:15:52Z",
+      "receivedDateTime": "2026-12-11T20:16:03Z",
+      "internetMessageId": "<da31462c-a470-4305-b8c3-f846ab8e5041@PMC-SMTP2.snoco.co.snohomish.wa.us>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAPoq1Udkrv1NnK0TtuatzEo=",
+      "has_attachments": false,
+      "body": "Snohomish County reported that the recorded-document search account was authenticated and ready for use. Authentication details are intentionally omitted.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEKAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjk%2BVQAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    },
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJjjkbVgAAAA==",
+      "subject": "RE: iSMASH - Onsite Meeting and Follow-Up",
+      "from": "katie@motionpg.com",
+      "to": ["bharathkumarmn@hotmail.com"],
+      "sentDateTime": "2026-12-11T20:23:05Z",
+      "receivedDateTime": "2026-12-11T20:23:13Z",
+      "internetMessageId": "<05bc01dd89ad$6e0323f0$4a096bd0$@motionpg.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAFFgWtUjakMFslmyaJ6wSl4=",
+      "has_attachments": false,
+      "body": "Thank you.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJjjkbVgAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+  ],
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only search and review only."
+  }
+}

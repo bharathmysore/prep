@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-12-11T06:04:40Z",
+  "generated_at_local": "2026-12-10T22:04:40-08:00",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_2200_refresh.json",
+      "sha256": "3e18ff3cdd919ca198ad0e2054229b5b5243a026c61e1d202fcf3664e3ad3d45"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_2200_refresh_summary.txt",
+      "sha256": "ad7806bbbc454a20a862ef1f5d8f87cba0685b79163d4cb5461353c74a9b7c10"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/insurance_attachment_manifest_2026-12-10.json",
+      "sha256": "43244c417bdd7f00d38fef7c2afc8a3dd8bf3485b93ac57b36a71468d9e3b617"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Bay_Alarm_Invoice_466660.pdf",
+      "sha256": "d8c58c665782c120d533ff0f8ac74005950fb918751bce9837fd0b182ce52df2"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Bay_Alarm_signed_emergency_notification_form.jpeg",
+      "sha256": "021231612feebc4c321baa2a5becaa968e35ee87293d41c718d703ff75164988"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Potential_Water_Leak_IMG_9885.jpeg",
+      "sha256": "4da9b9dd56b12232bc1acc0fca8ce88e53023f7165478428c88f29c75cedd189"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Potential_Water_Leak_IMG_9887.jpeg",
+      "sha256": "70e07d66c1827a4e39ee352e9336e2d6252610dfacd7e00c7f234d4655245922"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Bay_Alarm_heat_detector_quote.pdf",
+      "sha256": "39224b3cdccdaab1341ecfa0bf7d49a0aafd07bc571e4a9df91df1e2c1146158"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_COI_Quaint_Oak_Bank.pdf",
+      "sha256": "7c78b71eb077c5aaff8f17cb284b0924bc81a3705cd5a359f6a0851b93fb1608"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_EPI.pdf",
+      "sha256": "a2ffd5187115a9f60babfa91be364f965f9189e8f503bd15c0c02fa695262c98"
+    }
+  ],
+  "mailbox_state_changed": false,
+  "prior_evidence_deleted": false
+}

@@ -1,0 +1,28 @@
+Outlook refresh — December 10, 2026, 10:00 PM PST
+
+Highest-priority update
+
+Leavitt issued final insurance certificates with policy numbers directly to Quaint Oak. The liability COI appears corrected, but the final Evidence of Property Insurance visibly shows a 12/09/2027-12/09/2028 property term even though coverage was submitted for binding effective 12/09/2026. Ask Leavitt to correct or confirm the EPI immediately and ask Quaint Oak to confirm acceptance. No lender acceptance or full carrier policy/declarations package was found.
+
+Other material changes
+
+1. Premium financing was accepted: $14,302.67 premium, $3,688.17 down, $10,614.50 financed, $838.20 finance charge, 16.88% APR, ten $1,145.27 payments, first due January 9, 2027.
+2. Quaint Oak said the remaining loan balance needed to be disbursed on December 9. No later written authorization to pay Carney and no Carney disbursement confirmation were found.
+3. Bay Alarm obtained approval for four heat-detector heads. Quote: $325 before tax, time-and-materials. Motion says it is tenant cost at this time. No authorization or scheduling was found.
+4. Bay Alarm invoice 23416834 is $780.30, due December 28, for eight protective covers installed on fire-alarm devices. It is not a monitoring-subscription invoice. No payment confirmation was found.
+5. Bay Alarm confirmed Alex/NW Prime remains the monitoring-contract signer and remains liable if the tenant defaults, although invoices will be sent to the tenant.
+6. Motion said JH Kelly would inspect the middle HVAC unit. No appointment date, written diagnosis or completed repair was found.
+7. A possible leak near the back hallway/electrical meters remains undocumented as resolved. Motion also requested water-heater information for Clean Buildings compliance; no response was found.
+8. ROLLER closed ticket 00260795 for lack of response; replying will request further help.
+9. Bharath followed up with Carney at 9:48 PM asking it to close the remaining items and account. No Carney/Onesta response was found.
+
+Evidence
+
+- Full refresh record: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_2200_refresh.json
+- Insurance attachment manifest: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/insurance_attachment_manifest_2026-12-10.json
+- Final COI: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_COI_Quaint_Oak_Bank.pdf
+- Final EPI: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_EPI.pdf
+- Bay Alarm invoice: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-08_Bay_Alarm_Invoice_466660.pdf
+- Heat-detector quote: /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Bay_Alarm_heat_detector_quote.pdf
+
+No mailbox state was changed and no prior evidence was deleted.

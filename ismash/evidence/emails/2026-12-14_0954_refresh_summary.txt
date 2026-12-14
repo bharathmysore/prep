@@ -1,0 +1,29 @@
+Outlook refresh — December 14, 2026, 9:54 AM PT
+
+Material new email
+------------------
+Jeff Howe of Carney sent a $40,000 partial invoice at 9:11:54 AM PT. He stated that Carney would still claim $12,184.44 after the $40,000 payment.
+
+What the attached three-page package contains
+----------------------------------------------
+- Invoice #ISEW# 5R dated December 14, 2026 for $40,000.00.
+- Change Order #10 of $3,356.40 is included.
+- AIA payment application: original contract $459,870.00; net change orders $61,156.69; contract sum $521,026.69; prior payments $468,842.25; current due $40,000.00; balance $12,184.44.
+- Carney's signed and notarized conditional waiver for the $40,000 payment. It becomes an unconditional Carney release after the identified payment clears.
+
+Important limits and discrepancies
+----------------------------------
+- This is Carney's waiver, not an Onesta payoff, zero-balance statement, waiver, or release of any Onesta lien.
+- The package does not say any of the $40,000 will be paid to Onesta.
+- No recorded-lien proof, no-file confirmation, Onesta release, joint-check agreement, or escrow arrangement was included.
+- Jeff's quoted December 2 email says $469,842.25 had been paid, while today's application and waiver say $468,842.25, a $1,000 difference.
+- The payment application lists contract date October 27, 2026 and address 607 SE Everett Mall Way; verify those entries against the executed agreement and actual project address.
+
+Other parties
+-------------
+No newer substantive email from Onesta, Quaint Oak, NW Prime, or iSmash was found. Quaint Oak's latest position remains that the funds are held pending resolution. No payment authorization or disbursement confirmation was found.
+
+Evidence attachment
+-------------------
+/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-14/CCS_Invoice_5R_iSmash_Seattle_40000_2026-12-14.pdf
+SHA-256: b6e55155cd3dc8258da7de93f5344fa64b02e2927e46a602fe473f5e5f97252f

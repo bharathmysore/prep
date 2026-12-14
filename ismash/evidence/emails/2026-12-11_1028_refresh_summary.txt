@@ -1,0 +1,24 @@
+iSmash incremental Outlook refresh — December 11, 2026, 10:28 AM PST
+
+Coverage
+- Baseline: evidence/emails/2026-12-11_1017_refresh.json, SHA-256 ec81e723060b8858ab55a9a9e71b869ce9ab793f7fdfcea15957d4bdd7e5e38e.
+- Reviewed 107 provider results across four pages and seven messages after the 10:16:35 AM PST boundary.
+- Selected two project messages.
+- Final recheck through 10:27:37 AM PST found no later project response.
+
+Material developments
+- Bharath sent the conditional limited-payment proposal requesting Onesta accounting, dollar-for-dollar Carney credit and effective releases.
+- Troy replied that the requested Carney balance “has nothing to do with onesta,” asserted that Carney had already provided an unconditional Onesta waiver, and requested a $40,000 payment for completed work.
+- Troy removed Tyson from the current recipient line and addressed his reply only to Bharath and Carney personnel.
+- Troy did not state that Onesta had withdrawn its separate approximately $30,000 threat, did not provide a new Onesta confirmation, and did not promise that $40,000 would prevent either lien.
+- No Onesta-authored response, recorded lien, invoice reconciliation, payment ledger or release terms were received.
+
+Safe interpretation
+- The requested $40,000 is now framed by Troy as a Carney payment, not as a payment resolving Onesta.
+- Authorizing $40,000 on this email alone would not document protection from Onesta's separate threatened claim or Carney's own prior lien threat.
+- Before payment, require Carney and Onesta to confirm in writing what the $40,000 resolves, the remaining balance, the credit application and the lien releases/no-filing commitments.
+
+Authoritative evidence
+- Archive: /Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1028_refresh.json
+- This refresh performed no mailbox mutations.
+

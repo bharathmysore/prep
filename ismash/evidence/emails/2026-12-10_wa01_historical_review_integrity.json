@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-11T07:46:37Z",
+  "generated_at_local": "2026-12-10T23:46:37-08:00",
+  "algorithm": "SHA-256",
+  "verification": {
+    "exact_address_hits": 70,
+    "strict_message_inventory_count": 58,
+    "unique_outlook_message_id_count": 58,
+    "strict_conversation_count": 24,
+    "source_non_inline_attachment_mappings": 26,
+    "material_attachment_files_preserved": 21,
+    "unique_material_attachment_hashes": 20,
+    "mailbox_mutations_performed": false
+  },
+  "files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_wa01_historical_review.json",
+      "size_bytes": 81868,
+      "sha256": "fe12adecc348e5fa4a86a4844d9f10c7092a7d523a22ffa111c1b667411352f1"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-10_wa01_historical_review_summary.txt",
+      "size_bytes": 3142,
+      "sha256": "abfa504db38ef8b379eb95b5a347ba9c79100f57298249c30723293f0233243c"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/full_manifest.json",
+      "size_bytes": 26998,
+      "sha256": "fadad5ddcf508475289a4f9ad6a6f7d05e6d452d6b68f4fb141f6f89d9698488"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/manifest.json",
+      "size_bytes": 2654,
+      "sha256": "aef1c42056404537eafeb2b8a706e7f6bdffda04b8cfd4835f93a804cfdbf2d5"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/emails/email_tracking_scope_additions.json",
+      "size_bytes": 1044,
+      "sha256": "b36ae86b83f0e741dda98d3a3ca20e0d79354a2b60f66a41a07165c948ea39a5"
+    }
+  ],
+  "notes": [
+    "All JSON files validated successfully.",
+    "All 58 archived Outlook message IDs are unique.",
+    "All 21 preserved material attachment files exist and match the SHA-256 values recorded in the full manifest.",
+    "Credential-bearing store-login content and incidental inline signature graphics were excluded.",
+    "No email was sent, moved, deleted, marked, categorized or otherwise modified."
+  ]
+}

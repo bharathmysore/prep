@@ -1,0 +1,49 @@
+Updated 26-27 insurance certificate reconciliation
+Reviewed December 10, 2026
+
+Files reviewed
+
+1. /Users/bmysoren/prep/ismash/evidence/insurance/26-27_COI_Bank_121027.pdf
+   SHA-256: 7c78b71eb077c5aaff8f17cb284b0924bc81a3705cd5a359f6a0851b93fb1608
+
+2. /Users/bmysoren/prep/ismash/evidence/insurance/26-27_EPI_120927.pdf
+   SHA-256: a2ffd5187115a9f60babfa91be364f965f9189e8f503bd15c0c02fa695262c98
+
+Duplicate reconciliation
+
+- 26-27_COI_Bank_121027.pdf is an exact byte-for-byte duplicate of:
+  /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_COI_Quaint_Oak_Bank.pdf
+
+- 26-27_EPI_120927.pdf is an exact byte-for-byte duplicate of:
+  /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_EPI.pdf
+
+Liability COI findings
+
+- Certificate date: December 10, 2026.
+- Insured: Smash District LLC, DBA iSmash of Everett.
+- Location: 607 SE Everett Mall Way, Suite 1, Everett, WA 98208.
+- General liability policy: CSU0300331, December 9, 2026 through December 9, 2027.
+- Umbrella policy: CSU0300332, December 9, 2026 through December 9, 2027.
+- General liability limits: $1,000,000 each occurrence; $2,000,000 general aggregate; $2,000,000 products/completed operations aggregate; $100,000 rented-premises damage; medical payments excluded.
+- Umbrella each-occurrence limit: $2,000,000. The aggregate field is blank on the certificate.
+- Quaint Oak Bank ISAOA/ATIMA is shown at 501 Knowles Avenue, Southampton, PA 18966.
+- Quaint Oak is described as an additional insured with respect to liability arising from the named insured's activities.
+- The certificate does not show a waiver of subrogation. Primary/noncontributory wording is not stated on the certificate. Those protections require the actual endorsements if required by the lender or lease.
+
+Evidence of Property Insurance findings
+
+- Evidence date: December 10, 2026.
+- Property policy number: CSU0300334.
+- Quaint Oak Bank ISAOA/ATIMA is shown at PO Box 2050, Carmel, IN 46082.
+- The form marks Quaint Oak as both Mortgagee and Lender's Loss Payable.
+- Contents: $50,000; tenant improvements/betterments: $500,000; business income/extra expense: $177,500; outdoor signs: $2,500; building/plate glass: $50,000.
+- The displayed effective and expiration dates are December 9, 2027 through December 9, 2028.
+- Those dates conflict with Leavitt's December 9, 2026 binding-effective confirmation and with the liability/umbrella term. The property evidence therefore still needs correction or written confirmation.
+- Cancellation language is generic and does not itself demonstrate the lender's requested notice period or non-invalidation protection. Obtain the applicable endorsements if those terms are required.
+
+Required follow-up
+
+1. Ask Leavitt to correct policy CSU0300334 to the intended current policy period, expected to be December 9, 2026 through December 9, 2027, or explain the discrepancy in writing.
+2. Have Leavitt resend the corrected property evidence directly to Quaint Oak, copying Bharath and Divya.
+3. Ask Quaint Oak to confirm written acceptance of both the corrected EPI and the liability COI.
+4. Request the actual additional-insured, lender's-loss-payable, mortgagee, cancellation-notice, non-invalidation, waiver-of-subrogation and primary/noncontributory endorsements required by the loan or lease; certificates alone do not amend coverage.

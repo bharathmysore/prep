@@ -1,0 +1,87 @@
+{
+  "archive_type": "incremental_outlook_refresh",
+  "schema_version": "1.1",
+  "generated_at_utc": "2026-12-14T17:54:25Z",
+  "generated_at_local": "2026-12-14T09:54:25-08:00",
+  "timezone": "America/Los_Angeles",
+  "baseline": {
+    "archive_path": "/Users/bmysoren/prep/ismash/evidence/emails/2026-12-11_1256_refresh.json",
+    "archive_sha256": "270593a982a1d366abdb6caa54b7950355cdcdd20ab18da059b3bd07718aae54",
+    "received_boundary_utc": "2026-12-11T20:56:09Z",
+    "received_boundary_local": "2026-12-11T12:56:09-08:00",
+    "preservation_note": "Prior evidence remains unchanged. This archive records the new project-related email and attachment found after the verified boundary."
+  },
+  "discovery": {
+    "queries": [
+      "received>=2026-12-14",
+      "received>=2026-12-11",
+      "participant-domain filter: carneycontracting.com, quaintoak.com, onestallc.com, nwprime.com, ismashfranchise.com"
+    ],
+    "selected_message_count": 1,
+    "final_recheck": {
+      "checked_through_utc": "2026-12-14T17:54:25Z",
+      "checked_through_local": "2026-12-14T09:54:25-08:00",
+      "newest_project_mail_utc": "2026-12-14T17:12:34Z",
+      "newest_project_mail_local": "2026-12-14T09:12:34-08:00"
+    }
+  },
+  "findings": [
+    "At 9:11:54 AM PT, Jeff Howe sent a $40,000 partial invoice before the planned meeting and stated that Carney would claim an additional $12,184.44 after that payment.",
+    "Invoice 5R shows an original contract sum of $459,870.00, net change orders of $61,156.69, a contract sum to date of $521,026.69, prior certificates/payments of $468,842.25, a current payment due of $40,000.00, and a balance to finish of $12,184.44.",
+    "Invoice 5R includes Change Order #10 for $3,356.40 and shows total approved change orders of $61,156.69.",
+    "The attachment includes a Carney-signed and notarized conditional waiver for the $40,000 payment. It becomes an unconditional release by Carney only after the identified check is paid by the bank.",
+    "Carney's conditional waiver is Carney's own release; it is not an Onesta-signed payoff, waiver, lien release, or zero-balance confirmation.",
+    "The December 2 email quoted in the thread states total paid of $469,842.25, but today's application and waiver state prior payments of $468,842.25, a $1,000 difference that requires reconciliation.",
+    "The payment application lists the contract date as October 27, 2026 and the project address as 607 SE Everett Mall Way; these entries should be checked against the executed agreement and actual address before reliance."
+  ],
+  "explicit_non_findings": [
+    "No new Onesta email, payoff, current zero-balance statement, no-lien confirmation, or Onesta-signed release was found.",
+    "No proof that an Onesta lien has or has not been recorded was included.",
+    "No statement says that any part of the requested $40,000 will be paid to Onesta.",
+    "No agreement to use a joint check, escrow, or another lien-safe disbursement process was included.",
+    "No new Quaint Oak instruction was found after its confirmation that the loan funds are held pending resolution.",
+    "No new substantive email from NW Prime or iSmash was found.",
+    "No payment authorization or disbursement confirmation was found."
+  ],
+  "messages": [
+    {
+      "id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEMAAAARPm-s742-kq1G05hoJ2zSAAJkwk7tAAAAA==",
+      "subject": "RE: Final Invoice and Billing  (REVISED  INVOICE 11.5.2026)",
+      "from": "jeff@carneycontracting.com",
+      "to": [
+        "bharathkumarmn@hotmail.com",
+        "troy@carneycontracting.com"
+      ],
+      "cc": [
+        "mcarney@carneycontracting.com",
+        "ron@carneycontracting.com"
+      ],
+      "sentDateTime": "2026-12-14T17:11:54Z",
+      "receivedDateTime": "2026-12-14T17:12:34Z",
+      "internetMessageId": "<SJ0PR11MB67911F3200D7C44DDB825867CA502@SJ0PR11MB6791.namprd11.prod.outlook.com>",
+      "conversationId": "AQQkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgAQAH1X5PCwvJ1LgpmtedGP8L0=",
+      "has_attachments": true,
+      "body": "Bharath,\n\nTroy wanted me to send you an invoice for $40K before your meeting. This is a partial invoice with an open balance of $12,184.44 still remaining after payment.",
+      "quoted_december_2_billing_excerpt": "Attached is a revised invoice to apply the $1000 over payment for the Change Orders. (Invoice amount was: $26,967.00) It will now show on all invoices moving forward. This is the Invoice due as of today 12/2/2026. NOTES: two payments: $15,000.00; $12,967.00. Payment was: $27,967.00. Total paid $469,842.25. And updated balance: $51,184.44.",
+      "web_link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj%2F9k%2BOYHH6pBAo%2BgcARPm%2Fs742%2Fkq1G05hoJ2zSAAAAgEMAAAARPm%2Fs742%2Fkq1G05hoJ2zSAAJkwk7tAAAAA%3D%3D&exvsurl=1&viewmodel=ReadMessageItem"
+    }
+  ],
+  "attachments": [
+    {
+      "source_name": "CCS Invoice 5R iSmash Seattle $40,000  (12.14.2026) - Copy.pdf",
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-14/CCS_Invoice_5R_iSmash_Seattle_40000_2026-12-14.pdf",
+      "sha256": "b6e55155cd3dc8258da7de93f5344fa64b02e2927e46a602fe473f5e5f97252f",
+      "pages": 3,
+      "visual_review": "completed for all pages",
+      "page_summary": [
+        "Page 1: Carney Invoice #ISEW# 5R dated December 14, 2026 for $40,000.00, including Change Order #10 of $3,356.40, with stated remaining balance of $12,184.44.",
+        "Page 2: signed/notarized AIA G702 payment application showing contract sum to date $521,026.69, prior payments $468,842.25, current due $40,000.00, and balance $12,184.44.",
+        "Page 3: signed/notarized Carney conditional waiver for $40,000.00, effective after the identified payment clears, stating previous payments unconditionally released as $468,842.25."
+      ]
+    }
+  ],
+  "mailbox_actions": {
+    "performed": false,
+    "note": "Read-only search, attachment download and review only. No email was sent and no payment was authorized."
+  }
+}

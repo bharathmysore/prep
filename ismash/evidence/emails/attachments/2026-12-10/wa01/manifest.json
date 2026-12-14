@@ -1,0 +1,48 @@
+{
+  "scope": {
+    "mailbox_query": "from:wa01@ismashusa.com received>=2024-01-01",
+    "result_count": 15,
+    "has_more": false,
+    "source_address": "wa01@ismashusa.com",
+    "reviewed_through": "2026-12-10",
+    "notes": "Only non-inline material attachments were preserved. Outlook message and attachment identifiers are recorded verbatim."
+  },
+  "attachments": [
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxQAAAA=",
+      "source_message_subject": "Fwd: Invoice for Goodwill Totes",
+      "source_received_utc": "2026-08-19T05:13:12Z",
+      "source_received_pacific": "2026-08-18T22:13:12-07:00",
+      "source_from": "wa01@ismashusa.com",
+      "source_to": [
+        "BharathKumarmn@hotmail.com"
+      ],
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACUlXlxQAAAABEgAQAAaNjls7RcFPlGXwAoxDdKc=",
+      "original_name": "ORBIS 487004.5 EVERGREEN GOODWILL August112026 (1).pdf",
+      "content_type": "application/pdf",
+      "is_inline": false,
+      "provider_reported_size_bytes": 26368,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-08-18_Goodwill_ORBIS_487004.5_Evergreen_Goodwill_August_11_2026.pdf",
+      "saved_size_bytes": 25992,
+      "sha256": "7d93581237aea40a64b6b2157031b291730ea69b2d44c8ed3cc45aba75e42615"
+    },
+    {
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRycbBIAAAA=",
+      "source_message_subject": "Fwd: Your Quote from Spinning Designs",
+      "source_received_utc": "2026-06-18T22:44:49Z",
+      "source_received_pacific": "2026-06-18T15:44:49-07:00",
+      "source_from": "wa01@ismashusa.com",
+      "source_to": [
+        "BharathKumarmn@hotmail.com"
+      ],
+      "attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACRycbBIAAAABEgAQACBjn3g1BS1Gkb0E-r3zaEQ=",
+      "original_name": "SpinningDesigns_Divya_Quote#D968_05-26-2026.pdf",
+      "content_type": "application/pdf",
+      "is_inline": false,
+      "provider_reported_size_bytes": 209241,
+      "saved_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/2026-06-18_Spinning_Designs_Quote_D968_2026-05-26.pdf",
+      "saved_size_bytes": 208875,
+      "sha256": "bf41d063569bf8e0a38e2306fbe3338ef5075d36d59e32dfe794cc3cc23ae08e"
+    }
+  ]
+}

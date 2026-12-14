@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "captured_at_utc": "2026-12-14T18:53:31Z",
+  "captured_at_local": "2026-12-14T10:53:31-08:00",
+  "source": {
+    "service": "Read.ai personal",
+    "meeting_id": "01M9TVJNA8PS0TWV9DNV3KQ7YK",
+    "title": "Carney - Quaint Oak - Smash District",
+    "meeting_date": "2026-12-14",
+    "displayed_time": "10:15 AM-10:40 AM PT",
+    "url": "https://app.read.ai/analytics/meetings/01M9TVJNA8PS0TWV9DNV3KQ7YK/transcript"
+  },
+  "download": {
+    "source_path": "/Users/bmysoren/Downloads/Carney - Quaint Oak - Smash District Transcript.txt",
+    "duplicate_retry_path": "/Users/bmysoren/Downloads/Carney - Quaint Oak - Smash District Transcript (1).txt",
+    "duplicate_retry_status": "byte-identical; retained in Downloads",
+    "size_bytes": 22090,
+    "line_count": 309,
+    "sha256": "e3b34074554e64ce1b247b616d5dad72f201ef0d2cb1fd6e8eed51b5c9e8296d"
+  },
+  "preserved_files": [
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/read_ai/raw_exports/2026-12-14-carney-quaint-oak-smash-district.txt",
+      "role": "exact_raw_export",
+      "sha256": "e3b34074554e64ce1b247b616d5dad72f201ef0d2cb1fd6e8eed51b5c9e8296d"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/read_ai/transcripts/2026-12-14-carney-quaint-oak-smash-district.txt",
+      "role": "working_transcript_copy",
+      "sha256": "e3b34074554e64ce1b247b616d5dad72f201ef0d2cb1fd6e8eed51b5c9e8296d"
+    },
+    {
+      "path": "/Users/bmysoren/prep/ismash/evidence/read_ai/2026-12-14-carney-quaint-oak-smash-district_review.txt",
+      "role": "derivative_evidence_review",
+      "sha256": "81cb3a1e81eb06301cc15bc6e1c1baaea0d54cdaa41143a79c8c6287552042df"
+    }
+  ],
+  "preservation_actions": {
+    "prior_records_deleted": false,
+    "download_files_deleted": false,
+    "raw_content_modified": false
+  }
+}

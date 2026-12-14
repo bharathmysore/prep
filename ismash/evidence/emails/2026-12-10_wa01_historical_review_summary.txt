@@ -1,0 +1,53 @@
+wa01@ismashusa.com historical Outlook review
+Review date: 2026-12-10
+Mode: read-only; no mailbox changes
+
+SCOPE AND COUNTS
+- Exact-address query: "wa01@ismashusa.com" received>=2024-01-01
+- Fully paginated exact-address hits: 70
+- Direct current-header messages: 51
+  - To wa01: 20
+  - Cc wa01: 16
+  - From wa01: 15
+- Strict direct-conversation inventory: 58 messages across 24 conversation IDs
+- Related continuations without wa01 in the current header: 7
+- Body/quoted-only hits outside strict conversations: 12
+- No 2024 exact-address hits
+- No direct current-header messages in 2025
+- First exact-address evidence: 2025-11-06 11:27:38 PST
+- First direct current-header message: 2026-03-10 08:26:01 PDT
+- Last strict-inventory message: 2026-12-02 13:35:48 PST
+
+KEY FINDINGS
+- The fountain/egress thread records a plan-required high-low fountain and requested stair, railing, and picket details, but no documented resolution.
+- iSmash Support treated fire-alarm monitoring as a fire-inspector question; its statement was an inference, not authoritative confirmation.
+- The Goodwill thread records a 400-black-tote requirement, payment by cashier's check, and a vendor-dependent delivery date.
+- The ROLLER records show successful payment of the $432 terminal charge, later conflicting $1,125.95 notices, and an unresolved October billing/booking/refund request.
+- The Leavitt messages are negotiation history. Final bound policies and endorsements should control.
+
+OPEN ACTIONS
+1. Obtain authoritative written confirmation of the fire-alarm monitoring requirement.
+2. Confirm final high-low fountain and egress-plan compliance.
+3. Confirm Goodwill tote delivery and acceptance.
+4. Reconcile ROLLER charges, booking reschedule, and refunds.
+5. Confirm e-waste disposal completion.
+6. Confirm ADP payroll and Washington tax setup status.
+7. Use final insurance policies and endorsements for coverage conclusions.
+
+NON-FINDINGS
+- No direct current-header Carney Contracting correspondence with wa01. One iSmash Support message contains a quoted earlier Ron/Carney sign-light thread.
+- No direct Onesta LLC/@onestallc.com correspondence with wa01.
+- No direct City of Everett/@everettwa.gov correspondence with wa01.
+
+ATTACHMENTS
+- 14 strict-inventory messages report attachments; the broader exact-address pass found 18 attachment-bearing messages and 26 non-inline instances.
+- 21 material instances were preserved as 21 local files representing 20 unique SHA-256 hashes.
+- Preserved evidence includes Leavitt specimen policies, Goodwill quote/invoice/payment instructions/product images, ROLLER invoices, ADP documents, and the Spinning Designs quote.
+- Four incidental business-card copies and one generic ADP demo video were intentionally not preserved; there were no download failures.
+- Full attachment manifest:
+  /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/full_manifest.json
+- Earlier inbound-only manifest retained:
+  /Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/wa01/manifest.json
+
+SECURITY
+- Store-login credentials and credential-bearing quoted content are intentionally omitted.

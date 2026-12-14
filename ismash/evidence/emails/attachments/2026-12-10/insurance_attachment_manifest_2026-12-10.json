@@ -1,0 +1,78 @@
+{
+  "archive_type": "outlook_insurance_attachment_manifest",
+  "generated_date_local": "2026-12-10",
+  "mailbox_state_changed": false,
+  "attachments": [
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Signed_Smash_District_LLC_Proposal.pdf",
+      "sha256": "1dc9b2d7244efeee2bfd1a2584d079d649e3b4147a38212429d2c773458d2c35",
+      "outlook_size_bytes": 2159575,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmIAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmIAAAABEgAQAKrTKvy4TXBLpgwp0FHyi60="
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Signed_Smash_District_LLC_Financing_Option.pdf",
+      "sha256": "5956b875b38289eb01d2134549e2b4a667d8e799c758dc7942af57974092bde7",
+      "outlook_size_bytes": 912093,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmMAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmMAAAABEgAQANxQD8LOaeVImxziJfMRwO4="
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Quaint_Oak_Insurance_Clauses.pdf",
+      "sha256": "cb48608d9a9571645354c42e2334e2bbec5347d8ea25b268fb41062e6298dc79",
+      "outlook_size_bytes": 50259,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmUAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pmUAAAABEgAQAEQtEyhjFItOlQ5kXVtbAFgH"
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_WA_LI_certificate.pdf",
+      "sha256": "edb38bd87dc11c39b5b819ec5aef873071f3475ef62da1b8a9e5c0d17318e6a4",
+      "outlook_size_bytes": 97569,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWVwAAAA==",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAAAgEJAAAARPm-s742-kq1G05hoJ2zSAAJjjoWVwAAAAESABAAvqtAeo_HwkSn1SMGiWfXoQ=="
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Initial_TBD_COI.pdf",
+      "sha256": "093b2a6773f96ad3938d1749eeba95e8f820b0eeb75f85f0667302b7bf51f104",
+      "outlook_size_bytes": 111370,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnUAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnUAAAABEgAQAEn1S71cjZZGuKotRW9IPOc="
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-09_Initial_TBD_EPI.pdf",
+      "sha256": "861cc3f21e820dae526cf2b0d244d312bc85a376ecddf293a7b247f8eff8ee2f",
+      "outlook_size_bytes": 106645,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnUAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnUAAAABEgAQALzebdomQRRFrM5l3niYDpQ="
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Revised_TBD_COI.pdf",
+      "sha256": "8b92c562903c562273350ee004d90a5eaf0c59303d82c6f22f70dc80f2f7b5c2",
+      "outlook_size_bytes": 111464,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pngAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pngAAAABEgAQAKpKAwiBleFNlsoGoJVrvto="
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Revised_TBD_EPI.pdf",
+      "sha256": "96db67303630dd617bfee42c559aaa5ac7a2c335f74a7bd90c7ee316422666f6",
+      "outlook_size_bytes": 106654,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pngAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pngAAAABEgAQAB7hEjyERRdAn1kfd9gek6k="
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_COI_Quaint_Oak_Bank.pdf",
+      "sha256": "7c78b71eb077c5aaff8f17cb284b0924bc81a3705cd5a359f6a0851b93fb1608",
+      "outlook_size_bytes": 110980,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnwAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnwAAAABEgAQABxSjnlijo1LnvR2YzhDakk="
+    },
+    {
+      "local_path": "/Users/bmysoren/prep/ismash/evidence/emails/attachments/2026-12-10/2026-12-10_Final_EPI.pdf",
+      "sha256": "a2ffd5187115a9f60babfa91be364f965f9189e8f503bd15c0c02fa695262c98",
+      "outlook_size_bytes": 106612,
+      "source_message_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnwAAAA=",
+      "source_attachment_id": "AQMkADAwATExAGJmNy00YzRjLTJiYzgtMDACLTAwCgBGAAADA2tUiFj-9k_OYHH6pBAo_gcARPm-s742-kq1G05hoJ2zSAAH2GX1PQAAAET5v7O_Nv5KtRtOYaCds0gACY45pnwAAAABEgAQAEj91qOdT8JLg1hKXpozPDI="
+    }
+  ],
+  "visual_review_note": "Final COI shows Quaint Oak Bank ISAOA/ATIMA at 501 Knowles Avenue, Southampton, PA 18966, and liability/umbrella periods 12/09/2026-12/09/2027. Final EPI shows Quaint Oak Bank ISAOA/ATIMA at PO Box 2050, Carmel, IN 46082, but its displayed property-policy period appears to be 12/09/2027-12/09/2028; this conflicts with the December 9, 2026 binding effective date and should be corrected or confirmed in writing. No lender acceptance message was found after the final certificates were sent."
+}
